@@ -1,0 +1,4893 @@
+{
+  "meta": {
+    "built": "2026-12-05",
+    "version": "1.0"
+  },
+  "course": [
+    {
+      "id": "hsk1",
+      "title": "HSK标准教程 1 — HSK Standard Course 1",
+      "publisher": "Beijing Language and Culture University Press (北京语言大学出版社), chủ biên 姜丽萍",
+      "edition": "Bản song ngữ Trung–Anh (lời nói đầu 2013); 15 bài; 150 từ chuẩn + 10 từ vượt cấp (*)",
+      "url": "https://online.fliphtml5.com/wcvpl/zcif/",
+      "pages": 151,
+      "indexPages": "Trang in 120–129 (ảnh 140–149): 词语总表, 汉字总表, 偏旁总表"
+    },
+    {
+      "id": "hsk2",
+      "title": "HSK标准教程 2 — Giáo trình chuẩn HSK 2",
+      "publisher": "Bản tiếng Việt do Nhân Trí Việt phát hành (bản scan trên FlipHTML5)",
+      "edition": "15 bài; từ mới + 超纲词 (từ vượt cấp) + 旧字新词 + 补充",
+      "url": "https://online.fliphtml5.com/nobqf/lwrh/",
+      "pages": 145,
+      "indexPages": "Trang 135–143: 词语总表 Từ vựng, 汉字总表, 偏旁总表"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "hsk1-1",
+      "lv": 1,
+      "n": 1,
+      "zh": "你好",
+      "vi": "Xin chào",
+      "page": 2,
+      "img": 22,
+      "topic": "Chào hỏi",
+      "goals": [
+        "Chào hỏi, xin lỗi và đáp lời",
+        "Làm quen thanh mẫu/vận mẫu (1), bốn thanh điệu",
+        "Biến điệu hai thanh 3"
+      ],
+      "grammar": [],
+      "pinyin": [
+        "Thanh mẫu, vận mẫu (1)",
+        "Bốn thanh điệu",
+        "Âm tiết tiếng Hán",
+        "Biến điệu 3+3"
+      ],
+      "single": "一二三十八六",
+      "rad": "",
+      "words": [
+        "对不起_duìbuqǐ",
+        "好_hǎo",
+        "没关系_méiguānxi",
+        "你_nǐ",
+        "您_nín",
+        "你们_nǐmen"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "好",
+            "！"
+          ],
+          "vi": "Chào bạn!",
+          "p": [
+            "nǐ",
+            "hǎo",
+            "！"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "你",
+            "好",
+            "！"
+          ],
+          "vi": "Chào bạn!",
+          "p": [
+            "nǐ",
+            "hǎo",
+            "！"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "对不起",
+            "！"
+          ],
+          "vi": "Xin lỗi!",
+          "p": [
+            "duìbuqǐ",
+            "！"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "没关系",
+            "。"
+          ],
+          "vi": "Không sao.",
+          "p": [
+            "méi guānxi",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "A nói gì khi muốn xin lỗi?",
+          [
+            "对不起",
+            "没关系",
+            "你好"
+          ],
+          0
+        ],
+        [
+          "Đáp lại 对不起 bằng câu nào?",
+          [
+            "你好",
+            "没关系",
+            "再见"
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "id": "hsk1-2",
+      "lv": 1,
+      "n": 2,
+      "zh": "谢谢你",
+      "vi": "Cảm ơn bạn",
+      "page": 8,
+      "img": 28,
+      "topic": "Cảm ơn, tạm biệt",
+      "goals": [
+        "Cảm ơn và đáp lời cảm ơn",
+        "Nói lời tạm biệt",
+        "Thanh nhẹ, quy tắc ghi dấu thanh"
+      ],
+      "grammar": [],
+      "pinyin": [
+        "Thanh mẫu, vận mẫu (2)",
+        "Thanh nhẹ",
+        "Quy tắc ghi dấu thanh"
+      ],
+      "single": "口见山小不",
+      "rad": "",
+      "words": [
+        "不客气_búkèqi",
+        "不_bù",
+        "谢谢_xièxie",
+        "再见_zàijiàn"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "谢谢",
+            "你",
+            "！"
+          ],
+          "vi": "Cảm ơn bạn!",
+          "p": [
+            "xièxie",
+            "nǐ",
+            "！"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "不客气",
+            "。"
+          ],
+          "vi": "Không có gì.",
+          "p": [
+            "bú kèqi",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "再见",
+            "！"
+          ],
+          "vi": "Tạm biệt!",
+          "p": [
+            "zàijiàn",
+            "！"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "再见",
+            "！"
+          ],
+          "vi": "Tạm biệt!",
+          "p": [
+            "zàijiàn",
+            "！"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Đáp lại 谢谢 bằng câu nào?",
+          [
+            "不客气",
+            "对不起",
+            "再见"
+          ],
+          0
+        ],
+        [
+          "再见 nghĩa là gì?",
+          [
+            "Xin chào",
+            "Tạm biệt",
+            "Cảm ơn"
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "id": "hsk1-3",
+      "lv": 1,
+      "n": 3,
+      "zh": "你叫什么名字",
+      "vi": "Bạn tên là gì",
+      "page": 14,
+      "img": 34,
+      "topic": "Giới thiệu bản thân",
+      "goals": [
+        "Hỏi và nói tên",
+        "Hỏi nghề nghiệp, quốc tịch"
+      ],
+      "grammar": [
+        [
+          "疑问代词“什么”",
+          "Đại từ nghi vấn 什么 đứng ở vị trí thông tin cần hỏi."
+        ],
+        [
+          "“是”字句",
+          "Câu A 是 B; phủ định A 不是 B."
+        ],
+        [
+          "用“吗”的疑问句",
+          "Câu trần thuật + 吗 → câu hỏi có/không."
+        ]
+      ],
+      "pinyin": [
+        "Phân biệt j q x / z c s",
+        "Phân biệt i u ü",
+        "Biến điệu của 不"
+      ],
+      "single": "月心中人",
+      "rad": "",
+      "words": [
+        "叫_jiào",
+        "老师_lǎoshī",
+        "吗_ma",
+        "名字_míngzi",
+        "人_rén",
+        "什么_shénme",
+        "是_shì",
+        "我_wǒ",
+        "学生_xuésheng",
+        "李月_lǐyuè",
+        "美国_měiguó",
+        "中国_zhōngguó"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "叫",
+            "什么",
+            "名字",
+            "？"
+          ],
+          "vi": "Bạn tên là gì?",
+          "p": [
+            "nǐ",
+            "jiào",
+            "shénme",
+            "míngzi",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "我",
+            "叫",
+            "李月",
+            "。"
+          ],
+          "vi": "Tôi tên là Lý Nguyệt.",
+          "p": [
+            "wǒ",
+            "jiào",
+            "Lǐ Yuè",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "是",
+            "老师",
+            "吗",
+            "？"
+          ],
+          "vi": "Bạn là giáo viên à?",
+          "p": [
+            "nǐ",
+            "shì",
+            "lǎoshī",
+            "ma",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "我",
+            "不",
+            "是",
+            "老师",
+            "，",
+            "我",
+            "是",
+            "学生",
+            "。"
+          ],
+          "vi": "Tôi không phải giáo viên, tôi là học sinh.",
+          "p": [
+            "wǒ",
+            "bú",
+            "shì",
+            "lǎoshī",
+            "，",
+            "wǒ",
+            "shì",
+            "xuésheng",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "B tên là gì?",
+          [
+            "王方",
+            "李月",
+            "大卫"
+          ],
+          1
+        ],
+        [
+          "B là ai?",
+          [
+            "老师",
+            "医生",
+            "学生"
+          ],
+          2
+        ]
+      ]
+    },
+    {
+      "id": "hsk1-4",
+      "lv": 1,
+      "n": 4,
+      "zh": "她是我的汉语老师",
+      "vi": "Cô ấy là giáo viên tiếng Trung của tôi",
+      "page": 22,
+      "img": 42,
+      "topic": "Giới thiệu người khác",
+      "goals": [
+        "Hỏi “ai”, “nước nào”",
+        "Dùng 的 chỉ sở hữu"
+      ],
+      "grammar": [
+        [
+          "疑问代词“谁”“哪”",
+          "谁 hỏi người; 哪 + lượng từ/国 hỏi lựa chọn."
+        ],
+        [
+          "结构助词“的”",
+          "Danh từ/đại từ + 的 + danh từ: sở hữu."
+        ],
+        [
+          "疑问助词“呢”(1)",
+          "Câu ngắn + 呢: “còn … thì sao?”"
+        ]
+      ],
+      "pinyin": [
+        "Phân biệt zh ch sh r",
+        "n và ng",
+        "Biến điệu của 一"
+      ],
+      "single": "七儿几九",
+      "rad": "",
+      "words": [
+        "的_de",
+        "汉语_hànyǔ",
+        "哪_nǎ",
+        "呢_ne",
+        "朋友_péngyou",
+        "谁_shéi",
+        "他_tā",
+        "她_tā",
+        "同学_tóngxué",
+        "国_guó"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "她",
+            "是",
+            "谁",
+            "？"
+          ],
+          "vi": "Cô ấy là ai?",
+          "p": [
+            "tā",
+            "shì",
+            "shéi",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "她",
+            "是",
+            "我",
+            "的",
+            "汉语",
+            "老师",
+            "。"
+          ],
+          "vi": "Cô ấy là giáo viên tiếng Trung của tôi.",
+          "p": [
+            "tā",
+            "shì",
+            "wǒ",
+            "de",
+            "Hànyǔ",
+            "lǎoshī",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "她",
+            "是",
+            "哪",
+            "国",
+            "人",
+            "？"
+          ],
+          "vi": "Cô ấy là người nước nào?",
+          "p": [
+            "tā",
+            "shì",
+            "nǎ",
+            "guó",
+            "rén",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "她",
+            "是",
+            "中国人",
+            "。",
+            "你",
+            "呢",
+            "？"
+          ],
+          "vi": "Cô ấy là người Trung Quốc. Còn bạn?",
+          "p": [
+            "tā",
+            "shì",
+            "Zhōngguórén",
+            "。",
+            "nǐ",
+            "ne",
+            "？"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "我",
+            "是",
+            "越南人",
+            "。"
+          ],
+          "vi": "Tôi là người Việt Nam.",
+          "p": [
+            "wǒ",
+            "shì",
+            "Yuènánrén",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Cô giáo là người nước nào?",
+          [
+            "美国",
+            "中国",
+            "越南"
+          ],
+          1
+        ],
+        [
+          "呢 trong “你呢” mang nghĩa gì?",
+          [
+            "Còn bạn thì sao?",
+            "Bạn có khỏe không?",
+            "Bạn là ai?"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk1-5",
+      "lv": 1,
+      "n": 5,
+      "zh": "她女儿今年二十岁",
+      "vi": "Con gái cô ấy năm nay 20 tuổi",
+      "page": 30,
+      "img": 50,
+      "topic": "Gia đình, tuổi tác",
+      "goals": [
+        "Hỏi số người trong gia đình",
+        "Hỏi tuổi bằng 几岁/多大",
+        "Số đếm dưới 100"
+      ],
+      "grammar": [
+        [
+          "疑问代词“几”",
+          "Hỏi số lượng nhỏ (thường <10), cần lượng từ."
+        ],
+        [
+          "百以内的数字",
+          "Số dưới 100: 十一, 二十, 九十九…"
+        ],
+        [
+          "“了”表变化",
+          "了 cuối câu: tình huống đã thay đổi."
+        ],
+        [
+          "“多+大”表疑问",
+          "多大 hỏi tuổi người lớn/ngang hàng."
+        ]
+      ],
+      "pinyin": [
+        "Âm cuốn lưỡi (儿化)",
+        "Vận mẫu bắt đầu bằng i u ü",
+        "Âm bật hơi / không bật hơi"
+      ],
+      "single": "水女了大",
+      "rad": "",
+      "words": [
+        "八_bā",
+        "大_dà",
+        "多_duō",
+        "二_èr",
+        "几_jǐ",
+        "家_jiā",
+        "九_jiǔ",
+        "了_le",
+        "六_liù",
+        "女儿_nǚér",
+        "七_qī",
+        "三_sān",
+        "十_shí",
+        "四_sì",
+        "岁_suì",
+        "五_wǔ",
+        "一_yī",
+        "有_yǒu",
+        "口_kǒu",
+        "今年_jīnnián"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "家",
+            "有",
+            "几",
+            "口",
+            "人",
+            "？"
+          ],
+          "vi": "Nhà bạn có mấy người?",
+          "p": [
+            "nǐ",
+            "jiā",
+            "yǒu",
+            "jǐ",
+            "kǒu",
+            "rén",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "我",
+            "家",
+            "有",
+            "三",
+            "口",
+            "人",
+            "。"
+          ],
+          "vi": "Nhà tôi có ba người.",
+          "p": [
+            "wǒ",
+            "jiā",
+            "yǒu",
+            "sān",
+            "kǒu",
+            "rén",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "女儿",
+            "几",
+            "岁",
+            "了",
+            "？"
+          ],
+          "vi": "Con gái bạn mấy tuổi rồi?",
+          "p": [
+            "nǐ",
+            "nǚ'ér",
+            "jǐ",
+            "suì",
+            "le",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "她",
+            "今年",
+            "五",
+            "岁",
+            "了",
+            "。"
+          ],
+          "vi": "Năm nay con bé năm tuổi rồi.",
+          "p": [
+            "tā",
+            "jīnnián",
+            "wǔ",
+            "suì",
+            "le",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Nhà B có mấy người?",
+          [
+            "2",
+            "3",
+            "5"
+          ],
+          1
+        ],
+        [
+          "Con gái B mấy tuổi?",
+          [
+            "5",
+            "20",
+            "3"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk1-6",
+      "lv": 1,
+      "n": 6,
+      "zh": "我会说汉语",
+      "vi": "Tôi biết nói tiếng Trung",
+      "page": 40,
+      "img": 60,
+      "topic": "Năng lực, ngôn ngữ, món ăn",
+      "goals": [
+        "Nói về khả năng (会)",
+        "Hỏi cách làm bằng 怎么"
+      ],
+      "grammar": [
+        [
+          "能愿动词“会”(1)",
+          "会 + động từ: biết làm (do học)."
+        ],
+        [
+          "形容词谓语句",
+          "Chủ ngữ + 很 + tính từ (không dùng 是)."
+        ],
+        [
+          "疑问代词“怎么”(1)",
+          "怎么 + động từ: hỏi cách thức."
+        ]
+      ],
+      "pinyin": [
+        "Phối thanh từ hai âm tiết (1)"
+      ],
+      "single": "东我西",
+      "rad": "",
+      "words": [
+        "菜_cài",
+        "读_dú",
+        "很_hěn",
+        "会_huì",
+        "妈妈_māma",
+        "说_shuō",
+        "写_xiě",
+        "怎么_zěnme",
+        "字_zì",
+        "做_zuò",
+        "好吃_hǎochī",
+        "汉字_hànzì"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "会",
+            "说",
+            "汉语",
+            "吗",
+            "？"
+          ],
+          "vi": "Bạn biết nói tiếng Trung không?",
+          "p": [
+            "nǐ",
+            "huì",
+            "shuō",
+            "Hànyǔ",
+            "ma",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "我",
+            "会",
+            "说",
+            "汉语",
+            "。"
+          ],
+          "vi": "Tôi biết nói tiếng Trung.",
+          "p": [
+            "wǒ",
+            "huì",
+            "shuō",
+            "Hànyǔ",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "妈妈",
+            "会",
+            "做",
+            "中国菜",
+            "吗",
+            "？"
+          ],
+          "vi": "Mẹ bạn biết nấu món Trung không?",
+          "p": [
+            "nǐ",
+            "māma",
+            "huì",
+            "zuò",
+            "Zhōngguócài",
+            "ma",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "会",
+            "，",
+            "她",
+            "做",
+            "的",
+            "菜",
+            "很",
+            "好吃",
+            "。"
+          ],
+          "vi": "Biết, món bà nấu rất ngon.",
+          "p": [
+            "huì",
+            "，",
+            "tā",
+            "zuò",
+            "de",
+            "cài",
+            "hěn",
+            "hǎochī",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Ai biết nấu món Trung?",
+          [
+            "B",
+            "Mẹ của B",
+            "A"
+          ],
+          1
+        ],
+        [
+          "“很好吃” nghĩa là gì?",
+          [
+            "rất ngon",
+            "rất đẹp",
+            "rất nhiều"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk1-7",
+      "lv": 1,
+      "n": 7,
+      "zh": "今天几号",
+      "vi": "Hôm nay ngày mấy",
+      "page": 48,
+      "img": 68,
+      "topic": "Ngày tháng",
+      "goals": [
+        "Nói ngày, tháng, thứ",
+        "Câu liên động 去 + nơi + làm gì"
+      ],
+      "grammar": [
+        [
+          "日期的表达(1)",
+          "Thứ tự: 月 → 日/号 → 星期."
+        ],
+        [
+          "名词谓语句",
+          "Câu vị ngữ danh từ: 今天九月一号。"
+        ],
+        [
+          "连动句(1)",
+          "去 + nơi chốn + việc làm."
+        ]
+      ],
+      "pinyin": [
+        "Phối thanh từ hai âm tiết (2)"
+      ],
+      "single": "四五书",
+      "rad": "氵讠",
+      "words": [
+        "号_hào",
+        "今天_jīntiān",
+        "看_kàn",
+        "明天_míngtiān",
+        "请_qǐng",
+        "去_qù",
+        "书_shū",
+        "星期_xīngqī",
+        "学校_xuéxiào",
+        "月_yuè",
+        "昨天_zuótiān",
+        "问_wèn"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "今天",
+            "几",
+            "月",
+            "几",
+            "号",
+            "？"
+          ],
+          "vi": "Hôm nay ngày mấy tháng mấy?",
+          "p": [
+            "jīntiān",
+            "jǐ",
+            "yuè",
+            "jǐ",
+            "hào",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "今天",
+            "九",
+            "月",
+            "一",
+            "号",
+            "，",
+            "星期",
+            "三",
+            "。"
+          ],
+          "vi": "Hôm nay mùng 1 tháng 9, thứ Tư.",
+          "p": [
+            "jīntiān",
+            "jiǔ",
+            "yuè",
+            "yī",
+            "hào",
+            "，",
+            "xīngqī",
+            "sān",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "明天",
+            "你",
+            "去",
+            "学校",
+            "吗",
+            "？"
+          ],
+          "vi": "Mai bạn có đến trường không?",
+          "p": [
+            "míngtiān",
+            "nǐ",
+            "qù",
+            "xuéxiào",
+            "ma",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "去",
+            "，",
+            "我",
+            "去",
+            "学校",
+            "看",
+            "书",
+            "。"
+          ],
+          "vi": "Có, tôi đến trường đọc sách.",
+          "p": [
+            "qù",
+            "，",
+            "wǒ",
+            "qù",
+            "xuéxiào",
+            "kàn",
+            "shū",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Hôm nay là thứ mấy?",
+          [
+            "Thứ Ba",
+            "Thứ Tư",
+            "Thứ Năm"
+          ],
+          1
+        ],
+        [
+          "Ngày mai B đến trường làm gì?",
+          [
+            "看书",
+            "看电影",
+            "工作"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk1-8",
+      "lv": 1,
+      "n": 8,
+      "zh": "我想喝茶",
+      "vi": "Tôi muốn uống trà",
+      "page": 56,
+      "img": 76,
+      "topic": "Ăn uống, mua sắm",
+      "goals": [
+        "Nói mong muốn bằng 想",
+        "Hỏi giá tiền",
+        "Dùng lượng từ 个, 口"
+      ],
+      "grammar": [
+        [
+          "能愿动词“想”",
+          "想 + động từ: muốn làm."
+        ],
+        [
+          "疑问代词“多少”",
+          "Hỏi số lượng/giá: 多少钱."
+        ],
+        [
+          "量词“个”“口”",
+          "Số + lượng từ + danh từ."
+        ],
+        [
+          "钱数的表达",
+          "…块(钱); văn viết 元."
+        ]
+      ],
+      "pinyin": [
+        "Phối thanh từ hai âm tiết (3)"
+      ],
+      "single": "少个",
+      "rad": "钅口",
+      "words": [
+        "杯子_bēizi",
+        "茶_chá",
+        "吃_chī",
+        "多少_duōshao",
+        "个_gè",
+        "喝_hē",
+        "块_kuài",
+        "买_mǎi",
+        "米饭_mǐfàn",
+        "那_nà",
+        "钱_qián",
+        "商店_shāngdiàn",
+        "下午_xiàwǔ",
+        "想_xiǎng",
+        "这_zhè"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "想",
+            "喝",
+            "什么",
+            "？"
+          ],
+          "vi": "Bạn muốn uống gì?",
+          "p": [
+            "nǐ",
+            "xiǎng",
+            "hē",
+            "shénme",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "我",
+            "想",
+            "喝",
+            "茶",
+            "。"
+          ],
+          "vi": "Tôi muốn uống trà.",
+          "p": [
+            "wǒ",
+            "xiǎng",
+            "hē",
+            "chá",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "这",
+            "个",
+            "杯子",
+            "多少",
+            "钱",
+            "？"
+          ],
+          "vi": "Cái cốc này bao nhiêu tiền?",
+          "p": [
+            "zhè",
+            "ge",
+            "bēizi",
+            "duōshao",
+            "qián",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "二十八",
+            "块",
+            "。"
+          ],
+          "vi": "28 đồng.",
+          "p": [
+            "èrshíbā",
+            "kuài",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "B muốn uống gì?",
+          [
+            "水",
+            "茶",
+            "咖啡"
+          ],
+          1
+        ],
+        [
+          "Cái cốc giá bao nhiêu?",
+          [
+            "18 đồng",
+            "28 đồng",
+            "8 đồng"
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "id": "hsk1-9",
+      "lv": 1,
+      "n": 9,
+      "zh": "你儿子在哪儿工作",
+      "vi": "Con trai bạn làm việc ở đâu",
+      "page": 64,
+      "img": 84,
+      "topic": "Nơi chốn, công việc",
+      "goals": [
+        "Hỏi vị trí với 在, 哪儿",
+        "Nói nơi làm việc"
+      ],
+      "grammar": [
+        [
+          "动词“在”",
+          "A 在 + nơi chốn: A ở đâu."
+        ],
+        [
+          "疑问代词“哪儿”",
+          "Hỏi nơi chốn."
+        ],
+        [
+          "介词“在”",
+          "在 + nơi chốn + động từ."
+        ],
+        [
+          "疑问助词“呢”(2)",
+          "Hỏi vị trí: 我的猫呢?"
+        ]
+      ],
+      "pinyin": [
+        "Phối thanh từ hai âm tiết (4)"
+      ],
+      "single": "在子工",
+      "rad": "辶门",
+      "words": [
+        "爸爸_bàba",
+        "儿子_érzi",
+        "工作_gōngzuò",
+        "狗_gǒu",
+        "猫_māo",
+        "哪儿_nǎr",
+        "下_xià",
+        "小_xiǎo",
+        "医生_yīshēng",
+        "医院_yīyuàn",
+        "椅子_yǐzi",
+        "在_zài",
+        "那儿_nàr",
+        "下面_xiàmiàn"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "儿子",
+            "在",
+            "哪儿",
+            "工作",
+            "？"
+          ],
+          "vi": "Con trai bạn làm việc ở đâu?",
+          "p": [
+            "nǐ",
+            "érzi",
+            "zài",
+            "nǎr",
+            "gōngzuò",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "他",
+            "在",
+            "医院",
+            "工作",
+            "，",
+            "他",
+            "是",
+            "医生",
+            "。"
+          ],
+          "vi": "Nó làm ở bệnh viện, nó là bác sĩ.",
+          "p": [
+            "tā",
+            "zài",
+            "yīyuàn",
+            "gōngzuò",
+            "，",
+            "tā",
+            "shì",
+            "yīshēng",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "我",
+            "的",
+            "猫",
+            "呢",
+            "？"
+          ],
+          "vi": "Con mèo của tôi đâu?",
+          "p": [
+            "wǒ",
+            "de",
+            "māo",
+            "ne",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "在",
+            "椅子",
+            "下面",
+            "。"
+          ],
+          "vi": "Ở dưới ghế.",
+          "p": [
+            "zài",
+            "yǐzi",
+            "xiàmiàn",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Con trai B làm nghề gì?",
+          [
+            "老师",
+            "医生",
+            "学生"
+          ],
+          1
+        ],
+        [
+          "Con mèo ở đâu?",
+          [
+            "桌子上",
+            "椅子下面",
+            "医院"
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "id": "hsk1-10",
+      "lv": 1,
+      "n": 10,
+      "zh": "我能坐这儿吗",
+      "vi": "Tôi có thể ngồi đây không",
+      "page": 72,
+      "img": 92,
+      "topic": "Vị trí, xin phép",
+      "goals": [
+        "Câu chữ 有 chỉ sự tồn tại",
+        "Xin phép bằng 能, 请"
+      ],
+      "grammar": [
+        [
+          "“有”字句：表示存在",
+          "Nơi chốn + 有 + vật."
+        ],
+        [
+          "连词“和”",
+          "Nối danh từ: A 和 B."
+        ],
+        [
+          "能愿动词“能”",
+          "能 + động từ: có thể/được phép."
+        ],
+        [
+          "用“请”的祈使句",
+          "请 + động từ: mời/xin."
+        ]
+      ],
+      "pinyin": [
+        "Thanh nhẹ",
+        "Từ lặp",
+        "Hậu tố 们 子 头"
+      ],
+      "single": "上下本末",
+      "rad": "囗礻",
+      "words": [
+        "本_běn",
+        "电脑_diànnǎo",
+        "和_hé",
+        "后面_hòumiàn",
+        "里_li",
+        "没有_méiyǒu",
+        "能_néng",
+        "前面_qiánmiàn",
+        "上_shang",
+        "桌子_zhuōzi",
+        "坐_zuò",
+        "王方_wángfāng",
+        "谢朋_xièpéng",
+        "没_méi",
+        "这儿_zhèr"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "我",
+            "能",
+            "坐",
+            "这儿",
+            "吗",
+            "？"
+          ],
+          "vi": "Tôi ngồi đây được không?",
+          "p": [
+            "wǒ",
+            "néng",
+            "zuò",
+            "zhèr",
+            "ma",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "请",
+            "坐",
+            "。"
+          ],
+          "vi": "Mời ngồi.",
+          "p": [
+            "qǐng",
+            "zuò",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "桌子",
+            "上",
+            "有",
+            "什么",
+            "？"
+          ],
+          "vi": "Trên bàn có gì?",
+          "p": [
+            "zhuōzi",
+            "shang",
+            "yǒu",
+            "shénme",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "有",
+            "一个",
+            "电脑",
+            "和",
+            "一",
+            "本",
+            "书",
+            "。"
+          ],
+          "vi": "Có một máy tính và một quyển sách.",
+          "p": [
+            "yǒu",
+            "yí ge",
+            "diànnǎo",
+            "hé",
+            "yì",
+            "běn",
+            "shū",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Trên bàn có gì?",
+          [
+            "电脑和书",
+            "杯子",
+            "猫和狗"
+          ],
+          0
+        ],
+        [
+          "“请坐” nghĩa là gì?",
+          [
+            "Mời ngồi",
+            "Xin lỗi",
+            "Ngồi đâu"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk1-11",
+      "lv": 1,
+      "n": 11,
+      "zh": "现在几点",
+      "vi": "Bây giờ là mấy giờ",
+      "page": 82,
+      "img": 102,
+      "topic": "Thời gian",
+      "goals": [
+        "Nói giờ",
+        "Dùng từ chỉ thời gian làm trạng ngữ"
+      ],
+      "grammar": [
+        [
+          "时间的表达",
+          "…点…分; 中午, 下午."
+        ],
+        [
+          "时间词做状语",
+          "Từ thời gian đứng trước động từ (hoặc đầu câu)."
+        ],
+        [
+          "名词“前”",
+          "Thời gian + 前: trước…"
+        ]
+      ],
+      "pinyin": [
+        "Chức năng của thanh nhẹ"
+      ],
+      "single": "午电",
+      "rad": "阝亻",
+      "words": [
+        "点_diǎn",
+        "电影_diànyǐng",
+        "回_huí",
+        "时候_shíhou",
+        "我们_wǒmen",
+        "现在_xiànzài",
+        "中午_zhōngwǔ",
+        "住_zhù",
+        "北京_běijīng",
+        "吃饭_chīfàn",
+        "分_fēn",
+        "前_qián"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "现在",
+            "几",
+            "点",
+            "？"
+          ],
+          "vi": "Bây giờ mấy giờ?",
+          "p": [
+            "xiànzài",
+            "jǐ",
+            "diǎn",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "现在",
+            "十",
+            "点",
+            "十",
+            "分",
+            "。"
+          ],
+          "vi": "Bây giờ 10 giờ 10.",
+          "p": [
+            "xiànzài",
+            "shí",
+            "diǎn",
+            "shí",
+            "fēn",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "什么",
+            "时候",
+            "回",
+            "家",
+            "？"
+          ],
+          "vi": "Khi nào bạn về nhà?",
+          "p": [
+            "nǐ",
+            "shénme",
+            "shíhou",
+            "huí",
+            "jiā",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "我",
+            "下午",
+            "三",
+            "点",
+            "回",
+            "家",
+            "。"
+          ],
+          "vi": "Ba giờ chiều tôi về nhà.",
+          "p": [
+            "wǒ",
+            "xiàwǔ",
+            "sān",
+            "diǎn",
+            "huí",
+            "jiā",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Bây giờ là mấy giờ?",
+          [
+            "10:10",
+            "3:00",
+            "10:00"
+          ],
+          0
+        ],
+        [
+          "B về nhà lúc nào?",
+          [
+            "中午",
+            "下午三点",
+            "晚上"
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "id": "hsk1-12",
+      "lv": 1,
+      "n": 12,
+      "zh": "明天天气怎么样",
+      "vi": "Ngày mai thời tiết thế nào",
+      "page": 90,
+      "img": 110,
+      "topic": "Thời tiết, sức khỏe",
+      "goals": [
+        "Hỏi thời tiết",
+        "Câu vị ngữ chủ vị"
+      ],
+      "grammar": [
+        [
+          "疑问代词“怎么样”",
+          "Hỏi tình trạng/ý kiến."
+        ],
+        [
+          "主谓谓语句",
+          "北京天气很冷 — vị ngữ là cụm chủ-vị."
+        ],
+        [
+          "程度副词“太”",
+          "太 + tính từ + 了."
+        ],
+        [
+          "能愿动词“会”(2)",
+          "会: dự đoán khả năng xảy ra."
+        ]
+      ],
+      "pinyin": [
+        "Phối thanh từ ba âm tiết (1)"
+      ],
+      "single": "天气雨",
+      "rad": "女饣",
+      "words": [
+        "爱_ài",
+        "来_lái",
+        "冷_lěng",
+        "热_rè",
+        "水_shuǐ",
+        "水果_shuǐguǒ",
+        "太_tài",
+        "天气_tiānqì",
+        "下_xià",
+        "下雨_xiàyǔ",
+        "小姐_xiǎojiě",
+        "些_xiē",
+        "怎么样_zěnmeyàng",
+        "身体_shēntǐ",
+        "太……了_tàile",
+        "雨_yǔ"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "明天",
+            "天气",
+            "怎么样",
+            "？"
+          ],
+          "vi": "Mai thời tiết thế nào?",
+          "p": [
+            "míngtiān",
+            "tiānqì",
+            "zěnmeyàng",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "明天",
+            "会",
+            "下雨",
+            "，",
+            "很",
+            "冷",
+            "。"
+          ],
+          "vi": "Mai sẽ mưa, rất lạnh.",
+          "p": [
+            "míngtiān",
+            "huì",
+            "xià yǔ",
+            "，",
+            "hěn",
+            "lěng",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "身体",
+            "怎么样",
+            "？"
+          ],
+          "vi": "Sức khỏe bạn thế nào?",
+          "p": [
+            "nǐ",
+            "shēntǐ",
+            "zěnmeyàng",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "太",
+            "好",
+            "了",
+            "！",
+            "谢谢",
+            "。"
+          ],
+          "vi": "Tốt lắm! Cảm ơn.",
+          "p": [
+            "tài",
+            "hǎo",
+            "le",
+            "！",
+            "xièxie",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Ngày mai thời tiết thế nào?",
+          [
+            "很热",
+            "会下雨",
+            "很好"
+          ],
+          1
+        ],
+        [
+          "“太好了” nghĩa là?",
+          [
+            "tuyệt quá",
+            "không tốt",
+            "hơi tốt"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk1-13",
+      "lv": 1,
+      "n": 13,
+      "zh": "他在学做中国菜呢",
+      "vi": "Anh ấy đang học nấu món Trung",
+      "page": 98,
+      "img": 118,
+      "topic": "Hoạt động đang diễn ra, gọi điện",
+      "goals": [
+        "Diễn tả hành động đang diễn ra",
+        "Nói số điện thoại",
+        "Đề nghị với 吧"
+      ],
+      "grammar": [
+        [
+          "叹词“喂”",
+          "Dùng khi nghe điện thoại."
+        ],
+        [
+          "“在……呢”",
+          "在 + động từ + 呢: đang làm."
+        ],
+        [
+          "电话号码的表达",
+          "Đọc từng chữ số; 1 đọc yāo."
+        ],
+        [
+          "语气助词“吧”",
+          "Đề nghị, phỏng đoán."
+        ]
+      ],
+      "pinyin": [
+        "Phối thanh từ ba âm tiết (2)"
+      ],
+      "single": "日目习",
+      "rad": "日目",
+      "words": [
+        "打电话_dǎdiànhuà",
+        "电视_diànshì",
+        "上午_shàngwǔ",
+        "睡觉_shuìjiào",
+        "喂_wèi",
+        "喜欢_xǐhuan",
+        "学习_xuéxí",
+        "大卫_dàwèi",
+        "吧_ba",
+        "给_gěi",
+        "也_yě",
+        "学_xué"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "喂",
+            "，",
+            "大卫",
+            "在",
+            "吗",
+            "？"
+          ],
+          "vi": "A lô, David có đó không?",
+          "p": [
+            "wèi",
+            "，",
+            "Dàwèi",
+            "zài",
+            "ma",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "他",
+            "在",
+            "学",
+            "做",
+            "中国菜",
+            "呢",
+            "。"
+          ],
+          "vi": "Anh ấy đang học nấu món Trung.",
+          "p": [
+            "tā",
+            "zài",
+            "xué",
+            "zuò",
+            "Zhōngguócài",
+            "ne",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "好",
+            "，",
+            "我",
+            "下午",
+            "给",
+            "他",
+            "打",
+            "电话",
+            "吧",
+            "。"
+          ],
+          "vi": "Được, chiều tôi gọi lại cho anh ấy nhé.",
+          "p": [
+            "hǎo",
+            "，",
+            "wǒ",
+            "xiàwǔ",
+            "gěi",
+            "tā",
+            "dǎ",
+            "diànhuà",
+            "ba",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "David đang làm gì?",
+          [
+            "看电视",
+            "学做中国菜",
+            "睡觉"
+          ],
+          1
+        ],
+        [
+          "A sẽ làm gì?",
+          [
+            "下午打电话",
+            "去他家",
+            "写信"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk1-14",
+      "lv": 1,
+      "n": 14,
+      "zh": "她买了不少衣服",
+      "vi": "Cô ấy đã mua khá nhiều quần áo",
+      "page": 104,
+      "img": 124,
+      "topic": "Mua sắm, sự việc đã xảy ra",
+      "goals": [
+        "了 chỉ hoàn thành",
+        "Danh từ 后, phó từ 都"
+      ],
+      "grammar": [
+        [
+          "“了”表发生或完成",
+          "Động từ + 了: hành động đã xảy ra."
+        ],
+        [
+          "名词“后”",
+          "Sự việc + 后: sau khi."
+        ],
+        [
+          "语气助词“啊”",
+          "Tăng sắc thái cảm thán."
+        ],
+        [
+          "副词“都”",
+          "Tổng kết: đều."
+        ]
+      ],
+      "pinyin": [
+        "Phối thanh từ ba âm tiết (3)"
+      ],
+      "single": "开车回",
+      "rad": "月扌",
+      "words": [
+        "东西_dōngxi",
+        "都_dōu",
+        "分钟_fēnzhōng",
+        "开_kāi",
+        "看见_kànjiàn",
+        "漂亮_piàoliang",
+        "苹果_píngguǒ",
+        "少_shǎo",
+        "先生_xiānsheng",
+        "衣服_yīfu",
+        "一点儿_yìdiǎnr",
+        "张_zhāng",
+        "啊_a",
+        "不少_bùshǎo",
+        "车_chē",
+        "后_hòu",
+        "回来_huílai",
+        "这些_zhèxiē"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "买",
+            "什么",
+            "了",
+            "？"
+          ],
+          "vi": "Bạn đã mua gì?",
+          "p": [
+            "nǐ",
+            "mǎi",
+            "shénme",
+            "le",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "我",
+            "买",
+            "了",
+            "一些",
+            "苹果",
+            "和",
+            "一",
+            "件",
+            "衣服",
+            "。"
+          ],
+          "vi": "Tôi mua ít táo và một bộ quần áo.",
+          "p": [
+            "wǒ",
+            "mǎi",
+            "le",
+            "yìxiē",
+            "píngguǒ",
+            "hé",
+            "yí",
+            "jiàn",
+            "yīfu",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "这",
+            "件",
+            "衣服",
+            "真",
+            "漂亮",
+            "啊",
+            "！"
+          ],
+          "vi": "Bộ đồ này đẹp thật!",
+          "p": [
+            "zhè",
+            "jiàn",
+            "yīfu",
+            "zhēn",
+            "piàoliang",
+            "a",
+            "！"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "这些",
+            "都",
+            "很",
+            "便宜",
+            "。"
+          ],
+          "vi": "Mấy thứ này đều rất rẻ.",
+          "p": [
+            "zhèxiē",
+            "dōu",
+            "hěn",
+            "piányi",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "B đã mua gì?",
+          [
+            "苹果和衣服",
+            "杯子",
+            "电脑"
+          ],
+          0
+        ],
+        [
+          "都 trong câu cuối nghĩa là?",
+          [
+            "đều",
+            "cũng",
+            "rất"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk1-15",
+      "lv": 1,
+      "n": 15,
+      "zh": "我是坐飞机来的",
+      "vi": "Tôi đến bằng máy bay",
+      "page": 112,
+      "img": 132,
+      "topic": "Đi lại, làm quen",
+      "goals": [
+        "Nhấn mạnh thời gian/địa điểm/cách thức bằng 是……的",
+        "Nói ngày tháng năm"
+      ],
+      "grammar": [
+        [
+          "“是……的”句",
+          "Nhấn mạnh thời gian, nơi chốn, phương tiện của việc đã xảy ra."
+        ],
+        [
+          "日期的表达(2)",
+          "年 → 月 → 日/号 → 星期."
+        ]
+      ],
+      "pinyin": [
+        "Phối thanh từ ba âm tiết (4)"
+      ],
+      "single": "年出飞",
+      "rad": "艹宀",
+      "words": [
+        "出租车_chūzūchē",
+        "饭店_fàndiàn",
+        "飞机_fēijī",
+        "高兴_gāoxìng",
+        "年_nián",
+        "认识_rènshi",
+        "听_tīng",
+        "一起_yìqǐ",
+        "大学_dàxué"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "认识",
+            "你",
+            "很",
+            "高兴",
+            "！"
+          ],
+          "vi": "Rất vui được quen bạn!",
+          "p": [
+            "rènshi",
+            "nǐ",
+            "hěn",
+            "gāoxìng",
+            "！"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "我",
+            "也",
+            "很",
+            "高兴",
+            "。"
+          ],
+          "vi": "Tôi cũng rất vui.",
+          "p": [
+            "wǒ",
+            "yě",
+            "hěn",
+            "gāoxìng",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "是",
+            "怎么",
+            "来",
+            "的",
+            "？"
+          ],
+          "vi": "Bạn đến bằng cách nào?",
+          "p": [
+            "nǐ",
+            "shì",
+            "zěnme",
+            "lái",
+            "de",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "我",
+            "是",
+            "坐",
+            "飞机",
+            "来",
+            "的",
+            "。"
+          ],
+          "vi": "Tôi đến bằng máy bay.",
+          "p": [
+            "wǒ",
+            "shì",
+            "zuò",
+            "fēijī",
+            "lái",
+            "de",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "B đến bằng gì?",
+          [
+            "出租车",
+            "飞机",
+            "火车"
+          ],
+          1
+        ],
+        [
+          "Câu 是……的 nhấn mạnh điều gì ở đây?",
+          [
+            "Phương tiện",
+            "Thời gian",
+            "Người"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk2-1",
+      "lv": 2,
+      "n": 1,
+      "zh": "九月去北京旅游最好",
+      "vi": "Tháng chín đi Bắc Kinh du lịch là tốt nhất",
+      "page": 15,
+      "img": 15,
+      "topic": "Du lịch, sở thích, thể thao",
+      "goals": [
+        "Dùng 要 diễn tả mong muốn",
+        "Phó từ 最",
+        "Ước lượng bằng 几, 多"
+      ],
+      "grammar": [
+        [
+          "助动词“要”",
+          "要 + động từ: muốn, cần."
+        ],
+        [
+          "程度副词“最”",
+          "最 + tính từ: nhất."
+        ],
+        [
+          "概数的表达：几、多",
+          "十几个人, 二十多岁."
+        ]
+      ],
+      "pinyin": [
+        "Trọng âm từ hai âm tiết"
+      ],
+      "single": "为也",
+      "rad": "王⻊",
+      "words": [
+        "也_yě",
+        "一起_yìqǐ",
+        "觉得_juéde",
+        "旅游_lǚyóu",
+        "它_tā",
+        "踢足球_tīzúqiú",
+        "为什么_wèishénme",
+        "新_xīn",
+        "眼睛_yǎnjing",
+        "要_yào",
+        "运动_yùndòng",
+        "最_zuì",
+        "花花_huāhua"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "觉得",
+            "几",
+            "月",
+            "去",
+            "北京",
+            "旅游",
+            "最",
+            "好",
+            "？"
+          ],
+          "vi": "Bạn thấy tháng mấy đi Bắc Kinh du lịch là tốt nhất?",
+          "p": [
+            "nǐ",
+            "juéde",
+            "jǐ",
+            "yuè",
+            "qù",
+            "Běijīng",
+            "lǚyóu",
+            "zuì",
+            "hǎo",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "九",
+            "月",
+            "最",
+            "好",
+            "，",
+            "天气",
+            "不",
+            "冷",
+            "也",
+            "不",
+            "热",
+            "。"
+          ],
+          "vi": "Tháng chín tốt nhất, trời không lạnh cũng không nóng.",
+          "p": [
+            "jiǔ",
+            "yuè",
+            "zuì",
+            "hǎo",
+            "，",
+            "tiānqì",
+            "bù",
+            "lěng",
+            "yě",
+            "bú",
+            "rè",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "喜欢",
+            "什么",
+            "运动",
+            "？"
+          ],
+          "vi": "Bạn thích môn thể thao nào?",
+          "p": [
+            "nǐ",
+            "xǐhuan",
+            "shénme",
+            "yùndòng",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "我",
+            "喜欢",
+            "踢足球",
+            "，",
+            "你",
+            "要",
+            "一起",
+            "去",
+            "吗",
+            "？"
+          ],
+          "vi": "Tôi thích đá bóng, bạn muốn đi cùng không?",
+          "p": [
+            "wǒ",
+            "xǐhuan",
+            "tī zúqiú",
+            "，",
+            "nǐ",
+            "yào",
+            "yìqǐ",
+            "qù",
+            "ma",
+            "？"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Tháng nào đi Bắc Kinh tốt nhất?",
+          [
+            "七月",
+            "九月",
+            "十二月"
+          ],
+          1
+        ],
+        [
+          "B thích môn gì?",
+          [
+            "踢足球",
+            "游泳",
+            "跑步"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk2-2",
+      "lv": 2,
+      "n": 2,
+      "zh": "我每天六点起床",
+      "vi": "Hàng ngày tôi thức dậy lúc 6 giờ",
+      "page": 23,
+      "img": 23,
+      "topic": "Sinh hoạt hằng ngày, sức khỏe",
+      "goals": [
+        "Câu hỏi 是不是",
+        "Đại từ 每",
+        "Hỏi mức độ bằng 多"
+      ],
+      "grammar": [
+        [
+          "用“是不是”的问句",
+          "Xác nhận giả định: 你是不是生病了?"
+        ],
+        [
+          "代词“每”",
+          "每 + (lượng từ) + danh từ (+都)."
+        ],
+        [
+          "疑问代词“多”",
+          "多 + 高/大/长: bao nhiêu."
+        ]
+      ],
+      "pinyin": [
+        "Trọng âm từ ba âm tiết"
+      ],
+      "single": "生高",
+      "rad": "⺮火",
+      "words": [
+        "身体_shēntǐ",
+        "出_chū",
+        "高_gāo",
+        "忙_máng",
+        "每_měi",
+        "跑步_pǎobù",
+        "起床_qǐchuáng",
+        "生病_shēngbìng",
+        "时间_shíjiān",
+        "休息_xiūxi",
+        "药_yào",
+        "早上_zǎoshang",
+        "知道_zhīdào",
+        "米_mǐ",
+        "出院_chūyuàn"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "每",
+            "天",
+            "几",
+            "点",
+            "起床",
+            "？"
+          ],
+          "vi": "Mỗi ngày bạn dậy lúc mấy giờ?",
+          "p": [
+            "nǐ",
+            "měi",
+            "tiān",
+            "jǐ",
+            "diǎn",
+            "qǐ chuáng",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "我",
+            "每",
+            "天",
+            "六",
+            "点",
+            "起床",
+            "，",
+            "早上",
+            "去",
+            "跑步",
+            "。"
+          ],
+          "vi": "Tôi dậy lúc 6 giờ, sáng đi chạy bộ.",
+          "p": [
+            "wǒ",
+            "měi",
+            "tiān",
+            "liù",
+            "diǎn",
+            "qǐ chuáng",
+            "，",
+            "zǎoshang",
+            "qù",
+            "pǎo bù",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "是不是",
+            "生病",
+            "了",
+            "？"
+          ],
+          "vi": "Có phải bạn bị ốm không?",
+          "p": [
+            "nǐ",
+            "shì bu shì",
+            "shēng bìng",
+            "le",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "是",
+            "，",
+            "我",
+            "要",
+            "吃",
+            "药",
+            "，",
+            "休息",
+            "一下",
+            "。"
+          ],
+          "vi": "Phải, tôi phải uống thuốc, nghỉ ngơi một chút.",
+          "p": [
+            "shì",
+            "，",
+            "wǒ",
+            "yào",
+            "chī",
+            "yào",
+            "，",
+            "xiūxi",
+            "yíxià",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "B dậy lúc mấy giờ?",
+          [
+            "5点",
+            "6点",
+            "7点"
+          ],
+          1
+        ],
+        [
+          "B cần làm gì?",
+          [
+            "吃药休息",
+            "去上班",
+            "跑步"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk2-3",
+      "lv": 2,
+      "n": 3,
+      "zh": "左边那个红色的是我的",
+      "vi": "Cái màu đỏ bên trái là của tôi",
+      "page": 31,
+      "img": 31,
+      "topic": "Màu sắc, đồ vật, sở hữu",
+      "goals": [
+        "Cụm chữ 的 thay danh từ",
+        "Động từ + 一下",
+        "Phó từ 真"
+      ],
+      "grammar": [
+        [
+          "“的”字短语",
+          "红色的 = cái màu đỏ."
+        ],
+        [
+          "一下",
+          "Động từ + 一下: làm một chút."
+        ],
+        [
+          "语气副词“真”",
+          "真 + tính từ: thật là."
+        ]
+      ],
+      "pinyin": [
+        "Trọng âm từ bốn âm tiết"
+      ],
+      "single": "手丈夫",
+      "rad": "木刂",
+      "words": [
+        "报纸_bàozhǐ",
+        "房间_fángjiān",
+        "红_hóng",
+        "牛奶_niúnǎi",
+        "旁边_pángbiān",
+        "千_qiān",
+        "手表_shǒubiǎo",
+        "送_sòng",
+        "颜色_yánsè",
+        "一下_yíxià",
+        "丈夫_zhàngfu",
+        "真_zhēn",
+        "左边_zuǒbian",
+        "粉色_fěnsè",
+        "粉_fěn",
+        "红色_hóngsè"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "哪",
+            "个",
+            "手机",
+            "是",
+            "你",
+            "的",
+            "？"
+          ],
+          "vi": "Cái điện thoại nào là của bạn?",
+          "p": [
+            "nǎ",
+            "ge",
+            "shǒujī",
+            "shì",
+            "nǐ",
+            "de",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "左边",
+            "那",
+            "个",
+            "红色",
+            "的",
+            "是",
+            "我",
+            "的",
+            "。"
+          ],
+          "vi": "Cái màu đỏ bên trái là của tôi.",
+          "p": [
+            "zuǒbian",
+            "nà",
+            "ge",
+            "hóngsè",
+            "de",
+            "shì",
+            "wǒ",
+            "de",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "的",
+            "手表",
+            "真",
+            "漂亮",
+            "，",
+            "我",
+            "看",
+            "一下",
+            "。"
+          ],
+          "vi": "Đồng hồ của bạn đẹp thật, cho tôi xem chút.",
+          "p": [
+            "nǐ",
+            "de",
+            "shǒubiǎo",
+            "zhēn",
+            "piàoliang",
+            "，",
+            "wǒ",
+            "kàn",
+            "yíxià",
+            "。"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "这",
+            "是",
+            "我",
+            "丈夫",
+            "送",
+            "我",
+            "的",
+            "。"
+          ],
+          "vi": "Cái này chồng tôi tặng.",
+          "p": [
+            "zhè",
+            "shì",
+            "wǒ",
+            "zhàngfu",
+            "sòng",
+            "wǒ",
+            "de",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Điện thoại của B màu gì?",
+          [
+            "白色",
+            "红色",
+            "黑色"
+          ],
+          1
+        ],
+        [
+          "Ai tặng B đồng hồ?",
+          [
+            "丈夫",
+            "妈妈",
+            "朋友"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk2-4",
+      "lv": 2,
+      "n": 4,
+      "zh": "这个工作是他帮我介绍的",
+      "vi": "Công việc này là anh ấy giúp tôi giới thiệu",
+      "page": 39,
+      "img": 39,
+      "topic": "Sinh nhật, công việc",
+      "goals": [
+        "是……的 nhấn mạnh người thực hiện",
+        "……的时候",
+        "Phó từ 已经"
+      ],
+      "grammar": [
+        [
+          "“是……的”：强调施事",
+          "Nhấn mạnh ai làm việc đã xảy ra."
+        ],
+        [
+          "表示时间：……的时候",
+          "Khi…: 我吃饭的时候."
+        ],
+        [
+          "时间副词“已经”",
+          "已经 + V + 了."
+        ]
+      ],
+      "pinyin": [
+        "Trọng âm ngữ pháp (1)"
+      ],
+      "single": "两乐长",
+      "rad": "纟忄",
+      "words": [
+        "给_gěi",
+        "问_wèn",
+        "长_cháng",
+        "非常_fēicháng",
+        "介绍_jièshào",
+        "开始_kāishǐ",
+        "快乐_kuàilè",
+        "两_liǎng",
+        "生日_shēngrì",
+        "晚上_wǎnshang",
+        "已经_yǐjīng",
+        "接_jiē",
+        "帮_bāng"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "生日",
+            "快乐",
+            "！",
+            "这",
+            "是",
+            "送",
+            "你",
+            "的",
+            "。"
+          ],
+          "vi": "Chúc mừng sinh nhật! Cái này tặng bạn.",
+          "p": [
+            "shēngrì",
+            "kuàilè",
+            "！",
+            "zhè",
+            "shì",
+            "sòng",
+            "nǐ",
+            "de",
+            "。"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "谢谢",
+            "！",
+            "你",
+            "已经",
+            "开始",
+            "工作",
+            "了",
+            "吗",
+            "？"
+          ],
+          "vi": "Cảm ơn! Bạn đã bắt đầu đi làm rồi à?",
+          "p": [
+            "xièxie",
+            "！",
+            "nǐ",
+            "yǐjīng",
+            "kāishǐ",
+            "gōngzuò",
+            "le",
+            "ma",
+            "？"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "是",
+            "，",
+            "这",
+            "个",
+            "工作",
+            "是",
+            "我",
+            "哥哥",
+            "帮",
+            "我",
+            "介绍",
+            "的",
+            "。"
+          ],
+          "vi": "Ừ, công việc này là anh tôi giới thiệu giúp.",
+          "p": [
+            "shì",
+            "，",
+            "zhè",
+            "ge",
+            "gōngzuò",
+            "shì",
+            "wǒ",
+            "gēge",
+            "bāng",
+            "wǒ",
+            "jièshào",
+            "de",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Ai giới thiệu công việc cho A?",
+          [
+            "哥哥",
+            "老师",
+            "朋友"
+          ],
+          0
+        ],
+        [
+          "已经 nghĩa là?",
+          [
+            "đã",
+            "sắp",
+            "đang"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk2-5",
+      "lv": 2,
+      "n": 5,
+      "zh": "就买这件吧",
+      "vi": "Mua chiếc này đi",
+      "page": 47,
+      "img": 47,
+      "topic": "Mua sắm, ăn uống",
+      "goals": [
+        "Phó từ 就, 还",
+        "有点儿 + tính từ"
+      ],
+      "grammar": [
+        [
+          "副词“就”",
+          "Kết luận, quyết định: 就……吧."
+        ],
+        [
+          "语气副词“还”(1)",
+          "还 + 可以/不错: tạm được."
+        ],
+        [
+          "程度副词“有点儿”",
+          "有点儿 + tính từ: hơi (không hài lòng)."
+        ]
+      ],
+      "pinyin": [
+        "Trọng âm ngữ pháp (2)"
+      ],
+      "single": "鱼衣",
+      "rad": "子广",
+      "words": [
+        "吧_ba",
+        "对_duì",
+        "还_hái",
+        "件_jiàn",
+        "就_jiù",
+        "咖啡_kāfēi",
+        "考试_kǎoshì",
+        "可以_kěyǐ",
+        "意思_yìsi",
+        "鱼_yú",
+        "准备_zhǔnbèi",
+        "以后_yǐhòu",
+        "不错_búcuò",
+        "外面_wàimiàn"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "这",
+            "件",
+            "衣服",
+            "怎么样",
+            "？"
+          ],
+          "vi": "Bộ đồ này thế nào?",
+          "p": [
+            "zhè",
+            "jiàn",
+            "yīfu",
+            "zěnmeyàng",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "还",
+            "可以",
+            "，",
+            "但是",
+            "有点儿",
+            "贵",
+            "。"
+          ],
+          "vi": "Cũng được, nhưng hơi đắt.",
+          "p": [
+            "hái",
+            "kěyǐ",
+            "，",
+            "dànshì",
+            "yǒudiǎnr",
+            "guì",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "那",
+            "件",
+            "呢",
+            "？"
+          ],
+          "vi": "Còn bộ kia?",
+          "p": [
+            "nà",
+            "jiàn",
+            "ne",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "那",
+            "件",
+            "不错",
+            "，",
+            "就",
+            "买",
+            "那",
+            "件",
+            "吧",
+            "。"
+          ],
+          "vi": "Bộ kia khá đẹp, mua bộ kia đi.",
+          "p": [
+            "nà",
+            "jiàn",
+            "búcuò",
+            "，",
+            "jiù",
+            "mǎi",
+            "nà",
+            "jiàn",
+            "ba",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "B thấy bộ đầu tiên thế nào?",
+          [
+            "hơi đắt",
+            "rất rẻ",
+            "rất đẹp"
+          ],
+          0
+        ],
+        [
+          "Cuối cùng họ mua gì?",
+          [
+            "那件",
+            "这件",
+            "不买"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk2-6",
+      "lv": 2,
+      "n": 6,
+      "zh": "你怎么不吃了",
+      "vi": "Sao anh không ăn nữa",
+      "page": 55,
+      "img": 55,
+      "topic": "Ăn uống, thể thao, lý do",
+      "goals": [
+        "怎么 hỏi nguyên nhân",
+        "Lặp lượng từ",
+        "因为……所以……"
+      ],
+      "grammar": [
+        [
+          "疑问代词“怎么”",
+          "怎么 + 不/没 + V: sao lại không…"
+        ],
+        [
+          "量词的重叠",
+          "个个, 天天: mọi…"
+        ],
+        [
+          "关联词“因为……所以……”",
+          "Vì… nên…"
+        ]
+      ],
+      "pinyin": [
+        "Trọng âm logic"
+      ],
+      "single": "门羊",
+      "rad": "犭心",
+      "words": [
+        "好吃_hǎochī",
+        "打篮球_dǎlánqiú",
+        "姐姐_jiějie",
+        "门_mén",
+        "面条_miàntiáo",
+        "所以_suǒyǐ",
+        "外_wài",
+        "羊肉_yángròu",
+        "因为_yīnwèi",
+        "游泳_yóuyǒng",
+        "公斤_gōngjīn",
+        "经常_jīngcháng",
+        "自行车_zìxíngchē"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "怎么",
+            "不",
+            "吃",
+            "了",
+            "？"
+          ],
+          "vi": "Sao bạn không ăn nữa?",
+          "p": [
+            "nǐ",
+            "zěnme",
+            "bù",
+            "chī",
+            "le",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "因为",
+            "我",
+            "下午",
+            "要",
+            "去",
+            "游泳",
+            "，",
+            "所以",
+            "不",
+            "想",
+            "吃",
+            "太",
+            "多",
+            "。"
+          ],
+          "vi": "Vì chiều tôi đi bơi nên không muốn ăn nhiều.",
+          "p": [
+            "yīnwèi",
+            "wǒ",
+            "xiàwǔ",
+            "yào",
+            "qù",
+            "yóu yǒng",
+            "，",
+            "suǒyǐ",
+            "bù",
+            "xiǎng",
+            "chī",
+            "tài",
+            "duō",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "这",
+            "个",
+            "羊肉",
+            "很",
+            "好吃",
+            "。"
+          ],
+          "vi": "Món thịt cừu này rất ngon.",
+          "p": [
+            "zhè",
+            "ge",
+            "yángròu",
+            "hěn",
+            "hǎochī",
+            "。"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "我",
+            "姐姐",
+            "经常",
+            "做",
+            "面条",
+            "，",
+            "也",
+            "很",
+            "好吃",
+            "。"
+          ],
+          "vi": "Chị tôi hay nấu mì, cũng rất ngon.",
+          "p": [
+            "wǒ",
+            "jiějie",
+            "jīngcháng",
+            "zuò",
+            "miàntiáo",
+            "，",
+            "yě",
+            "hěn",
+            "hǎochī",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Vì sao B không ăn nữa?",
+          [
+            "要去游泳",
+            "不好吃",
+            "生病了"
+          ],
+          0
+        ],
+        [
+          "Chị của B hay nấu gì?",
+          [
+            "羊肉",
+            "面条",
+            "米饭"
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "id": "hsk2-7",
+      "lv": 2,
+      "n": 7,
+      "zh": "你家离公司远吗",
+      "vi": "Nhà chị có ở xa công ty không",
+      "page": 63,
+      "img": 63,
+      "topic": "Đi lại, khoảng cách",
+      "goals": [
+        "Động từ 离",
+        "还, 就 chỉ thời gian",
+        "Trợ từ 呢"
+      ],
+      "grammar": [
+        [
+          "语气副词“还”(2)",
+          "还: vẫn còn."
+        ],
+        [
+          "时间副词“就”",
+          "就: sớm, nhanh hơn dự kiến."
+        ],
+        [
+          "离",
+          "A 离 B 远/近."
+        ],
+        [
+          "语气助词“呢”",
+          "Nhấn mạnh sự thật."
+        ]
+      ],
+      "pinyin": [
+        "Ngữ điệu cơ bản"
+      ],
+      "single": "",
+      "rad": "彳攵",
+      "words": [
+        "到_dào",
+        "公共汽车_gōnggòngqìchē",
+        "公司_gōngsī",
+        "机场_jīchǎng",
+        "教室_jiàoshì",
+        "快_kuài",
+        "离_lí",
+        "路_lù",
+        "慢_màn",
+        "小时_xiǎoshí",
+        "远_yuǎn",
+        "走_zǒu",
+        "过_guò"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "家",
+            "离",
+            "公司",
+            "远",
+            "吗",
+            "？"
+          ],
+          "vi": "Nhà bạn cách công ty có xa không?",
+          "p": [
+            "nǐ",
+            "jiā",
+            "lí",
+            "gōngsī",
+            "yuǎn",
+            "ma",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "不",
+            "远",
+            "，",
+            "坐",
+            "公共汽车",
+            "二十",
+            "分钟",
+            "就",
+            "到",
+            "了",
+            "。"
+          ],
+          "vi": "Không xa, đi xe buýt 20 phút là đến.",
+          "p": [
+            "bù",
+            "yuǎn",
+            "，",
+            "zuò",
+            "gōnggòng qìchē",
+            "èrshí",
+            "fēnzhōng",
+            "jiù",
+            "dào",
+            "le",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "机场",
+            "呢",
+            "？"
+          ],
+          "vi": "Còn sân bay?",
+          "p": [
+            "jīchǎng",
+            "ne",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "机场",
+            "很",
+            "远",
+            "，",
+            "要",
+            "一",
+            "个",
+            "多",
+            "小时",
+            "呢",
+            "。"
+          ],
+          "vi": "Sân bay rất xa, mất hơn một tiếng đấy.",
+          "p": [
+            "jīchǎng",
+            "hěn",
+            "yuǎn",
+            "，",
+            "yào",
+            "yì",
+            "ge",
+            "duō",
+            "xiǎoshí",
+            "ne",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Từ nhà B đến công ty mất bao lâu?",
+          [
+            "20分钟",
+            "1个小时",
+            "10分钟"
+          ],
+          0
+        ],
+        [
+          "Sân bay thế nào?",
+          [
+            "很近",
+            "很远",
+            "不远"
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "id": "hsk2-8",
+      "lv": 2,
+      "n": 8,
+      "zh": "让我想想再告诉你",
+      "vi": "Để mình suy nghĩ rồi sẽ nói cho bạn biết",
+      "page": 71,
+      "img": 71,
+      "topic": "Mua sắm, đề nghị, nhờ vả",
+      "goals": [
+        "Câu hỏi ……，好吗",
+        "Phó từ 再",
+        "Câu kiêm ngữ với 让",
+        "Lặp động từ"
+      ],
+      "grammar": [
+        [
+          "疑问句“……，好吗”",
+          "Hỏi ý kiến người nghe."
+        ],
+        [
+          "副词“再”",
+          "Việc sẽ làm lại/làm sau."
+        ],
+        [
+          "兼语句",
+          "A 让 B 做…"
+        ],
+        [
+          "动词的重叠",
+          "想想, 看看: làm thử, nhẹ nhàng."
+        ]
+      ],
+      "pinyin": [
+        "Ngữ điệu câu trần thuật"
+      ],
+      "single": "",
+      "rad": "又巾",
+      "words": [
+        "白_bái",
+        "等_děng",
+        "服务员_fúwùyuán",
+        "告诉_gàosu",
+        "贵_guì",
+        "黑_hēi",
+        "让_ràng",
+        "事情_shìqing",
+        "再_zài",
+        "找_zhǎo"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "这",
+            "件",
+            "白",
+            "的",
+            "和",
+            "那",
+            "件",
+            "黑",
+            "的",
+            "，",
+            "你",
+            "要",
+            "哪",
+            "件",
+            "？"
+          ],
+          "vi": "Cái trắng và cái đen, bạn lấy cái nào?",
+          "p": [
+            "zhè",
+            "jiàn",
+            "bái",
+            "de",
+            "hé",
+            "nà",
+            "jiàn",
+            "hēi",
+            "de",
+            "，",
+            "nǐ",
+            "yào",
+            "nǎ",
+            "jiàn",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "让",
+            "我",
+            "想想",
+            "再",
+            "告诉",
+            "你",
+            "。"
+          ],
+          "vi": "Để tôi nghĩ đã rồi nói bạn.",
+          "p": [
+            "ràng",
+            "wǒ",
+            "xiǎngxiang",
+            "zài",
+            "gàosu",
+            "nǐ",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "好",
+            "，",
+            "我",
+            "等",
+            "你",
+            "。"
+          ],
+          "vi": "Được, tôi đợi bạn.",
+          "p": [
+            "hǎo",
+            "，",
+            "wǒ",
+            "děng",
+            "nǐ",
+            "。"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "服务员",
+            "，",
+            "白",
+            "的",
+            "贵",
+            "吗",
+            "？"
+          ],
+          "vi": "Nhân viên ơi, cái trắng có đắt không?",
+          "p": [
+            "fúwùyuán",
+            "，",
+            "bái",
+            "de",
+            "guì",
+            "ma",
+            "？"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "B muốn làm gì trước khi chọn?",
+          [
+            "想想",
+            "回家",
+            "问妈妈"
+          ],
+          0
+        ],
+        [
+          "B hỏi ai về giá?",
+          [
+            "服务员",
+            "A",
+            "老师"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk2-9",
+      "lv": 2,
+      "n": 9,
+      "zh": "题太多，我没做完",
+      "vi": "Câu hỏi quá nhiều nên mình không làm hết",
+      "page": 79,
+      "img": 79,
+      "topic": "Học tập, thi cử",
+      "goals": [
+        "Bổ ngữ kết quả",
+        "Giới từ 从",
+        "Số thứ tự 第"
+      ],
+      "grammar": [
+        [
+          "结果补语",
+          "V + 完/懂/错/见: kết quả của hành động."
+        ],
+        [
+          "介词“从”",
+          "从 + nơi/thời gian: từ…"
+        ],
+        [
+          "“第-”表示顺序",
+          "第 + số: thứ…"
+        ]
+      ],
+      "pinyin": [
+        "Ngữ điệu câu hỏi có/không"
+      ],
+      "single": "",
+      "rad": "扌灬",
+      "words": [
+        "从_cóng",
+        "错_cuò",
+        "第一_dìyī",
+        "懂_dǒng",
+        "上班_shàngbān",
+        "题_tí",
+        "跳舞_tiàowǔ",
+        "完_wán",
+        "问题_wèntí",
+        "希望_xīwàng",
+        "欢迎_huānyíng"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "今天",
+            "的",
+            "考试",
+            "怎么样",
+            "？"
+          ],
+          "vi": "Bài thi hôm nay thế nào?",
+          "p": [
+            "jīntiān",
+            "de",
+            "kǎoshì",
+            "zěnmeyàng",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "题",
+            "太",
+            "多",
+            "，",
+            "我",
+            "没",
+            "做",
+            "完",
+            "。"
+          ],
+          "vi": "Nhiều câu quá, tôi làm không xong.",
+          "p": [
+            "tí",
+            "tài",
+            "duō",
+            "，",
+            "wǒ",
+            "méi",
+            "zuò",
+            "wán",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "第一",
+            "题",
+            "你",
+            "做",
+            "对",
+            "了",
+            "吗",
+            "？"
+          ],
+          "vi": "Câu một bạn làm đúng chưa?",
+          "p": [
+            "dì yī",
+            "tí",
+            "nǐ",
+            "zuò",
+            "duì",
+            "le",
+            "ma",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "我",
+            "没",
+            "看",
+            "懂",
+            "，",
+            "可能",
+            "做",
+            "错",
+            "了",
+            "。"
+          ],
+          "vi": "Tôi không đọc hiểu, có lẽ làm sai rồi.",
+          "p": [
+            "wǒ",
+            "méi",
+            "kàn",
+            "dǒng",
+            "，",
+            "kěnéng",
+            "zuò",
+            "cuò",
+            "le",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Vì sao B làm không xong?",
+          [
+            "题太多",
+            "没时间",
+            "生病了"
+          ],
+          0
+        ],
+        [
+          "“看懂” là bổ ngữ gì?",
+          [
+            "bổ ngữ kết quả",
+            "bổ ngữ xu hướng",
+            "bổ ngữ trạng thái"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk2-10",
+      "lv": 2,
+      "n": 10,
+      "zh": "别找了，手机在桌子上呢",
+      "vi": "Đừng tìm nữa, điện thoại ở trên bàn kìa",
+      "page": 87,
+      "img": 87,
+      "topic": "Việc nhà, đồ vật",
+      "goals": [
+        "Câu cầu khiến 不要/别……了",
+        "Giới từ 对"
+      ],
+      "grammar": [
+        [
+          "祈使句：不要……了；别……了",
+          "Khuyên ngừng một hành động."
+        ],
+        [
+          "介词“对”",
+          "A 对 B + tính từ/động từ."
+        ]
+      ],
+      "pinyin": [
+        "Ngữ điệu câu hỏi có từ nghi vấn"
+      ],
+      "single": "",
+      "rad": "走穴",
+      "words": [
+        "帮助_bāngzhù",
+        "别_bié",
+        "哥哥_gēge",
+        "鸡蛋_jīdàn",
+        "课_kè",
+        "手机_shǒujī",
+        "西瓜_xīguā",
+        "洗_xǐ",
+        "正在_zhèngzài"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "我",
+            "的",
+            "手机",
+            "呢",
+            "？"
+          ],
+          "vi": "Điện thoại của tôi đâu?",
+          "p": [
+            "wǒ",
+            "de",
+            "shǒujī",
+            "ne",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "别",
+            "找",
+            "了",
+            "，",
+            "手机",
+            "在",
+            "桌子",
+            "上",
+            "呢",
+            "。"
+          ],
+          "vi": "Đừng tìm nữa, điện thoại ở trên bàn kìa.",
+          "p": [
+            "bié",
+            "zhǎo",
+            "le",
+            "，",
+            "shǒujī",
+            "zài",
+            "zhuōzi",
+            "shang",
+            "ne",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "哥哥",
+            "正在",
+            "做",
+            "什么",
+            "？"
+          ],
+          "vi": "Anh đang làm gì?",
+          "p": [
+            "gēge",
+            "zhèngzài",
+            "zuò",
+            "shénme",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "他",
+            "正在",
+            "洗",
+            "西瓜",
+            "。"
+          ],
+          "vi": "Anh ấy đang rửa dưa hấu.",
+          "p": [
+            "tā",
+            "zhèngzài",
+            "xǐ",
+            "xīguā",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Điện thoại ở đâu?",
+          [
+            "桌子上",
+            "椅子下面",
+            "房间里"
+          ],
+          0
+        ],
+        [
+          "Anh trai đang làm gì?",
+          [
+            "洗西瓜",
+            "吃鸡蛋",
+            "看书"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk2-11",
+      "lv": 2,
+      "n": 11,
+      "zh": "他比我大三岁",
+      "vi": "Anh ấy lớn hơn mình ba tuổi",
+      "page": 95,
+      "img": 95,
+      "topic": "So sánh, gia đình",
+      "goals": [
+        "Câu so sánh với 比",
+        "Trợ động từ 可能",
+        "Cụm động từ làm định ngữ"
+      ],
+      "grammar": [
+        [
+          "动词结构做定语",
+          "Cụm động từ + 的 + danh từ."
+        ],
+        [
+          "“比”字句(1)",
+          "A 比 B + tính từ (+ mức chênh)."
+        ],
+        [
+          "助动词“可能”",
+          "Có thể, có lẽ."
+        ]
+      ],
+      "pinyin": [
+        "Ngữ điệu câu hỏi chính phản"
+      ],
+      "single": "",
+      "rad": "疒冫",
+      "words": [
+        "比_bǐ",
+        "唱歌_chànggē",
+        "孩子_háizi",
+        "可能_kěnéng",
+        "男_nán",
+        "女_nǚ",
+        "便宜_piányi",
+        "去年_qùnián",
+        "说话_shuōhuà",
+        "姓_xìng",
+        "右边_yòubian"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "那",
+            "个",
+            "唱歌",
+            "的",
+            "男",
+            "孩子",
+            "是",
+            "谁",
+            "？"
+          ],
+          "vi": "Cậu bé đang hát kia là ai?",
+          "p": [
+            "nà",
+            "ge",
+            "chàng gē",
+            "de",
+            "nán",
+            "háizi",
+            "shì",
+            "shéi",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "是",
+            "我",
+            "哥哥",
+            "，",
+            "他",
+            "比",
+            "我",
+            "大",
+            "三",
+            "岁",
+            "。"
+          ],
+          "vi": "Là anh tôi, anh lớn hơn tôi ba tuổi.",
+          "p": [
+            "shì",
+            "wǒ",
+            "gēge",
+            "，",
+            "tā",
+            "bǐ",
+            "wǒ",
+            "dà",
+            "sān",
+            "suì",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "们",
+            "的",
+            "衣服",
+            "在",
+            "哪儿",
+            "买",
+            "的",
+            "？",
+            "很",
+            "便宜",
+            "吧",
+            "？"
+          ],
+          "vi": "Quần áo các bạn mua ở đâu? Chắc rẻ lắm nhỉ?",
+          "p": [
+            "nǐ",
+            "men",
+            "de",
+            "yīfu",
+            "zài",
+            "nǎr",
+            "mǎi",
+            "de",
+            "？",
+            "hěn",
+            "piányi",
+            "ba",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "可能",
+            "比",
+            "商店",
+            "的",
+            "便宜",
+            "一点儿",
+            "。"
+          ],
+          "vi": "Có lẽ rẻ hơn ở cửa hàng một chút.",
+          "p": [
+            "kěnéng",
+            "bǐ",
+            "shāngdiàn",
+            "de",
+            "piányi",
+            "yìdiǎnr",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Anh trai lớn hơn B mấy tuổi?",
+          [
+            "2",
+            "3",
+            "5"
+          ],
+          1
+        ],
+        [
+          "“比我大三岁” thuộc cấu trúc nào?",
+          [
+            "比字句",
+            "是的句",
+            "把字句"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk2-12",
+      "lv": 2,
+      "n": 12,
+      "zh": "你穿得太少了",
+      "vi": "Anh mặc ít quần áo quá",
+      "page": 103,
+      "img": 103,
+      "topic": "Thời tiết, trang phục",
+      "goals": [
+        "Bổ ngữ trạng thái với 得",
+        "So sánh 比 (2)"
+      ],
+      "grammar": [
+        [
+          "状态补语",
+          "V + 得 + 很/太 + tính từ."
+        ],
+        [
+          "“比”字句(2)",
+          "A 比 B + 更/还 + tính từ."
+        ]
+      ],
+      "pinyin": [
+        "Ngữ điệu câu hỏi lựa chọn"
+      ],
+      "single": "",
+      "rad": "止冂",
+      "words": [
+        "穿_chuān",
+        "得_de",
+        "弟弟_dìdi",
+        "进_jìn",
+        "近_jìn",
+        "零_líng",
+        "妻子_qīzi",
+        "雪_xuě",
+        "度_dù"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "今天",
+            "零",
+            "下",
+            "五",
+            "度",
+            "，",
+            "你",
+            "穿",
+            "得",
+            "太",
+            "少",
+            "了",
+            "。"
+          ],
+          "vi": "Hôm nay âm năm độ, bạn mặc ít quá.",
+          "p": [
+            "jīntiān",
+            "líng",
+            "xià",
+            "wǔ",
+            "dù",
+            "，",
+            "nǐ",
+            "chuān",
+            "de",
+            "tài",
+            "shǎo",
+            "le",
+            "。"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "没关系",
+            "，",
+            "我",
+            "不",
+            "冷",
+            "。"
+          ],
+          "vi": "Không sao, tôi không lạnh.",
+          "p": [
+            "méi guānxi",
+            "，",
+            "wǒ",
+            "bù",
+            "lěng",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "外面",
+            "下",
+            "雪",
+            "了",
+            "，",
+            "快",
+            "进",
+            "来",
+            "吧",
+            "！"
+          ],
+          "vi": "Bên ngoài tuyết rơi rồi, mau vào đi!",
+          "p": [
+            "wàimiàn",
+            "xià",
+            "xuě",
+            "le",
+            "，",
+            "kuài",
+            "jìn",
+            "lái",
+            "ba",
+            "！"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "好",
+            "，",
+            "我",
+            "弟弟",
+            "也",
+            "在",
+            "外面",
+            "呢",
+            "。"
+          ],
+          "vi": "Được, em trai tôi cũng đang ở ngoài.",
+          "p": [
+            "hǎo",
+            "，",
+            "wǒ",
+            "dìdi",
+            "yě",
+            "zài",
+            "wàimiàn",
+            "ne",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Hôm nay bao nhiêu độ?",
+          [
+            "5度",
+            "零下五度",
+            "零度"
+          ],
+          1
+        ],
+        [
+          "Bên ngoài thế nào?",
+          [
+            "下雪了",
+            "很热",
+            "晴天"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk2-13",
+      "lv": 2,
+      "n": 13,
+      "zh": "门开着呢",
+      "vi": "Cửa đang mở",
+      "page": 111,
+      "img": 111,
+      "topic": "Trạng thái, chỉ đường",
+      "goals": [
+        "Trợ từ động thái 着",
+        "Câu phản vấn 不是……吗",
+        "Giới từ 往"
+      ],
+      "grammar": [
+        [
+          "动态助词“着”",
+          "V + 着: trạng thái kéo dài."
+        ],
+        [
+          "反问句“不是……吗”",
+          "Nhấn mạnh: chẳng phải… sao?"
+        ],
+        [
+          "介词“往”",
+          "往 + hướng + V."
+        ]
+      ],
+      "pinyin": [
+        "Ngữ điệu câu cầu khiến"
+      ],
+      "single": "",
+      "rad": "斤页",
+      "words": [
+        "宾馆_bīnguǎn",
+        "铅笔_qiānbǐ",
+        "往_wǎng",
+        "笑_xiào",
+        "着_zhe",
+        "杨笑笑_yángxiàoxiao",
+        "班_bān",
+        "拿_ná",
+        "一直_yìzhí",
+        "长_zhǎng",
+        "路口_lùkǒu",
+        "手_shǒu"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "请问",
+            "，",
+            "宾馆",
+            "怎么",
+            "走",
+            "？"
+          ],
+          "vi": "Xin hỏi, đến khách sạn đi thế nào?",
+          "p": [
+            "qǐngwèn",
+            "，",
+            "bīnguǎn",
+            "zěnme",
+            "zǒu",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "一直",
+            "往",
+            "前",
+            "走",
+            "，",
+            "到",
+            "路口",
+            "往",
+            "右",
+            "走",
+            "。"
+          ],
+          "vi": "Cứ đi thẳng, đến ngã tư rẽ phải.",
+          "p": [
+            "yìzhí",
+            "wǎng",
+            "qián",
+            "zǒu",
+            "，",
+            "dào",
+            "lùkǒu",
+            "wǎng",
+            "yòu",
+            "zǒu",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "宾馆",
+            "的",
+            "门",
+            "开",
+            "着",
+            "吗",
+            "？"
+          ],
+          "vi": "Cửa khách sạn có mở không?",
+          "p": [
+            "bīnguǎn",
+            "de",
+            "mén",
+            "kāi",
+            "zhe",
+            "ma",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "开",
+            "着",
+            "呢",
+            "，",
+            "你",
+            "看",
+            "，",
+            "门口",
+            "站",
+            "着",
+            "很多",
+            "人",
+            "。"
+          ],
+          "vi": "Mở đấy, bạn xem, ở cửa có nhiều người đang đứng.",
+          "p": [
+            "kāi",
+            "zhe",
+            "ne",
+            "，",
+            "nǐ",
+            "kàn",
+            "，",
+            "ménkǒu",
+            "zhàn",
+            "zhe",
+            "hěn duō",
+            "rén",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "Đến ngã tư thì đi hướng nào?",
+          [
+            "往左",
+            "往右",
+            "往前"
+          ],
+          1
+        ],
+        [
+          "Cửa khách sạn thế nào?",
+          [
+            "开着",
+            "关着",
+            "没有门"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk2-14",
+      "lv": 2,
+      "n": 14,
+      "zh": "你看过那个电影吗",
+      "vi": "Cậu đã từng xem phim đó chưa",
+      "page": 119,
+      "img": 119,
+      "topic": "Trải nghiệm, giải trí",
+      "goals": [
+        "Trợ từ 过 (đã từng)",
+        "虽然……但是……",
+        "Bổ ngữ động lượng 次"
+      ],
+      "grammar": [
+        [
+          "动态助词“过”",
+          "V + 过: đã từng."
+        ],
+        [
+          "关联词“虽然……但是……”",
+          "Tuy… nhưng…"
+        ],
+        [
+          "动量补语“次”",
+          "V + 过 + số + 次."
+        ]
+      ],
+      "pinyin": [
+        "Ngữ điệu câu cảm thán"
+      ],
+      "single": "",
+      "rad": "⻗贝",
+      "words": [
+        "百_bǎi",
+        "次_cì",
+        "但是_dànshì",
+        "晴_qíng",
+        "虽然_suīrán",
+        "玩儿_wánr",
+        "有意思_yǒuyìsi"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "看",
+            "过",
+            "那",
+            "个",
+            "电影",
+            "吗",
+            "？"
+          ],
+          "vi": "Bạn xem phim đó chưa?",
+          "p": [
+            "nǐ",
+            "kàn",
+            "guo",
+            "nà",
+            "ge",
+            "diànyǐng",
+            "ma",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "看",
+            "过",
+            "两",
+            "次",
+            "，",
+            "很",
+            "有意思",
+            "。"
+          ],
+          "vi": "Xem hai lần rồi, rất hay.",
+          "p": [
+            "kàn",
+            "guo",
+            "liǎng",
+            "cì",
+            "，",
+            "hěn",
+            "yǒu yìsi",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "虽然",
+            "今天",
+            "是",
+            "晴",
+            "天",
+            "，",
+            "但是",
+            "很",
+            "冷",
+            "。"
+          ],
+          "vi": "Tuy hôm nay trời nắng nhưng rất lạnh.",
+          "p": [
+            "suīrán",
+            "jīntiān",
+            "shì",
+            "qíng",
+            "tiān",
+            "，",
+            "dànshì",
+            "hěn",
+            "lěng",
+            "。"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "那",
+            "我们",
+            "在",
+            "家",
+            "玩儿",
+            "吧",
+            "。"
+          ],
+          "vi": "Vậy chúng ta ở nhà chơi đi.",
+          "p": [
+            "nà",
+            "wǒmen",
+            "zài",
+            "jiā",
+            "wánr",
+            "ba",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "B đã xem phim mấy lần?",
+          [
+            "1",
+            "2",
+            "3"
+          ],
+          1
+        ],
+        [
+          "Thời tiết hôm nay thế nào?",
+          [
+            "晴天但是很冷",
+            "下雨",
+            "很热"
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "id": "hsk2-15",
+      "lv": 2,
+      "n": 15,
+      "zh": "新年就要到了",
+      "vi": "Năm mới sắp đến rồi",
+      "page": 127,
+      "img": 127,
+      "topic": "Lễ tết, kế hoạch",
+      "goals": [
+        "要……了: sắp",
+        "都……了: đã… rồi"
+      ],
+      "grammar": [
+        [
+          "动作的状态：要……了",
+          "(就/快)要 + V + 了: sắp."
+        ],
+        [
+          "“都……了”",
+          "Nhấn mạnh đã muộn/nhiều."
+        ]
+      ],
+      "pinyin": [
+        "Ngữ điệu câu hỏi với 吧 và 吗"
+      ],
+      "single": "",
+      "rad": "山大",
+      "words": [
+        "大家_dàjiā",
+        "火车站_huǒchēzhàn",
+        "妹妹_mèimei",
+        "票_piào",
+        "日_rì",
+        "阴_yīn",
+        "更_gèng",
+        "新年_xīnnián"
+      ],
+      "dlg": [
+        {
+          "s": "A",
+          "t": [
+            "新年",
+            "就",
+            "要",
+            "到",
+            "了",
+            "，",
+            "你",
+            "回",
+            "家",
+            "吗",
+            "？"
+          ],
+          "vi": "Năm mới sắp đến rồi, bạn có về nhà không?",
+          "p": [
+            "xīnnián",
+            "jiù",
+            "yào",
+            "dào",
+            "le",
+            "，",
+            "nǐ",
+            "huí",
+            "jiā",
+            "ma",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "回",
+            "，",
+            "我",
+            "已经",
+            "买",
+            "了",
+            "火车",
+            "票",
+            "。"
+          ],
+          "vi": "Về, tôi đã mua vé tàu rồi.",
+          "p": [
+            "huí",
+            "，",
+            "wǒ",
+            "yǐjīng",
+            "mǎi",
+            "le",
+            "huǒchē",
+            "piào",
+            "。"
+          ]
+        },
+        {
+          "s": "A",
+          "t": [
+            "你",
+            "妹妹",
+            "呢",
+            "？"
+          ],
+          "vi": "Còn em gái bạn?",
+          "p": [
+            "nǐ",
+            "mèimei",
+            "ne",
+            "？"
+          ]
+        },
+        {
+          "s": "B",
+          "t": [
+            "她",
+            "都",
+            "到",
+            "火车站",
+            "了",
+            "。"
+          ],
+          "vi": "Em ấy đã đến ga tàu rồi.",
+          "p": [
+            "tā",
+            "dōu",
+            "dào",
+            "huǒchēzhàn",
+            "le",
+            "。"
+          ]
+        }
+      ],
+      "qs": [
+        [
+          "B về nhà bằng gì?",
+          [
+            "火车",
+            "飞机",
+            "公共汽车"
+          ],
+          0
+        ],
+        [
+          "Em gái B đang ở đâu?",
+          [
+            "火车站",
+            "机场",
+            "家"
+          ],
+          0
+        ]
+      ]
+    }
+  ],
+  "conf": [
+    {
+      "set": "未末",
+      "kind": "shape",
+      "note": "未 (wèi, chưa): nét ngang trên NGẮN hơn nét dưới. 末 (mò, cuối/ngọn): nét ngang trên DÀI hơn. Mẹo: ngọn cây (末) ở trên nên vạch trên dài."
+    },
+    {
+      "set": "土士",
+      "kind": "shape",
+      "note": "土 (tǔ, đất): nét ngang dưới dài như mặt đất. 士 (shì, kẻ sĩ): nét ngang trên dài."
+    },
+    {
+      "set": "大太",
+      "kind": "shape",
+      "note": "太 = 大 + một chấm: “quá” to. 大 dà (to) vs 太 tài (quá)."
+    },
+    {
+      "set": "人入",
+      "kind": "shape",
+      "note": "人 (rén): nét phẩy trái dài hơn. 入 (rù): nét mác phải dài hơn, nét trái ngắn."
+    },
+    {
+      "set": "买卖",
+      "kind": "shape+sound",
+      "note": "买 mǎi (mua, thanh 3) — 卖 mài (bán, thanh 4) có thêm 十 ở trên. Mẹo: có thêm (十) hàng mới đem bán."
+    },
+    {
+      "set": "己已",
+      "kind": "shape",
+      "note": "己 jǐ (mình): nét cuối hở. 已 yǐ (đã): nét cuối khép một nửa. (巳 sì khép kín — ngoài chương trình.)"
+    },
+    {
+      "set": "请清情晴睛",
+      "kind": "phonetic",
+      "note": "Cùng thành phần 青 gợi âm qing/jing: 讠请 qǐng (lời → mời), 氵清 qīng (nước → trong), 忄情 qíng (tim → tình), 日晴 qíng (mặt trời → nắng), 目睛 jīng (mắt → tròng mắt). Thanh điệu và cả âm đầu có thể khác nhau."
+    },
+    {
+      "set": "那哪",
+      "kind": "shape+sound",
+      "note": "那 nà (kia) — 哪 nǎ (nào) có thêm bộ 口 vì dùng để hỏi."
+    },
+    {
+      "set": "他她它",
+      "kind": "sound",
+      "note": "Đều đọc tā. 他 (亻) nam/chung, 她 (女) nữ, 它 (宀) vật/con vật."
+    },
+    {
+      "set": "在再",
+      "kind": "sound",
+      "note": "Cùng đọc zài. 在 = ở/đang; 再 = lại, lần nữa (再见)."
+    },
+    {
+      "set": "做作",
+      "kind": "sound",
+      "note": "Cùng đọc zuò. 做 = làm/nấu (做饭, 做菜); 作 xuất hiện trong 工作."
+    },
+    {
+      "set": "的得",
+      "kind": "sound",
+      "note": "Đều đọc nhẹ de. 的: trước danh từ (我的书). 得: sau động từ, trước bổ ngữ (说得很好)."
+    },
+    {
+      "set": "见现",
+      "kind": "shape+sound",
+      "note": "见 jiàn (thấy) — 现 xiàn (hiện) = 王 + 见."
+    },
+    {
+      "set": "午牛",
+      "kind": "shape",
+      "note": "午 wǔ (trưa): nét dọc không xuyên lên. 牛 niú (bò): nét dọc xuyên qua nét ngang trên cùng."
+    },
+    {
+      "set": "天夫",
+      "kind": "shape",
+      "note": "天 tiān: hai nét ngang, nét phẩy bắt đầu dưới nét ngang trên. 夫 fū: nét phẩy xuyên lên trên."
+    },
+    {
+      "set": "几九",
+      "kind": "shape",
+      "note": "几 jǐ (mấy): nét cuối cong móc lên. 九 jiǔ (chín): nét phẩy xuyên qua nét ngang gập."
+    },
+    {
+      "set": "日目",
+      "kind": "shape",
+      "note": "日 rì: một nét ngang ở giữa. 目 mù: hai nét ngang ở giữa, dáng cao hơn."
+    },
+    {
+      "set": "休体",
+      "kind": "shape",
+      "note": "休 xiū (nghỉ) = 亻+ 木. 体 tǐ (thân) = 亻+ 本 (có thêm nét ngang ở gốc)."
+    },
+    {
+      "set": "问间门们",
+      "kind": "shape",
+      "note": "Đều có 门: 问 wèn (口 trong cửa: hỏi), 间 jiān (日 trong cửa: gian), 们 men (亻+门: số nhiều)."
+    },
+    {
+      "set": "睡觉觉得",
+      "kind": "sound",
+      "note": "觉 đọc jiào trong 睡觉 nhưng jué trong 觉得."
+    },
+    {
+      "set": "长cháng长zhǎng",
+      "kind": "sound",
+      "note": "长 cháng (dài) — 长 zhǎng (lớn lên, 长得漂亮)."
+    },
+    {
+      "set": "还hái还huán",
+      "kind": "sound",
+      "note": "还 hái (còn) — huán (trả lại; ngoài từ vựng HSK1–2 của giáo trình)."
+    },
+    {
+      "set": "时候时间",
+      "kind": "meaning",
+      "note": "时候: thời điểm (什么时候?). 时间: khoảng thời gian (有时间吗?)."
+    },
+    {
+      "set": "点小时",
+      "kind": "meaning",
+      "note": "点: giờ trên đồng hồ (三点). 小时: số tiếng kéo dài (三个小时)."
+    },
+    {
+      "set": "二两",
+      "kind": "meaning",
+      "note": "二: đếm số, số thứ tự (第二). 两: trước lượng từ (两个人)."
+    },
+    {
+      "set": "会能可以",
+      "kind": "meaning",
+      "note": "会: biết do học. 能: có năng lực/điều kiện. 可以: được phép."
+    },
+    {
+      "set": "想要",
+      "kind": "meaning",
+      "note": "想: muốn (nhẹ), cũng là “nhớ, nghĩ”. 要: muốn/cần (mạnh, quyết tâm), 要……了 = sắp."
+    },
+    {
+      "set": "不没",
+      "kind": "meaning",
+      "note": "不: phủ định ý muốn, thói quen, tương lai, 是. 没: phủ định 有 và việc đã xảy ra."
+    },
+    {
+      "set": "走去",
+      "kind": "meaning",
+      "note": "去: đi đến (去学校). 走: đi bộ, rời đi (我走了)."
+    },
+    {
+      "set": "衤礻",
+      "kind": "shape",
+      "note": "衤 (bộ y, áo) có 2 chấm; 礻 (bộ thị, thần) có 1 chấm."
+    }
+  ]
+}
