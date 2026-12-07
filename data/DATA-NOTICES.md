@@ -1,0 +1,8 @@
+# HANZI LAB 2.0 — Data provenance
+
+- Complete HSK Vocabulary: https://github.com/drkameleon/complete-hsk-vocabulary — MIT, see LICENSE-complete-hsk.txt. Reference lists HSK 2.0 levels 1–6, transformed into simplified word, readings, traditional forms, POS, radical and English gloss records. Actual counts: 150/147/298/598/1298/2500.
+- CC-CEDICT dictionary glosses: https://cc-cedict.org — Creative Commons Attribution-ShareAlike 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/. English glosses in reference-hsk*.json are redistributed and reformatted under CC BY-SA 4.0; attribution to CC-CEDICT contributors. No automatic Vietnamese translation is asserted.
+- Make Me a Hanzi dictionary: https://github.com/skishore/makemeahanzi/blob/master/dictionary.txt — LGPL-3.0-or-later; see LICENSE-makemeahanzi-LGPL.txt. The three character-reference files are converted JSON arrays of the original dictionary records, with field names adjusted; source blob 55c9492d36590079e1e851f98b3c46bc8733f91e. Original source and corresponding license are available at upstream repository; transformed files and loader source are provided in this repository. Original data derived from Unihan and CJKlib.
+- Existing stroke data from Hanzi Writer / Make Me a Hanzi remains under Arphic Public License as described in ../THIRD_PARTY_NOTICES.md. No new strokes are claimed for all advanced characters.
+- HSK Standard Course lesson organization is retained for HSK 1–2 only; HSK 3–6 are reference vocabulary, not textbook lesson transcriptions.
+- Personal vocabulary is stored per local profile and optionally synchronized through the existing user-configured Gist facility.
