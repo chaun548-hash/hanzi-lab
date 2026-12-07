@@ -1,0 +1,7873 @@
+[
+  {
+    "id": "白_bái",
+    "w": "白",
+    "py": "bái",
+    "vi": "trắng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 8,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "có màu trắng",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "喜欢",
+        "白",
+        "衣服",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "xǐhuan",
+        "bái",
+        "yīfu",
+        "。"
+      ]
+    },
+    "exvi": "Tôi thích quần áo trắng.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "bái"
+    ]
+  },
+  {
+    "id": "百_bǎi",
+    "w": "百",
+    "py": "bǎi",
+    "vi": "trăm",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 14,
+        "type": "core",
+        "pos": "số từ",
+        "gloss": "một trăm, trăm",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "个",
+        "一百",
+        "块",
+        "。"
+      ],
+      "p": [
+        "zhè",
+        "ge",
+        "yìbǎi",
+        "kuài",
+        "。"
+      ]
+    },
+    "exvi": "Cái này 100 đồng.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "bǎi"
+    ]
+  },
+  {
+    "id": "帮助_bāngzhù",
+    "w": "帮助",
+    "py": "bāngzhù",
+    "vi": "giúp đỡ",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 10,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "giúp ích, giúp đỡ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "谢谢",
+        "你",
+        "的",
+        "帮助",
+        "。"
+      ],
+      "p": [
+        "xièxie",
+        "nǐ",
+        "de",
+        "bāngzhù",
+        "。"
+      ]
+    },
+    "exvi": "Cảm ơn sự giúp đỡ của bạn.",
+    "col": [],
+    "note": "Vừa danh từ vừa động từ; 帮 chỉ là động từ.",
+    "src": "giáo trình",
+    "cpy": [
+      "bāng",
+      "zhù"
+    ]
+  },
+  {
+    "id": "报纸_bàozhǐ",
+    "w": "报纸",
+    "py": "bàozhǐ",
+    "vi": "báo",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "báo",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "爸爸",
+        "每",
+        "天",
+        "早上",
+        "看",
+        "报纸",
+        "。"
+      ],
+      "p": [
+        "bàba",
+        "měi",
+        "tiān",
+        "zǎoshang",
+        "kàn",
+        "bàozhǐ",
+        "。"
+      ]
+    },
+    "exvi": "Sáng nào bố cũng đọc báo.",
+    "col": [],
+    "note": "报 (báo) + 纸 (giấy).",
+    "src": "giáo trình",
+    "cpy": [
+      "bào",
+      "zhǐ"
+    ]
+  },
+  {
+    "id": "比_bǐ",
+    "w": "比",
+    "py": "bǐ",
+    "vi": "so với, hơn",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 11,
+        "type": "core",
+        "pos": "giới từ",
+        "gloss": "hơn (dùng trong cấu trúc so sánh)",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "比",
+        "我",
+        "大",
+        "三",
+        "岁",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "bǐ",
+        "wǒ",
+        "dà",
+        "sān",
+        "suì",
+        "。"
+      ]
+    },
+    "exvi": "Anh ấy lớn hơn tôi ba tuổi.",
+    "col": [],
+    "note": "A 比 B + tính từ (+ mức chênh).",
+    "src": "giáo trình",
+    "cpy": [
+      "bǐ"
+    ]
+  },
+  {
+    "id": "别_bié",
+    "w": "别",
+    "py": "bié",
+    "vi": "đừng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 10,
+        "type": "core",
+        "pos": "phó từ",
+        "gloss": "đừng",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "别",
+        "找",
+        "了",
+        "。"
+      ],
+      "p": [
+        "bié",
+        "zhǎo",
+        "le",
+        "。"
+      ]
+    },
+    "exvi": "Đừng tìm nữa.",
+    "col": [
+      {
+        "zh": "别……了",
+        "py": "bié …… le",
+        "vi": "đừng…nữa"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "bié"
+    ]
+  },
+  {
+    "id": "宾馆_bīnguǎn",
+    "w": "宾馆",
+    "py": "bīnguǎn",
+    "vi": "khách sạn",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 13,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "khách sạn",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "住",
+        "在",
+        "宾馆",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "zhù",
+        "zài",
+        "bīnguǎn",
+        "。"
+      ]
+    },
+    "exvi": "Tôi ở khách sạn.",
+    "col": [],
+    "note": "宾 (khách) + 馆 (quán).",
+    "src": "giáo trình",
+    "cpy": [
+      "bīn",
+      "guǎn"
+    ]
+  },
+  {
+    "id": "长_cháng",
+    "w": "长",
+    "py": "cháng",
+    "vi": "dài; lâu",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 4,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "dài, lâu",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "条",
+        "路",
+        "很",
+        "长",
+        "。"
+      ],
+      "p": [
+        "zhè",
+        "tiáo",
+        "lù",
+        "hěn",
+        "cháng",
+        "。"
+      ]
+    },
+    "exvi": "Con đường này rất dài.",
+    "col": [],
+    "note": "Đa âm: cháng (dài), zhǎng (lớn lên).",
+    "src": "giáo trình",
+    "cpy": [
+      "cháng"
+    ]
+  },
+  {
+    "id": "唱歌_chànggē",
+    "w": "唱歌",
+    "py": "chàng gē",
+    "vi": "hát",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 11,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "hát",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "她",
+        "唱歌",
+        "唱",
+        "得",
+        "很",
+        "好",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "chàng gē",
+        "chàng",
+        "de",
+        "hěn",
+        "hǎo",
+        "。"
+      ]
+    },
+    "exvi": "Cô ấy hát rất hay.",
+    "col": [],
+    "note": "Động từ ly hợp.",
+    "src": "giáo trình",
+    "cpy": [
+      "chàng",
+      "gē"
+    ]
+  },
+  {
+    "id": "出_chū",
+    "w": "出",
+    "py": "chū",
+    "vi": "ra",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 2,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "ra, ra ngoài",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "出去",
+        "了",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "chūqu",
+        "le",
+        "。"
+      ]
+    },
+    "exvi": "Anh ấy ra ngoài rồi.",
+    "col": [
+      {
+        "zh": "出去",
+        "py": "chūqu",
+        "vi": "đi ra"
+      },
+      {
+        "zh": "出来",
+        "py": "chūlái",
+        "vi": "đi ra (về phía người nói)"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "chū"
+    ]
+  },
+  {
+    "id": "穿_chuān",
+    "w": "穿",
+    "py": "chuān",
+    "vi": "mặc",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 12,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "mặc, mang",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "穿",
+        "得",
+        "太",
+        "少",
+        "了",
+        "。"
+      ],
+      "p": [
+        "nǐ",
+        "chuān",
+        "de",
+        "tài",
+        "shǎo",
+        "le",
+        "。"
+      ]
+    },
+    "exvi": "Bạn mặc ít quá.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "chuān"
+    ]
+  },
+  {
+    "id": "次_cì",
+    "w": "次",
+    "py": "cì",
+    "vi": "lần",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 14,
+        "type": "core",
+        "pos": "lượng từ",
+        "gloss": "lần",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "去",
+        "过",
+        "两",
+        "次",
+        "北京",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "qù",
+        "guo",
+        "liǎng",
+        "cì",
+        "Běijīng",
+        "。"
+      ]
+    },
+    "exvi": "Tôi đã đi Bắc Kinh hai lần.",
+    "col": [],
+    "note": "Bổ ngữ động lượng.",
+    "src": "giáo trình",
+    "cpy": [
+      "cì"
+    ]
+  },
+  {
+    "id": "从_cóng",
+    "w": "从",
+    "py": "cóng",
+    "vi": "từ",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 9,
+        "type": "core",
+        "pos": "giới từ",
+        "gloss": "từ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "从",
+        "越南",
+        "来",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "cóng",
+        "Yuènán",
+        "lái",
+        "。"
+      ]
+    },
+    "exvi": "Tôi đến từ Việt Nam.",
+    "col": [],
+    "note": "从……到……: từ… đến…",
+    "src": "giáo trình",
+    "cpy": [
+      "cóng"
+    ]
+  },
+  {
+    "id": "错_cuò",
+    "w": "错",
+    "py": "cuò",
+    "vi": "sai",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 9,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "sai, nhầm",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "写",
+        "错",
+        "了",
+        "。"
+      ],
+      "p": [
+        "nǐ",
+        "xiě",
+        "cuò",
+        "le",
+        "。"
+      ]
+    },
+    "exvi": "Bạn viết sai rồi.",
+    "col": [],
+    "note": "Bổ ngữ kết quả: 写错, 说错.",
+    "src": "giáo trình",
+    "cpy": [
+      "cuò"
+    ]
+  },
+  {
+    "id": "打篮球_dǎlánqiú",
+    "w": "打篮球",
+    "py": "dǎ lánqiú",
+    "vi": "chơi bóng rổ",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 6,
+        "type": "core",
+        "pos": "cụm từ",
+        "gloss": "chơi bóng rổ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "喜欢",
+        "打篮球",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "xǐhuan",
+        "dǎ lánqiú",
+        "。"
+      ]
+    },
+    "exvi": "Anh ấy thích chơi bóng rổ.",
+    "col": [],
+    "note": "Với bóng dùng tay → 打; bóng dùng chân → 踢.",
+    "src": "giáo trình",
+    "cpy": [
+      "dǎ",
+      "lán",
+      "qiú"
+    ]
+  },
+  {
+    "id": "大家_dàjiā",
+    "w": "大家",
+    "py": "dàjiā",
+    "vi": "mọi người",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 15,
+        "type": "core",
+        "pos": "đại từ",
+        "gloss": "mọi người",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "大家",
+        "好",
+        "！"
+      ],
+      "p": [
+        "dàjiā",
+        "hǎo",
+        "！"
+      ]
+    },
+    "exvi": "Chào mọi người!",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "dà",
+      "jiā"
+    ]
+  },
+  {
+    "id": "但是_dànshì",
+    "w": "但是",
+    "py": "dànshì",
+    "vi": "nhưng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 14,
+        "type": "core",
+        "pos": "liên từ",
+        "gloss": "nhưng",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "很",
+        "想",
+        "去",
+        "，",
+        "但是",
+        "没有",
+        "时间",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "hěn",
+        "xiǎng",
+        "qù",
+        "，",
+        "dànshì",
+        "méiyǒu",
+        "shíjiān",
+        "。"
+      ]
+    },
+    "exvi": "Tôi rất muốn đi nhưng không có thời gian.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "dàn",
+      "shì"
+    ]
+  },
+  {
+    "id": "到_dào",
+    "w": "到",
+    "py": "dào",
+    "vi": "đến",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 7,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "đến, tới",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "到",
+        "家",
+        "了",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "dào",
+        "jiā",
+        "le",
+        "。"
+      ]
+    },
+    "exvi": "Tôi về đến nhà rồi.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "dào"
+    ]
+  },
+  {
+    "id": "得_de",
+    "w": "得",
+    "py": "de",
+    "vi": "(trợ từ bổ ngữ trạng thái)",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 12,
+        "type": "core",
+        "pos": "trợ từ",
+        "gloss": "dùng sau động từ/tính từ, nối bổ ngữ chỉ kết quả hay mức độ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "说",
+        "得",
+        "很",
+        "好",
+        "。"
+      ],
+      "p": [
+        "nǐ",
+        "shuō",
+        "de",
+        "hěn",
+        "hǎo",
+        "。"
+      ]
+    },
+    "exvi": "Bạn nói rất tốt.",
+    "col": [],
+    "note": "Động từ + 得 + đánh giá. Đọc de (khác 觉得, 得到).",
+    "src": "giáo trình",
+    "cpy": [
+      "de"
+    ]
+  },
+  {
+    "id": "等_děng",
+    "w": "等",
+    "py": "děng",
+    "vi": "đợi",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 8,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "đợi",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "请",
+        "等",
+        "一下",
+        "。"
+      ],
+      "p": [
+        "qǐng",
+        "děng",
+        "yíxià",
+        "。"
+      ]
+    },
+    "exvi": "Xin đợi một chút.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "děng"
+    ]
+  },
+  {
+    "id": "弟弟_dìdi",
+    "w": "弟弟",
+    "py": "dìdi",
+    "vi": "em trai",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 12,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "em trai",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "弟弟",
+        "十",
+        "岁",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "dìdi",
+        "shí",
+        "suì",
+        "。"
+      ]
+    },
+    "exvi": "Em trai tôi mười tuổi.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "dì",
+      "di"
+    ]
+  },
+  {
+    "id": "第一_dìyī",
+    "w": "第一",
+    "py": "dì yī",
+    "vi": "thứ nhất",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 9,
+        "type": "core",
+        "pos": "số từ",
+        "gloss": "thứ nhất, đầu tiên",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "是",
+        "我",
+        "第一",
+        "次",
+        "来",
+        "中国",
+        "。"
+      ],
+      "p": [
+        "zhè",
+        "shì",
+        "wǒ",
+        "dì yī",
+        "cì",
+        "lái",
+        "Zhōngguó",
+        "。"
+      ]
+    },
+    "exvi": "Đây là lần đầu tôi đến Trung Quốc.",
+    "col": [],
+    "note": "第 + số = số thứ tự.",
+    "src": "giáo trình",
+    "cpy": [
+      "dì",
+      "yī"
+    ]
+  },
+  {
+    "id": "懂_dǒng",
+    "w": "懂",
+    "py": "dǒng",
+    "vi": "hiểu",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 9,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "hiểu, biết",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "听",
+        "懂",
+        "了",
+        "吗",
+        "？"
+      ],
+      "p": [
+        "nǐ",
+        "tīng",
+        "dǒng",
+        "le",
+        "ma",
+        "？"
+      ]
+    },
+    "exvi": "Bạn nghe hiểu chưa?",
+    "col": [
+      {
+        "zh": "听懂",
+        "py": "tīngdǒng",
+        "vi": "nghe hiểu"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "dǒng"
+    ]
+  },
+  {
+    "id": "对_duì",
+    "w": "对",
+    "py": "duì",
+    "vi": "đối với; đúng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 5,
+        "type": "core",
+        "pos": "giới từ",
+        "gloss": "đối với, cho (trước danh từ/đại từ)",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "运动",
+        "对",
+        "身体",
+        "很",
+        "好",
+        "。"
+      ],
+      "p": [
+        "yùndòng",
+        "duì",
+        "shēntǐ",
+        "hěn",
+        "hǎo",
+        "。"
+      ]
+    },
+    "exvi": "Thể thao rất tốt cho sức khỏe.",
+    "col": [
+      {
+        "zh": "对不起",
+        "py": "duìbuqǐ",
+        "vi": "xin lỗi"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "duì"
+    ]
+  },
+  {
+    "id": "房间_fángjiān",
+    "w": "房间",
+    "py": "fángjiān",
+    "vi": "phòng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "phòng",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "的",
+        "房间",
+        "很",
+        "小",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "de",
+        "fángjiān",
+        "hěn",
+        "xiǎo",
+        "。"
+      ]
+    },
+    "exvi": "Phòng của tôi rất nhỏ.",
+    "col": [],
+    "note": "房 (nhà) + 间 (gian).",
+    "src": "giáo trình",
+    "cpy": [
+      "fáng",
+      "jiān"
+    ]
+  },
+  {
+    "id": "非常_fēicháng",
+    "w": "非常",
+    "py": "fēicháng",
+    "vi": "rất, vô cùng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 4,
+        "type": "core",
+        "pos": "phó từ",
+        "gloss": "rất, vô cùng",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "非常",
+        "喜欢",
+        "这",
+        "本",
+        "书",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "fēicháng",
+        "xǐhuan",
+        "zhè",
+        "běn",
+        "shū",
+        "。"
+      ]
+    },
+    "exvi": "Tôi vô cùng thích quyển sách này.",
+    "col": [],
+    "note": "Mạnh hơn 很.",
+    "src": "giáo trình",
+    "cpy": [
+      "fēi",
+      "cháng"
+    ]
+  },
+  {
+    "id": "服务员_fúwùyuán",
+    "w": "服务员",
+    "py": "fúwùyuán",
+    "vi": "nhân viên phục vụ",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 8,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "nhân viên phục vụ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "服务员",
+        "，",
+        "我",
+        "要",
+        "一",
+        "杯",
+        "茶",
+        "。"
+      ],
+      "p": [
+        "fúwùyuán",
+        "，",
+        "wǒ",
+        "yào",
+        "yì",
+        "bēi",
+        "chá",
+        "。"
+      ]
+    },
+    "exvi": "Anh/chị phục vụ ơi, cho tôi một cốc trà.",
+    "col": [],
+    "note": "服务 (phục vụ) + 员 (người).",
+    "src": "giáo trình",
+    "cpy": [
+      "fú",
+      "wù",
+      "yuán"
+    ]
+  },
+  {
+    "id": "高_gāo",
+    "w": "高",
+    "py": "gāo",
+    "vi": "cao",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 2,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "cao",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "很",
+        "高",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "hěn",
+        "gāo",
+        "。"
+      ]
+    },
+    "exvi": "Anh ấy rất cao.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "gāo"
+    ]
+  },
+  {
+    "id": "告诉_gàosu",
+    "w": "告诉",
+    "py": "gàosu",
+    "vi": "nói cho biết",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 8,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "nói cho biết",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "请",
+        "告诉",
+        "我",
+        "你",
+        "的",
+        "电话",
+        "。"
+      ],
+      "p": [
+        "qǐng",
+        "gàosu",
+        "wǒ",
+        "nǐ",
+        "de",
+        "diànhuà",
+        "。"
+      ]
+    },
+    "exvi": "Hãy cho tôi biết số điện thoại của bạn.",
+    "col": [],
+    "note": "诉 đọc nhẹ.",
+    "src": "giáo trình",
+    "cpy": [
+      "gào",
+      "sù"
+    ]
+  },
+  {
+    "id": "哥哥_gēge",
+    "w": "哥哥",
+    "py": "gēge",
+    "vi": "anh trai",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 10,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "anh trai",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "哥哥",
+        "比",
+        "我",
+        "大",
+        "三",
+        "岁",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "gēge",
+        "bǐ",
+        "wǒ",
+        "dà",
+        "sān",
+        "suì",
+        "。"
+      ]
+    },
+    "exvi": "Anh tôi lớn hơn tôi ba tuổi.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "gē",
+      "gē"
+    ]
+  },
+  {
+    "id": "公共汽车_gōnggòngqìchē",
+    "w": "公共汽车",
+    "py": "gōnggòng qìchē",
+    "vi": "xe buýt",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 7,
+        "type": "core",
+        "pos": "cụm từ",
+        "gloss": "xe buýt",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "坐",
+        "公共汽车",
+        "去",
+        "学校",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "zuò",
+        "gōnggòng qìchē",
+        "qù",
+        "xuéxiào",
+        "。"
+      ]
+    },
+    "exvi": "Tôi đi xe buýt đến trường.",
+    "col": [],
+    "note": "公共 (công cộng) + 汽车 (ô tô).",
+    "src": "giáo trình",
+    "cpy": [
+      "gōng",
+      "gòng",
+      "qì",
+      "chē"
+    ]
+  },
+  {
+    "id": "公司_gōngsī",
+    "w": "公司",
+    "py": "gōngsī",
+    "vi": "công ty",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 7,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "công ty",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "在",
+        "一",
+        "家",
+        "公司",
+        "工作",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "zài",
+        "yì",
+        "jiā",
+        "gōngsī",
+        "gōngzuò",
+        "。"
+      ]
+    },
+    "exvi": "Anh ấy làm việc ở một công ty.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "gōng",
+      "sī"
+    ]
+  },
+  {
+    "id": "贵_guì",
+    "w": "贵",
+    "py": "guì",
+    "vi": "đắt",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 8,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "đắt",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "件",
+        "衣服",
+        "太",
+        "贵",
+        "了",
+        "。"
+      ],
+      "p": [
+        "zhè",
+        "jiàn",
+        "yīfu",
+        "tài",
+        "guì",
+        "le",
+        "。"
+      ]
+    },
+    "exvi": "Bộ đồ này đắt quá.",
+    "col": [],
+    "note": "Kính ngữ 您贵姓 dùng nghĩa “quý”.",
+    "src": "giáo trình",
+    "cpy": [
+      "guì"
+    ]
+  },
+  {
+    "id": "还_hái",
+    "w": "还",
+    "py": "hái",
+    "vi": "còn, vẫn; khá",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 5,
+        "type": "core",
+        "pos": "phó từ",
+        "gloss": "cũng, khá; vẫn còn",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "还",
+        "没",
+        "来",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "hái",
+        "méi",
+        "lái",
+        "。"
+      ]
+    },
+    "exvi": "Anh ấy vẫn chưa đến.",
+    "col": [
+      {
+        "zh": "还是",
+        "py": "háishi",
+        "vi": "hay là"
+      }
+    ],
+    "note": "Đa âm: hái (còn), huán (trả).",
+    "src": "giáo trình",
+    "cpy": [
+      "hái"
+    ]
+  },
+  {
+    "id": "孩子_háizi",
+    "w": "孩子",
+    "py": "háizi",
+    "vi": "đứa trẻ, con",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 11,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "trẻ con, trẻ em",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "有",
+        "两",
+        "个",
+        "孩子",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "yǒu",
+        "liǎng",
+        "ge",
+        "háizi",
+        "。"
+      ]
+    },
+    "exvi": "Anh ấy có hai đứa con.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "hái",
+      "zi"
+    ]
+  },
+  {
+    "id": "黑_hēi",
+    "w": "黑",
+    "py": "hēi",
+    "vi": "đen",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 8,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "có màu đen",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "的",
+        "猫",
+        "是",
+        "黑",
+        "的",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "de",
+        "māo",
+        "shì",
+        "hēi",
+        "de",
+        "。"
+      ]
+    },
+    "exvi": "Con mèo của anh ấy màu đen.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "hēi"
+    ]
+  },
+  {
+    "id": "红_hóng",
+    "w": "红",
+    "py": "hóng",
+    "vi": "đỏ",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "có màu đỏ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "她",
+        "的",
+        "脸",
+        "红",
+        "了",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "de",
+        "liǎn",
+        "hóng",
+        "le",
+        "。"
+      ]
+    },
+    "exvi": "Mặt cô ấy đỏ lên.",
+    "col": [],
+    "note": "(脸 là từ mở rộng.)",
+    "src": "giáo trình",
+    "cpy": [
+      "hóng"
+    ]
+  },
+  {
+    "id": "火车站_huǒchēzhàn",
+    "w": "火车站",
+    "py": "huǒchēzhàn",
+    "vi": "ga tàu hỏa",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 15,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "ga tàu hỏa",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "火车站",
+        "离",
+        "这儿",
+        "远",
+        "吗",
+        "？"
+      ],
+      "p": [
+        "huǒchēzhàn",
+        "lí",
+        "zhèr",
+        "yuǎn",
+        "ma",
+        "？"
+      ]
+    },
+    "exvi": "Ga tàu cách đây xa không?",
+    "col": [],
+    "note": "火车 (tàu hỏa) + 站 (ga).",
+    "src": "giáo trình",
+    "cpy": [
+      "huǒ",
+      "chē",
+      "zhàn"
+    ]
+  },
+  {
+    "id": "机场_jīchǎng",
+    "w": "机场",
+    "py": "jīchǎng",
+    "vi": "sân bay",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 7,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "sân bay",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "坐",
+        "出租车",
+        "去",
+        "机场",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "zuò",
+        "chūzūchē",
+        "qù",
+        "jīchǎng",
+        "。"
+      ]
+    },
+    "exvi": "Tôi đi taxi ra sân bay.",
+    "col": [],
+    "note": "机 (máy bay) + 场 (bãi).",
+    "src": "giáo trình",
+    "cpy": [
+      "jī",
+      "chǎng"
+    ]
+  },
+  {
+    "id": "鸡蛋_jīdàn",
+    "w": "鸡蛋",
+    "py": "jīdàn",
+    "vi": "trứng gà",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 10,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "trứng gà",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "早上",
+        "吃",
+        "鸡蛋",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "zǎoshang",
+        "chī",
+        "jīdàn",
+        "。"
+      ]
+    },
+    "exvi": "Buổi sáng tôi ăn trứng.",
+    "col": [],
+    "note": "鸡 (gà) + 蛋 (trứng).",
+    "src": "giáo trình",
+    "cpy": [
+      "jī",
+      "dàn"
+    ]
+  },
+  {
+    "id": "件_jiàn",
+    "w": "件",
+    "py": "jiàn",
+    "vi": "chiếc (áo), việc",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 5,
+        "type": "core",
+        "pos": "lượng từ",
+        "gloss": "cái, chiếc (dùng cho áo, việc)",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "件",
+        "衣服",
+        "多少",
+        "钱",
+        "？"
+      ],
+      "p": [
+        "zhè",
+        "jiàn",
+        "yīfu",
+        "duōshao",
+        "qián",
+        "？"
+      ]
+    },
+    "exvi": "Chiếc áo này bao nhiêu tiền?",
+    "col": [
+      {
+        "zh": "一件事",
+        "py": "yī jiàn shì",
+        "vi": "một việc"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "jiàn"
+    ]
+  },
+  {
+    "id": "觉得_juéde",
+    "w": "觉得",
+    "py": "juéde",
+    "vi": "cảm thấy, cho rằng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 1,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "cho rằng, nghĩ rằng, cảm thấy",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "觉得",
+        "汉语",
+        "不",
+        "难",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "juéde",
+        "Hànyǔ",
+        "bù",
+        "nán",
+        "。"
+      ]
+    },
+    "exvi": "Tôi thấy tiếng Trung không khó.",
+    "col": [
+      {
+        "zh": "我觉得",
+        "py": "wǒ jué de",
+        "vi": "tôi thấy"
+      }
+    ],
+    "note": "觉 đọc jué (khác 睡觉 jiào). 得 đọc nhẹ.",
+    "src": "giáo trình",
+    "cpy": [
+      "jué",
+      "de"
+    ]
+  },
+  {
+    "id": "教室_jiàoshì",
+    "w": "教室",
+    "py": "jiàoshì",
+    "vi": "phòng học",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 7,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "lớp học, phòng học",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "教室",
+        "里",
+        "有",
+        "很多",
+        "学生",
+        "。"
+      ],
+      "p": [
+        "jiàoshì",
+        "li",
+        "yǒu",
+        "hěn duō",
+        "xuésheng",
+        "。"
+      ]
+    },
+    "exvi": "Trong lớp có rất nhiều học sinh.",
+    "col": [],
+    "note": "教 (dạy) + 室 (phòng).",
+    "src": "giáo trình",
+    "cpy": [
+      "jiào",
+      "shì"
+    ]
+  },
+  {
+    "id": "姐姐_jiějie",
+    "w": "姐姐",
+    "py": "jiějie",
+    "vi": "chị gái",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 6,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "chị gái",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "姐姐",
+        "是",
+        "老师",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "jiějie",
+        "shì",
+        "lǎoshī",
+        "。"
+      ]
+    },
+    "exvi": "Chị gái tôi là giáo viên.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "jiě",
+      "jiě"
+    ]
+  },
+  {
+    "id": "介绍_jièshào",
+    "w": "介绍",
+    "py": "jièshào",
+    "vi": "giới thiệu",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 4,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "giới thiệu",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "来",
+        "介绍",
+        "一下",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "lái",
+        "jièshào",
+        "yíxià",
+        "。"
+      ]
+    },
+    "exvi": "Để tôi giới thiệu một chút.",
+    "col": [],
+    "note": "介 + 绍.",
+    "src": "giáo trình",
+    "cpy": [
+      "jiè",
+      "shào"
+    ]
+  },
+  {
+    "id": "进_jìn",
+    "w": "进",
+    "py": "jìn",
+    "vi": "vào",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 12,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "vào",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "请",
+        "进",
+        "！"
+      ],
+      "p": [
+        "qǐng",
+        "jìn",
+        "！"
+      ]
+    },
+    "exvi": "Mời vào!",
+    "col": [
+      {
+        "zh": "进来",
+        "py": "jìnlái",
+        "vi": "đi vào"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "jìn"
+    ]
+  },
+  {
+    "id": "近_jìn",
+    "w": "近",
+    "py": "jìn",
+    "vi": "gần",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 12,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "gần",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "学校",
+        "离",
+        "我",
+        "家",
+        "很",
+        "近",
+        "。"
+      ],
+      "p": [
+        "xuéxiào",
+        "lí",
+        "wǒ",
+        "jiā",
+        "hěn",
+        "jìn",
+        "。"
+      ]
+    },
+    "exvi": "Trường cách nhà tôi rất gần.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "jìn"
+    ]
+  },
+  {
+    "id": "就_jiù",
+    "w": "就",
+    "py": "jiù",
+    "vi": "thì, liền, chính là",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 5,
+        "type": "core",
+        "pos": "phó từ",
+        "gloss": "(chỉ kết luận, sự kiên quyết; ngay, liền)",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "家",
+        "就",
+        "在",
+        "学校",
+        "旁边",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "jiā",
+        "jiù",
+        "zài",
+        "xuéxiào",
+        "pángbiān",
+        "。"
+      ]
+    },
+    "exvi": "Nhà tôi ở ngay bên cạnh trường.",
+    "col": [],
+    "note": "Nhiều cách dùng; bài 5: kết luận; bài 7: sớm/nhanh.",
+    "src": "giáo trình",
+    "cpy": [
+      "jiù"
+    ]
+  },
+  {
+    "id": "咖啡_kāfēi",
+    "w": "咖啡",
+    "py": "kāfēi",
+    "vi": "cà phê",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 5,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "cà phê",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "喝",
+        "咖啡",
+        "吗",
+        "？"
+      ],
+      "p": [
+        "nǐ",
+        "hē",
+        "kāfēi",
+        "ma",
+        "？"
+      ]
+    },
+    "exvi": "Bạn uống cà phê không?",
+    "col": [],
+    "note": "Phiên âm từ “coffee”; hai chữ đều có bộ 口 đánh dấu chữ phiên âm.",
+    "src": "giáo trình",
+    "cpy": [
+      "kā",
+      "fēi"
+    ]
+  },
+  {
+    "id": "开始_kāishǐ",
+    "w": "开始",
+    "py": "kāishǐ",
+    "vi": "bắt đầu",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 4,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "bắt đầu",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我们",
+        "八",
+        "点",
+        "开始",
+        "上课",
+        "。"
+      ],
+      "p": [
+        "wǒmen",
+        "bā",
+        "diǎn",
+        "kāishǐ",
+        "shàngkè",
+        "。"
+      ]
+    },
+    "exvi": "Chúng tôi bắt đầu học lúc 8 giờ.",
+    "col": [],
+    "note": "开 + 始 (bắt đầu).",
+    "src": "giáo trình",
+    "cpy": [
+      "kāi",
+      "shǐ"
+    ]
+  },
+  {
+    "id": "考试_kǎoshì",
+    "w": "考试",
+    "py": "kǎoshì",
+    "vi": "thi, kỳ thi",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 5,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "cuộc thi, bài kiểm tra",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "明天",
+        "有",
+        "汉语",
+        "考试",
+        "。"
+      ],
+      "p": [
+        "míngtiān",
+        "yǒu",
+        "Hànyǔ",
+        "kǎoshì",
+        "。"
+      ]
+    },
+    "exvi": "Ngày mai có bài thi tiếng Trung.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "kǎo",
+      "shì"
+    ]
+  },
+  {
+    "id": "可能_kěnéng",
+    "w": "可能",
+    "py": "kěnéng",
+    "vi": "có lẽ, có thể",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 11,
+        "type": "core",
+        "pos": "trợ động từ",
+        "gloss": "có thể, có lẽ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "明天",
+        "可能",
+        "会",
+        "下雨",
+        "。"
+      ],
+      "p": [
+        "míngtiān",
+        "kěnéng",
+        "huì",
+        "xià yǔ",
+        "。"
+      ]
+    },
+    "exvi": "Ngày mai có thể sẽ mưa.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "kě",
+      "néng"
+    ]
+  },
+  {
+    "id": "可以_kěyǐ",
+    "w": "可以",
+    "py": "kěyǐ",
+    "vi": "được, có thể; khá ổn",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 5,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "không tồi, tạm được",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "可以",
+        "进",
+        "来",
+        "吗",
+        "？"
+      ],
+      "p": [
+        "wǒ",
+        "kěyǐ",
+        "jìn",
+        "lái",
+        "ma",
+        "？"
+      ]
+    },
+    "exvi": "Tôi vào được không?",
+    "col": [
+      {
+        "zh": "还可以",
+        "py": "hái kě yǐ",
+        "vi": "tạm được"
+      }
+    ],
+    "note": "Giáo trình ghi 可以 = tạm được (tt.); cũng là trợ động từ “có thể, được phép”.",
+    "src": "giáo trình",
+    "cpy": [
+      "kě",
+      "yǐ"
+    ]
+  },
+  {
+    "id": "课_kè",
+    "w": "课",
+    "py": "kè",
+    "vi": "bài học, tiết học",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 10,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "giờ học, môn, bài",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "今天",
+        "有",
+        "几",
+        "节",
+        "课",
+        "？"
+      ],
+      "p": [
+        "jīntiān",
+        "yǒu",
+        "jǐ",
+        "jié",
+        "kè",
+        "？"
+      ]
+    },
+    "exvi": "Hôm nay có mấy tiết học?",
+    "col": [
+      {
+        "zh": "上课",
+        "py": "shàngkè",
+        "vi": "lên lớp"
+      }
+    ],
+    "note": "(节 là từ mở rộng.)",
+    "src": "giáo trình",
+    "cpy": [
+      "kè"
+    ]
+  },
+  {
+    "id": "快_kuài",
+    "w": "快",
+    "py": "kuài",
+    "vi": "nhanh; sắp",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 7,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "nhanh",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "跑",
+        "得",
+        "很",
+        "快",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "pǎo",
+        "de",
+        "hěn",
+        "kuài",
+        "。"
+      ]
+    },
+    "exvi": "Anh ấy chạy rất nhanh.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "kuài"
+    ]
+  },
+  {
+    "id": "快乐_kuàilè",
+    "w": "快乐",
+    "py": "kuàilè",
+    "vi": "vui vẻ",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 4,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "vui vẻ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "新年",
+        "快乐",
+        "！"
+      ],
+      "p": [
+        "xīnnián",
+        "kuàilè",
+        "！"
+      ]
+    },
+    "exvi": "Chúc mừng năm mới!",
+    "col": [],
+    "note": "快 (vui) + 乐 (vui).",
+    "src": "giáo trình",
+    "cpy": [
+      "kuài",
+      "lè"
+    ]
+  },
+  {
+    "id": "离_lí",
+    "w": "离",
+    "py": "lí",
+    "vi": "cách",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 7,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "cách",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "家",
+        "离",
+        "公司",
+        "很",
+        "远",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "jiā",
+        "lí",
+        "gōngsī",
+        "hěn",
+        "yuǎn",
+        "。"
+      ]
+    },
+    "exvi": "Nhà tôi cách công ty rất xa.",
+    "col": [],
+    "note": "A 离 B + 远/近.",
+    "src": "giáo trình",
+    "cpy": [
+      "lí"
+    ]
+  },
+  {
+    "id": "两_liǎng",
+    "w": "两",
+    "py": "liǎng",
+    "vi": "hai",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 4,
+        "type": "core",
+        "pos": "số từ",
+        "gloss": "hai",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "有",
+        "两",
+        "个",
+        "哥哥",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "yǒu",
+        "liǎng",
+        "ge",
+        "gēge",
+        "。"
+      ]
+    },
+    "exvi": "Tôi có hai anh trai.",
+    "col": [
+      {
+        "zh": "两个",
+        "py": "liǎng gè",
+        "vi": "hai cái"
+      }
+    ],
+    "note": "Dùng trước lượng từ; 二 dùng khi đếm số.",
+    "src": "giáo trình",
+    "cpy": [
+      "liǎng"
+    ]
+  },
+  {
+    "id": "零_líng",
+    "w": "零",
+    "py": "líng",
+    "vi": "số không",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 12,
+        "type": "core",
+        "pos": "số từ",
+        "gloss": "số không",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "今天",
+        "零",
+        "度",
+        "。"
+      ],
+      "p": [
+        "jīntiān",
+        "líng",
+        "dù",
+        "。"
+      ]
+    },
+    "exvi": "Hôm nay 0 độ.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "líng"
+    ]
+  },
+  {
+    "id": "路_lù",
+    "w": "路",
+    "py": "lù",
+    "vi": "đường",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 7,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "đường, lối đi",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "条",
+        "路",
+        "很",
+        "远",
+        "。"
+      ],
+      "p": [
+        "zhè",
+        "tiáo",
+        "lù",
+        "hěn",
+        "yuǎn",
+        "。"
+      ]
+    },
+    "exvi": "Con đường này rất xa.",
+    "col": [
+      {
+        "zh": "走路",
+        "py": "zǒulù",
+        "vi": "đi bộ"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "lù"
+    ]
+  },
+  {
+    "id": "旅游_lǚyóu",
+    "w": "旅游",
+    "py": "lǚyóu",
+    "vi": "du lịch",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 1,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "du lịch",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "九月",
+        "去",
+        "北京",
+        "旅游",
+        "最",
+        "好",
+        "。"
+      ],
+      "p": [
+        "jiǔ yuè",
+        "qù",
+        "Běijīng",
+        "lǚyóu",
+        "zuì",
+        "hǎo",
+        "。"
+      ]
+    },
+    "exvi": "Tháng chín đi Bắc Kinh du lịch là tốt nhất.",
+    "col": [
+      {
+        "zh": "去旅游",
+        "py": "qù lǚ yóu",
+        "vi": "đi du lịch"
+      }
+    ],
+    "note": "旅 (đi xa) + 游 (rong chơi). Không nói “旅游北京”, mà nói 去北京旅游.",
+    "src": "giáo trình",
+    "cpy": [
+      "lǚ",
+      "yóu"
+    ]
+  },
+  {
+    "id": "慢_màn",
+    "w": "慢",
+    "py": "màn",
+    "vi": "chậm",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 7,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "chậm",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "请",
+        "说",
+        "慢",
+        "一点儿",
+        "。"
+      ],
+      "p": [
+        "qǐng",
+        "shuō",
+        "màn",
+        "yìdiǎnr",
+        "。"
+      ]
+    },
+    "exvi": "Xin nói chậm một chút.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "màn"
+    ]
+  },
+  {
+    "id": "忙_máng",
+    "w": "忙",
+    "py": "máng",
+    "vi": "bận",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 2,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "bận",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "几",
+        "天",
+        "我",
+        "很",
+        "忙",
+        "。"
+      ],
+      "p": [
+        "zhè",
+        "jǐ",
+        "tiān",
+        "wǒ",
+        "hěn",
+        "máng",
+        "。"
+      ]
+    },
+    "exvi": "Mấy ngày nay tôi rất bận.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "máng"
+    ]
+  },
+  {
+    "id": "每_měi",
+    "w": "每",
+    "py": "měi",
+    "vi": "mỗi",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 2,
+        "type": "core",
+        "pos": "đại từ",
+        "gloss": "mỗi",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "每",
+        "天",
+        "六",
+        "点",
+        "起床",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "měi",
+        "tiān",
+        "liù",
+        "diǎn",
+        "qǐ chuáng",
+        "。"
+      ]
+    },
+    "exvi": "Mỗi ngày tôi dậy lúc 6 giờ.",
+    "col": [
+      {
+        "zh": "每天",
+        "py": "měitiān",
+        "vi": "mỗi ngày"
+      },
+      {
+        "zh": "每个人",
+        "py": "měigerén",
+        "vi": "mỗi người"
+      }
+    ],
+    "note": "Thường đi với 都: 每天都….",
+    "src": "giáo trình",
+    "cpy": [
+      "měi"
+    ]
+  },
+  {
+    "id": "妹妹_mèimei",
+    "w": "妹妹",
+    "py": "mèimei",
+    "vi": "em gái",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 15,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "em gái",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "妹妹",
+        "很",
+        "可爱",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "mèimei",
+        "hěn",
+        "kě'ài",
+        "。"
+      ]
+    },
+    "exvi": "Em gái tôi rất đáng yêu.",
+    "col": [],
+    "note": "(可爱 là từ mở rộng.)",
+    "src": "giáo trình",
+    "cpy": [
+      "mèi",
+      "mèi"
+    ]
+  },
+  {
+    "id": "门_mén",
+    "w": "门",
+    "py": "mén",
+    "vi": "cửa",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 6,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "cửa, cổng",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "请",
+        "开",
+        "门",
+        "。"
+      ],
+      "p": [
+        "qǐng",
+        "kāi",
+        "mén",
+        "。"
+      ]
+    },
+    "exvi": "Làm ơn mở cửa.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "mén"
+    ]
+  },
+  {
+    "id": "面条_miàntiáo",
+    "w": "面条",
+    "py": "miàntiáo",
+    "vi": "mì sợi",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 6,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "mì sợi",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "想",
+        "吃",
+        "面条",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "xiǎng",
+        "chī",
+        "miàntiáo",
+        "。"
+      ]
+    },
+    "exvi": "Tôi muốn ăn mì.",
+    "col": [],
+    "note": "面 (bột mì) + 条 (sợi).",
+    "src": "giáo trình",
+    "cpy": [
+      "miàn",
+      "tiáo"
+    ]
+  },
+  {
+    "id": "男_nán",
+    "w": "男",
+    "py": "nán",
+    "vi": "nam",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 11,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "thuộc về nam giới",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "那",
+        "个",
+        "男",
+        "孩子",
+        "是",
+        "我",
+        "弟弟",
+        "。"
+      ],
+      "p": [
+        "nà",
+        "ge",
+        "nán",
+        "háizi",
+        "shì",
+        "wǒ",
+        "dìdi",
+        "。"
+      ]
+    },
+    "exvi": "Cậu bé kia là em trai tôi.",
+    "col": [
+      {
+        "zh": "男人",
+        "py": "nánrén",
+        "vi": "đàn ông"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "nán"
+    ]
+  },
+  {
+    "id": "牛奶_niúnǎi",
+    "w": "牛奶",
+    "py": "niúnǎi",
+    "vi": "sữa bò",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "sữa bò",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "早上",
+        "喝",
+        "牛奶",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "zǎoshang",
+        "hē",
+        "niúnǎi",
+        "。"
+      ]
+    },
+    "exvi": "Buổi sáng tôi uống sữa.",
+    "col": [],
+    "note": "牛 (bò) + 奶 (sữa).",
+    "src": "giáo trình",
+    "cpy": [
+      "niú",
+      "nǎi"
+    ]
+  },
+  {
+    "id": "女_nǚ",
+    "w": "女",
+    "py": "nǚ",
+    "vi": "nữ",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 11,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "thuộc về nữ giới",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "的",
+        "汉语",
+        "老师",
+        "是",
+        "女",
+        "的",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "de",
+        "Hànyǔ",
+        "lǎoshī",
+        "shì",
+        "nǚ",
+        "de",
+        "。"
+      ]
+    },
+    "exvi": "Giáo viên tiếng Trung của tôi là nữ.",
+    "col": [
+      {
+        "zh": "女人",
+        "py": "nǚrén",
+        "vi": "phụ nữ"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "nǚ"
+    ]
+  },
+  {
+    "id": "旁边_pángbiān",
+    "w": "旁边",
+    "py": "pángbiān",
+    "vi": "bên cạnh",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "bên cạnh",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "学校",
+        "旁边",
+        "有",
+        "一个",
+        "商店",
+        "。"
+      ],
+      "p": [
+        "xuéxiào",
+        "pángbiān",
+        "yǒu",
+        "yí ge",
+        "shāngdiàn",
+        "。"
+      ]
+    },
+    "exvi": "Bên cạnh trường có một cửa hàng.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "páng",
+      "biān"
+    ]
+  },
+  {
+    "id": "跑步_pǎobù",
+    "w": "跑步",
+    "py": "pǎo bù",
+    "vi": "chạy bộ",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 2,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "chạy bộ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "每",
+        "天",
+        "早上",
+        "跑步",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "měi",
+        "tiān",
+        "zǎoshang",
+        "pǎo bù",
+        "。"
+      ]
+    },
+    "exvi": "Sáng nào anh ấy cũng chạy bộ.",
+    "col": [],
+    "note": "Động từ ly hợp.",
+    "src": "giáo trình",
+    "cpy": [
+      "pǎo",
+      "bù"
+    ]
+  },
+  {
+    "id": "便宜_piányi",
+    "w": "便宜",
+    "py": "piányi",
+    "vi": "rẻ",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 11,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "rẻ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "个",
+        "比",
+        "那",
+        "个",
+        "便宜",
+        "。"
+      ],
+      "p": [
+        "zhè",
+        "ge",
+        "bǐ",
+        "nà",
+        "ge",
+        "piányi",
+        "。"
+      ]
+    },
+    "exvi": "Cái này rẻ hơn cái kia.",
+    "col": [],
+    "note": "Đọc piányi (không phải biànyí).",
+    "src": "giáo trình",
+    "cpy": [
+      "pián",
+      "yi"
+    ]
+  },
+  {
+    "id": "票_piào",
+    "w": "票",
+    "py": "piào",
+    "vi": "vé",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 15,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "vé",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "买",
+        "了",
+        "两",
+        "张",
+        "票",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "mǎi",
+        "le",
+        "liǎng",
+        "zhāng",
+        "piào",
+        "。"
+      ]
+    },
+    "exvi": "Tôi đã mua hai tấm vé.",
+    "col": [
+      {
+        "zh": "火车票",
+        "py": "huǒchēpiào",
+        "vi": "vé tàu"
+      }
+    ],
+    "note": "Lượng từ: 张.",
+    "src": "giáo trình",
+    "cpy": [
+      "piào"
+    ]
+  },
+  {
+    "id": "妻子_qīzi",
+    "w": "妻子",
+    "py": "qīzi",
+    "vi": "vợ",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 12,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "vợ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "妻子",
+        "是",
+        "老师",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "qīzi",
+        "shì",
+        "lǎoshī",
+        "。"
+      ]
+    },
+    "exvi": "Vợ anh ấy là giáo viên.",
+    "col": [],
+    "note": "子 đọc nhẹ.",
+    "src": "giáo trình",
+    "cpy": [
+      "qī",
+      "zǐ"
+    ]
+  },
+  {
+    "id": "起床_qǐchuáng",
+    "w": "起床",
+    "py": "qǐ chuáng",
+    "vi": "thức dậy",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 2,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "thức dậy",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "几",
+        "点",
+        "起床",
+        "？"
+      ],
+      "p": [
+        "nǐ",
+        "jǐ",
+        "diǎn",
+        "qǐ chuáng",
+        "？"
+      ]
+    },
+    "exvi": "Bạn mấy giờ thức dậy?",
+    "col": [],
+    "note": "起 (dậy) + 床 (giường): rời giường.",
+    "src": "giáo trình",
+    "cpy": [
+      "qǐ",
+      "chuáng"
+    ]
+  },
+  {
+    "id": "千_qiān",
+    "w": "千",
+    "py": "qiān",
+    "vi": "nghìn",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "core",
+        "pos": "số từ",
+        "gloss": "nghìn",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "个",
+        "手机",
+        "两千",
+        "块",
+        "。"
+      ],
+      "p": [
+        "zhè",
+        "ge",
+        "shǒujī",
+        "liǎngqiān",
+        "kuài",
+        "。"
+      ]
+    },
+    "exvi": "Chiếc điện thoại này hai nghìn đồng.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "qiān"
+    ]
+  },
+  {
+    "id": "铅笔_qiānbǐ",
+    "w": "铅笔",
+    "py": "qiānbǐ",
+    "vi": "bút chì",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 13,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "bút chì",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "是",
+        "你",
+        "的",
+        "铅笔",
+        "吗",
+        "？"
+      ],
+      "p": [
+        "zhè",
+        "shì",
+        "nǐ",
+        "de",
+        "qiānbǐ",
+        "ma",
+        "？"
+      ]
+    },
+    "exvi": "Đây có phải bút chì của bạn không?",
+    "col": [],
+    "note": "铅 (chì) + 笔 (bút).",
+    "src": "giáo trình",
+    "cpy": [
+      "qiān",
+      "bǐ"
+    ]
+  },
+  {
+    "id": "晴_qíng",
+    "w": "晴",
+    "py": "qíng",
+    "vi": "nắng ráo",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 14,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "có nắng, nắng ráo",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "今天",
+        "是",
+        "晴",
+        "天",
+        "。"
+      ],
+      "p": [
+        "jīntiān",
+        "shì",
+        "qíng",
+        "tiān",
+        "。"
+      ]
+    },
+    "exvi": "Hôm nay trời nắng.",
+    "col": [
+      {
+        "zh": "晴天",
+        "py": "qíngtiān",
+        "vi": "ngày nắng"
+      }
+    ],
+    "note": "Nhóm 青: 晴 (日 + 青).",
+    "src": "giáo trình",
+    "cpy": [
+      "qíng"
+    ]
+  },
+  {
+    "id": "去年_qùnián",
+    "w": "去年",
+    "py": "qùnián",
+    "vi": "năm ngoái",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 11,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "năm ngoái",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "去年",
+        "去",
+        "了",
+        "北京",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "qùnián",
+        "qù",
+        "le",
+        "Běijīng",
+        "。"
+      ]
+    },
+    "exvi": "Năm ngoái tôi đã đi Bắc Kinh.",
+    "col": [],
+    "note": "去 (đã qua) + 年.",
+    "src": "giáo trình",
+    "cpy": [
+      "qù",
+      "nián"
+    ]
+  },
+  {
+    "id": "让_ràng",
+    "w": "让",
+    "py": "ràng",
+    "vi": "để, bảo",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 8,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "để, bảo, khiến",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "让",
+        "我",
+        "想想",
+        "。"
+      ],
+      "p": [
+        "ràng",
+        "wǒ",
+        "xiǎngxiang",
+        "。"
+      ]
+    },
+    "exvi": "Để tôi nghĩ đã.",
+    "col": [],
+    "note": "Câu kiêm ngữ: A 让 B + động từ.",
+    "src": "giáo trình",
+    "cpy": [
+      "ràng"
+    ]
+  },
+  {
+    "id": "日_rì",
+    "w": "日",
+    "py": "rì",
+    "vi": "ngày",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 15,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "ngày",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "十月",
+        "一",
+        "日",
+        "是",
+        "国庆节",
+        "。"
+      ],
+      "p": [
+        "shí yuè",
+        "yī",
+        "rì",
+        "shì",
+        "Guóqìngjié",
+        "。"
+      ]
+    },
+    "exvi": "Ngày 1 tháng 10 là Quốc khánh.",
+    "col": [],
+    "note": "Văn viết; văn nói dùng 号. (国庆节 là từ mở rộng.)",
+    "src": "giáo trình",
+    "cpy": [
+      "rì"
+    ]
+  },
+  {
+    "id": "上班_shàngbān",
+    "w": "上班",
+    "py": "shàng bān",
+    "vi": "đi làm",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 9,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "đi làm",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "八",
+        "点",
+        "上班",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "bā",
+        "diǎn",
+        "shàng bān",
+        "。"
+      ]
+    },
+    "exvi": "Tôi đi làm lúc 8 giờ.",
+    "col": [
+      {
+        "zh": "下班",
+        "py": "xiàbān",
+        "vi": "tan làm"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "shàng",
+      "bān"
+    ]
+  },
+  {
+    "id": "生病_shēngbìng",
+    "w": "生病",
+    "py": "shēng bìng",
+    "vi": "bị ốm",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 2,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "bị bệnh, bị ốm",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "她",
+        "生病",
+        "了",
+        "，",
+        "没",
+        "来",
+        "上课",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "shēng bìng",
+        "le",
+        "，",
+        "méi",
+        "lái",
+        "shàngkè",
+        "。"
+      ]
+    },
+    "exvi": "Cô ấy bị ốm, không đến lớp.",
+    "col": [],
+    "note": "Động từ ly hợp: 生了病.",
+    "src": "giáo trình",
+    "cpy": [
+      "shēng",
+      "bìng"
+    ]
+  },
+  {
+    "id": "生日_shēngrì",
+    "w": "生日",
+    "py": "shēngrì",
+    "vi": "sinh nhật",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 4,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "sinh nhật",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "祝",
+        "你",
+        "生日",
+        "快乐",
+        "！"
+      ],
+      "p": [
+        "zhù",
+        "nǐ",
+        "shēngrì",
+        "kuàilè",
+        "！"
+      ]
+    },
+    "exvi": "Chúc bạn sinh nhật vui vẻ!",
+    "col": [],
+    "note": "生 (sinh) + 日 (ngày). (祝 là từ mở rộng.)",
+    "src": "giáo trình",
+    "cpy": [
+      "shēng",
+      "rì"
+    ]
+  },
+  {
+    "id": "时间_shíjiān",
+    "w": "时间",
+    "py": "shíjiān",
+    "vi": "thời gian",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 2,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "thời gian",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "明天",
+        "有",
+        "时间",
+        "吗",
+        "？"
+      ],
+      "p": [
+        "nǐ",
+        "míngtiān",
+        "yǒu",
+        "shíjiān",
+        "ma",
+        "？"
+      ]
+    },
+    "exvi": "Ngày mai bạn có thời gian không?",
+    "col": [
+      {
+        "zh": "有时间",
+        "py": "yǒu shí jiān",
+        "vi": "có thời gian"
+      }
+    ],
+    "note": "Khác 时候 (thời điểm, lúc).",
+    "src": "giáo trình",
+    "cpy": [
+      "shí",
+      "jiān"
+    ]
+  },
+  {
+    "id": "事情_shìqing",
+    "w": "事情",
+    "py": "shìqing",
+    "vi": "việc",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 8,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "sự việc",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "有",
+        "一",
+        "件",
+        "事情",
+        "想",
+        "问",
+        "你",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "yǒu",
+        "yí",
+        "jiàn",
+        "shìqing",
+        "xiǎng",
+        "wèn",
+        "nǐ",
+        "。"
+      ]
+    },
+    "exvi": "Tôi có một việc muốn hỏi bạn.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "shì",
+      "qíng"
+    ]
+  },
+  {
+    "id": "手表_shǒubiǎo",
+    "w": "手表",
+    "py": "shǒubiǎo",
+    "vi": "đồng hồ đeo tay",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "đồng hồ đeo tay",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "块",
+        "手表",
+        "很",
+        "贵",
+        "。"
+      ],
+      "p": [
+        "zhè",
+        "kuài",
+        "shǒubiǎo",
+        "hěn",
+        "guì",
+        "。"
+      ]
+    },
+    "exvi": "Chiếc đồng hồ này rất đắt.",
+    "col": [],
+    "note": "手 (tay) + 表 (đồng hồ). Lượng từ 块.",
+    "src": "giáo trình",
+    "cpy": [
+      "shǒu",
+      "biǎo"
+    ]
+  },
+  {
+    "id": "手机_shǒujī",
+    "w": "手机",
+    "py": "shǒujī",
+    "vi": "điện thoại di động",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 10,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "điện thoại di động",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "的",
+        "手机",
+        "在",
+        "桌子",
+        "上",
+        "呢",
+        "。"
+      ],
+      "p": [
+        "nǐ",
+        "de",
+        "shǒujī",
+        "zài",
+        "zhuōzi",
+        "shang",
+        "ne",
+        "。"
+      ]
+    },
+    "exvi": "Điện thoại của bạn ở trên bàn đấy.",
+    "col": [],
+    "note": "手 (tay) + 机 (máy).",
+    "src": "giáo trình",
+    "cpy": [
+      "shǒu",
+      "jī"
+    ]
+  },
+  {
+    "id": "说话_shuōhuà",
+    "w": "说话",
+    "py": "shuō huà",
+    "vi": "nói chuyện",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 11,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "nói chuyện",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "别",
+        "说话",
+        "了",
+        "。"
+      ],
+      "p": [
+        "bié",
+        "shuō huà",
+        "le",
+        "。"
+      ]
+    },
+    "exvi": "Đừng nói chuyện nữa.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "shuō",
+      "huà"
+    ]
+  },
+  {
+    "id": "送_sòng",
+    "w": "送",
+    "py": "sòng",
+    "vi": "tặng; đưa",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "giao, đưa; tặng",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "送",
+        "你",
+        "一",
+        "本",
+        "书",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "sòng",
+        "nǐ",
+        "yì",
+        "běn",
+        "shū",
+        "。"
+      ]
+    },
+    "exvi": "Tôi tặng bạn một quyển sách.",
+    "col": [
+      {
+        "zh": "送给",
+        "py": "sònggěi",
+        "vi": "tặng cho"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "sòng"
+    ]
+  },
+  {
+    "id": "虽然_suīrán",
+    "w": "虽然",
+    "py": "suīrán",
+    "vi": "tuy, mặc dù",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 14,
+        "type": "core",
+        "pos": "liên từ",
+        "gloss": "mặc dù, tuy",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "虽然",
+        "下雨",
+        "了",
+        "，",
+        "但是",
+        "不",
+        "冷",
+        "。"
+      ],
+      "p": [
+        "suīrán",
+        "xià yǔ",
+        "le",
+        "，",
+        "dànshì",
+        "bù",
+        "lěng",
+        "。"
+      ]
+    },
+    "exvi": "Tuy trời mưa nhưng không lạnh.",
+    "col": [
+      {
+        "zh": "虽然……但是……",
+        "py": "suī rán …… dàn shì ……",
+        "vi": "tuy…nhưng…"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "suī",
+      "rán"
+    ]
+  },
+  {
+    "id": "所以_suǒyǐ",
+    "w": "所以",
+    "py": "suǒyǐ",
+    "vi": "cho nên",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 6,
+        "type": "core",
+        "pos": "liên từ",
+        "gloss": "cho nên",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "生病",
+        "了",
+        "，",
+        "所以",
+        "没",
+        "去",
+        "上班",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "shēng bìng",
+        "le",
+        "，",
+        "suǒyǐ",
+        "méi",
+        "qù",
+        "shàng bān",
+        "。"
+      ]
+    },
+    "exvi": "Tôi bị ốm nên không đi làm.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "suǒ",
+      "yǐ"
+    ]
+  },
+  {
+    "id": "它_tā",
+    "w": "它",
+    "py": "tā",
+    "vi": "nó (đồ vật, con vật)",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 1,
+        "type": "core",
+        "pos": "đại từ",
+        "gloss": "nó",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "是",
+        "我",
+        "的",
+        "猫",
+        "，",
+        "它",
+        "叫",
+        "花花",
+        "。"
+      ],
+      "p": [
+        "zhè",
+        "shì",
+        "wǒ",
+        "de",
+        "māo",
+        "，",
+        "tā",
+        "jiào",
+        "Huāhua",
+        "。"
+      ]
+    },
+    "exvi": "Đây là mèo của tôi, nó tên là Hoa Hoa.",
+    "col": [],
+    "note": "Đồng âm tā với 他, 她.",
+    "src": "giáo trình",
+    "cpy": [
+      "tā"
+    ]
+  },
+  {
+    "id": "踢足球_tīzúqiú",
+    "w": "踢足球",
+    "py": "tī zúqiú",
+    "vi": "đá bóng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 1,
+        "type": "core",
+        "pos": "cụm từ",
+        "gloss": "đá bóng",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "每",
+        "天",
+        "下午",
+        "踢足球",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "měi",
+        "tiān",
+        "xiàwǔ",
+        "tī zúqiú",
+        "。"
+      ]
+    },
+    "exvi": "Chiều nào anh ấy cũng đá bóng.",
+    "col": [],
+    "note": "踢 (đá) + 足球 (bóng đá).",
+    "src": "giáo trình",
+    "cpy": [
+      "tī",
+      "zú",
+      "qiú"
+    ]
+  },
+  {
+    "id": "题_tí",
+    "w": "题",
+    "py": "tí",
+    "vi": "đề, câu (bài tập)",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 9,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "câu hỏi, bài tập",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "题",
+        "太",
+        "多",
+        "，",
+        "我",
+        "没",
+        "做",
+        "完",
+        "。"
+      ],
+      "p": [
+        "tí",
+        "tài",
+        "duō",
+        "，",
+        "wǒ",
+        "méi",
+        "zuò",
+        "wán",
+        "。"
+      ]
+    },
+    "exvi": "Nhiều câu quá, tôi làm không xong.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "tí"
+    ]
+  },
+  {
+    "id": "跳舞_tiàowǔ",
+    "w": "跳舞",
+    "py": "tiào wǔ",
+    "vi": "nhảy múa",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 9,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "múa, khiêu vũ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "她",
+        "跳舞",
+        "跳",
+        "得",
+        "很",
+        "好",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "tiào wǔ",
+        "tiào",
+        "de",
+        "hěn",
+        "hǎo",
+        "。"
+      ]
+    },
+    "exvi": "Cô ấy nhảy rất đẹp.",
+    "col": [],
+    "note": "Động từ ly hợp.",
+    "src": "giáo trình",
+    "cpy": [
+      "tiào",
+      "wǔ"
+    ]
+  },
+  {
+    "id": "外_wài",
+    "w": "外",
+    "py": "wài",
+    "vi": "ngoài",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 6,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "bên ngoài",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "门",
+        "外",
+        "有",
+        "人",
+        "。"
+      ],
+      "p": [
+        "mén",
+        "wài",
+        "yǒu",
+        "rén",
+        "。"
+      ]
+    },
+    "exvi": "Ngoài cửa có người.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "wài"
+    ]
+  },
+  {
+    "id": "完_wán",
+    "w": "完",
+    "py": "wán",
+    "vi": "xong",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 9,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "xong, hết",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "做",
+        "完",
+        "了",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "zuò",
+        "wán",
+        "le",
+        "。"
+      ]
+    },
+    "exvi": "Tôi làm xong rồi.",
+    "col": [],
+    "note": "Bổ ngữ kết quả.",
+    "src": "giáo trình",
+    "cpy": [
+      "wán"
+    ]
+  },
+  {
+    "id": "玩儿_wánr",
+    "w": "玩儿",
+    "py": "wánr",
+    "vi": "chơi",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 14,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "chơi, chơi đùa",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我们",
+        "去",
+        "公园",
+        "玩儿",
+        "吧",
+        "。"
+      ],
+      "p": [
+        "wǒmen",
+        "qù",
+        "gōngyuán",
+        "wánr",
+        "ba",
+        "。"
+      ]
+    },
+    "exvi": "Chúng ta đi công viên chơi nhé.",
+    "col": [],
+    "note": "(公园 là từ mở rộng.)",
+    "src": "giáo trình",
+    "cpy": [
+      "wán",
+      "ér"
+    ]
+  },
+  {
+    "id": "晚上_wǎnshang",
+    "w": "晚上",
+    "py": "wǎnshang",
+    "vi": "buổi tối",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 4,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "buổi tối",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "晚上",
+        "我",
+        "在",
+        "家",
+        "看",
+        "书",
+        "。"
+      ],
+      "p": [
+        "wǎnshang",
+        "wǒ",
+        "zài",
+        "jiā",
+        "kàn",
+        "shū",
+        "。"
+      ]
+    },
+    "exvi": "Buổi tối tôi đọc sách ở nhà.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "wǎn",
+      "shàng"
+    ]
+  },
+  {
+    "id": "往_wǎng",
+    "w": "往",
+    "py": "wǎng",
+    "vi": "về phía",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 13,
+        "type": "core",
+        "pos": "giới từ",
+        "gloss": "về phía",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "往",
+        "右",
+        "走",
+        "。"
+      ],
+      "p": [
+        "wǎng",
+        "yòu",
+        "zǒu",
+        "。"
+      ]
+    },
+    "exvi": "Đi về bên phải.",
+    "col": [],
+    "note": "往 + phương hướng + động từ.",
+    "src": "giáo trình",
+    "cpy": [
+      "wǎng"
+    ]
+  },
+  {
+    "id": "为什么_wèishénme",
+    "w": "为什么",
+    "py": "wèi shénme",
+    "vi": "tại sao",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 1,
+        "type": "core",
+        "pos": "cụm từ",
+        "gloss": "tại sao",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "为什么",
+        "不",
+        "去",
+        "？"
+      ],
+      "p": [
+        "nǐ",
+        "wèi shénme",
+        "bú",
+        "qù",
+        "？"
+      ]
+    },
+    "exvi": "Tại sao bạn không đi?",
+    "col": [],
+    "note": "为 (wèi, vì) + 什么 (cái gì): “vì cái gì”.",
+    "src": "giáo trình",
+    "cpy": [
+      "wèi",
+      "shén",
+      "me"
+    ]
+  },
+  {
+    "id": "问题_wèntí",
+    "w": "问题",
+    "py": "wèntí",
+    "vi": "vấn đề, câu hỏi",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 9,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "vấn đề, câu hỏi",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "有",
+        "一个",
+        "问题",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "yǒu",
+        "yí ge",
+        "wèntí",
+        "。"
+      ]
+    },
+    "exvi": "Tôi có một câu hỏi.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "wèn",
+      "tí"
+    ]
+  },
+  {
+    "id": "西瓜_xīguā",
+    "w": "西瓜",
+    "py": "xīguā",
+    "vi": "dưa hấu",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 10,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "dưa hấu",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "西瓜",
+        "很",
+        "好吃",
+        "。"
+      ],
+      "p": [
+        "xīguā",
+        "hěn",
+        "hǎochī",
+        "。"
+      ]
+    },
+    "exvi": "Dưa hấu rất ngon.",
+    "col": [],
+    "note": "西 (tây) + 瓜 (dưa): dưa từ phương Tây.",
+    "src": "giáo trình",
+    "cpy": [
+      "xī",
+      "guā"
+    ]
+  },
+  {
+    "id": "希望_xīwàng",
+    "w": "希望",
+    "py": "xīwàng",
+    "vi": "hy vọng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 9,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "mong, hy vọng",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "希望",
+        "你",
+        "能",
+        "来",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "xīwàng",
+        "nǐ",
+        "néng",
+        "lái",
+        "。"
+      ]
+    },
+    "exvi": "Tôi hy vọng bạn có thể đến.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "xī",
+      "wàng"
+    ]
+  },
+  {
+    "id": "洗_xǐ",
+    "w": "洗",
+    "py": "xǐ",
+    "vi": "rửa, giặt",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 10,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "giặt, rửa",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "去",
+        "洗",
+        "手",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "qù",
+        "xǐ",
+        "shǒu",
+        "。"
+      ]
+    },
+    "exvi": "Tôi đi rửa tay.",
+    "col": [
+      {
+        "zh": "洗衣服",
+        "py": "xǐ yī fú",
+        "vi": "giặt đồ"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "xǐ"
+    ]
+  },
+  {
+    "id": "小时_xiǎoshí",
+    "w": "小时",
+    "py": "xiǎoshí",
+    "vi": "tiếng (giờ đồng hồ)",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 7,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "giờ (đồng hồ), tiếng",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "每",
+        "天",
+        "学习",
+        "两",
+        "个",
+        "小时",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "měi",
+        "tiān",
+        "xuéxí",
+        "liǎng",
+        "ge",
+        "xiǎoshí",
+        "。"
+      ]
+    },
+    "exvi": "Mỗi ngày tôi học hai tiếng.",
+    "col": [],
+    "note": "Chỉ độ dài; khác 点 (thời điểm).",
+    "src": "giáo trình",
+    "cpy": [
+      "xiǎo",
+      "shí"
+    ]
+  },
+  {
+    "id": "笑_xiào",
+    "w": "笑",
+    "py": "xiào",
+    "vi": "cười",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 13,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "cười",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "她",
+        "笑",
+        "了",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "xiào",
+        "le",
+        "。"
+      ]
+    },
+    "exvi": "Cô ấy cười rồi.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "xiào"
+    ]
+  },
+  {
+    "id": "新_xīn",
+    "w": "新",
+    "py": "xīn",
+    "vi": "mới",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 1,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "mới",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "是",
+        "我",
+        "的",
+        "新",
+        "手机",
+        "。"
+      ],
+      "p": [
+        "zhè",
+        "shì",
+        "wǒ",
+        "de",
+        "xīn",
+        "shǒujī",
+        "。"
+      ]
+    },
+    "exvi": "Đây là điện thoại mới của tôi.",
+    "col": [
+      {
+        "zh": "新年",
+        "py": "xīnnián",
+        "vi": "năm mới"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "xīn"
+    ]
+  },
+  {
+    "id": "姓_xìng",
+    "w": "姓",
+    "py": "xìng",
+    "vi": "họ (động từ: mang họ)",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 11,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "mang họ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "姓",
+        "王",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "xìng",
+        "Wáng",
+        "。"
+      ]
+    },
+    "exvi": "Tôi họ Vương.",
+    "col": [
+      {
+        "zh": "您贵姓",
+        "py": "nín guì xìng",
+        "vi": "ngài họ gì"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "xìng"
+    ]
+  },
+  {
+    "id": "休息_xiūxi",
+    "w": "休息",
+    "py": "xiūxi",
+    "vi": "nghỉ ngơi",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 2,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "nghỉ ngơi",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "累",
+        "了",
+        "，",
+        "休息",
+        "一下",
+        "吧",
+        "。"
+      ],
+      "p": [
+        "nǐ",
+        "lèi",
+        "le",
+        "，",
+        "xiūxi",
+        "yíxià",
+        "ba",
+        "。"
+      ]
+    },
+    "exvi": "Bạn mệt rồi, nghỉ một chút đi.",
+    "col": [],
+    "note": "休 + 息. (累 là từ mở rộng.)",
+    "src": "giáo trình",
+    "cpy": [
+      "xiū",
+      "xī"
+    ]
+  },
+  {
+    "id": "雪_xuě",
+    "w": "雪",
+    "py": "xuě",
+    "vi": "tuyết",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 12,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "tuyết",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "北京",
+        "冬天",
+        "下",
+        "雪",
+        "。"
+      ],
+      "p": [
+        "Běijīng",
+        "dōngtiān",
+        "xià",
+        "xuě",
+        "。"
+      ]
+    },
+    "exvi": "Mùa đông Bắc Kinh có tuyết.",
+    "col": [
+      {
+        "zh": "下雪",
+        "py": "xiàxuě",
+        "vi": "tuyết rơi"
+      }
+    ],
+    "note": "(冬天 là từ mở rộng.)",
+    "src": "giáo trình",
+    "cpy": [
+      "xuě"
+    ]
+  },
+  {
+    "id": "颜色_yánsè",
+    "w": "颜色",
+    "py": "yánsè",
+    "vi": "màu sắc",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "màu sắc, màu",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "喜欢",
+        "什么",
+        "颜色",
+        "？"
+      ],
+      "p": [
+        "nǐ",
+        "xǐhuan",
+        "shénme",
+        "yánsè",
+        "？"
+      ]
+    },
+    "exvi": "Bạn thích màu gì?",
+    "col": [],
+    "note": "颜 + 色.",
+    "src": "giáo trình",
+    "cpy": [
+      "yán",
+      "sè"
+    ]
+  },
+  {
+    "id": "眼睛_yǎnjing",
+    "w": "眼睛",
+    "py": "yǎnjing",
+    "vi": "mắt",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 1,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "mắt",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "她",
+        "的",
+        "眼睛",
+        "很",
+        "大",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "de",
+        "yǎnjing",
+        "hěn",
+        "dà",
+        "。"
+      ]
+    },
+    "exvi": "Mắt cô ấy rất to.",
+    "col": [],
+    "note": "眼 + 睛 (tròng mắt). 睛 đọc nhẹ.",
+    "src": "giáo trình",
+    "cpy": [
+      "yǎn",
+      "jīng"
+    ]
+  },
+  {
+    "id": "羊肉_yángròu",
+    "w": "羊肉",
+    "py": "yángròu",
+    "vi": "thịt cừu",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 6,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "thịt cừu/dê",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "吃",
+        "羊肉",
+        "吗",
+        "？"
+      ],
+      "p": [
+        "nǐ",
+        "chī",
+        "yángròu",
+        "ma",
+        "？"
+      ]
+    },
+    "exvi": "Bạn ăn thịt cừu không?",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "yáng",
+      "ròu"
+    ]
+  },
+  {
+    "id": "药_yào",
+    "w": "药",
+    "py": "yào",
+    "vi": "thuốc",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 2,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "thuốc",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "吃",
+        "药",
+        "了",
+        "吗",
+        "？"
+      ],
+      "p": [
+        "nǐ",
+        "chī",
+        "yào",
+        "le",
+        "ma",
+        "？"
+      ]
+    },
+    "exvi": "Bạn uống thuốc chưa?",
+    "col": [
+      {
+        "zh": "吃药",
+        "py": "chīyào",
+        "vi": "uống thuốc"
+      }
+    ],
+    "note": "Tiếng Trung “ăn thuốc” 吃药 (không dùng 喝).",
+    "src": "giáo trình",
+    "cpy": [
+      "yào"
+    ]
+  },
+  {
+    "id": "要_yào",
+    "w": "要",
+    "py": "yào",
+    "vi": "muốn; cần; sắp",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 1,
+        "type": "core",
+        "pos": "trợ động từ",
+        "gloss": "muốn, cần",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "要",
+        "喝",
+        "咖啡",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "yào",
+        "hē",
+        "kāfēi",
+        "。"
+      ]
+    },
+    "exvi": "Tôi muốn uống cà phê.",
+    "col": [
+      {
+        "zh": "要……了",
+        "py": "yào …… le",
+        "vi": "sắp…"
+      },
+      {
+        "zh": "不要",
+        "py": "bùyào",
+        "vi": "đừng"
+      }
+    ],
+    "note": "Mạnh hơn 想; 要……了 = sắp (bài 15).",
+    "src": "giáo trình",
+    "cpy": [
+      "yào"
+    ]
+  },
+  {
+    "id": "一下_yíxià",
+    "w": "一下",
+    "py": "yíxià",
+    "vi": "một chút (sau động từ)",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "core",
+        "pos": "số lượng từ",
+        "gloss": "(sau động từ) làm thử, làm một chút",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "看",
+        "一下",
+        "。"
+      ],
+      "p": [
+        "nǐ",
+        "kàn",
+        "yíxià",
+        "。"
+      ]
+    },
+    "exvi": "Bạn xem thử một chút.",
+    "col": [],
+    "note": "Động từ + 一下 làm câu nhẹ nhàng hơn. Đọc yíxià.",
+    "src": "giáo trình",
+    "cpy": [
+      "yī",
+      "xià"
+    ]
+  },
+  {
+    "id": "已经_yǐjīng",
+    "w": "已经",
+    "py": "yǐjīng",
+    "vi": "đã",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 4,
+        "type": "core",
+        "pos": "phó từ",
+        "gloss": "đã",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "已经",
+        "吃",
+        "饭",
+        "了",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "yǐjīng",
+        "chī",
+        "fàn",
+        "le",
+        "。"
+      ]
+    },
+    "exvi": "Tôi đã ăn cơm rồi.",
+    "col": [],
+    "note": "Thường đi với 了 cuối câu.",
+    "src": "giáo trình",
+    "cpy": [
+      "yǐ",
+      "jīng"
+    ]
+  },
+  {
+    "id": "意思_yìsi",
+    "w": "意思",
+    "py": "yìsi",
+    "vi": "ý nghĩa",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 5,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "nghĩa, ý nghĩa",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "个",
+        "字",
+        "是",
+        "什么",
+        "意思",
+        "？"
+      ],
+      "p": [
+        "zhè",
+        "ge",
+        "zì",
+        "shì",
+        "shénme",
+        "yìsi",
+        "？"
+      ]
+    },
+    "exvi": "Chữ này có nghĩa là gì?",
+    "col": [
+      {
+        "zh": "有意思",
+        "py": "yǒu yìsi",
+        "vi": "thú vị"
+      }
+    ],
+    "note": "意 + 思. 思 đọc nhẹ.",
+    "src": "giáo trình",
+    "cpy": [
+      "yì",
+      "si"
+    ]
+  },
+  {
+    "id": "因为_yīnwèi",
+    "w": "因为",
+    "py": "yīnwèi",
+    "vi": "bởi vì",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 6,
+        "type": "core",
+        "pos": "liên từ",
+        "gloss": "bởi vì",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "因为",
+        "下雨",
+        "，",
+        "所以",
+        "我",
+        "没",
+        "去",
+        "。"
+      ],
+      "p": [
+        "yīnwèi",
+        "xià yǔ",
+        "，",
+        "suǒyǐ",
+        "wǒ",
+        "méi",
+        "qù",
+        "。"
+      ]
+    },
+    "exvi": "Vì trời mưa nên tôi không đi.",
+    "col": [
+      {
+        "zh": "因为……所以……",
+        "py": "yīn wèi …… suǒ yǐ ……",
+        "vi": "vì…nên…"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "yīn",
+      "wèi"
+    ]
+  },
+  {
+    "id": "阴_yīn",
+    "w": "阴",
+    "py": "yīn",
+    "vi": "âm u, nhiều mây",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 15,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "u ám, nhiều mây",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "今天",
+        "是",
+        "阴",
+        "天",
+        "。"
+      ],
+      "p": [
+        "jīntiān",
+        "shì",
+        "yīn",
+        "tiān",
+        "。"
+      ]
+    },
+    "exvi": "Hôm nay trời âm u.",
+    "col": [
+      {
+        "zh": "阴天",
+        "py": "yīntiān",
+        "vi": "ngày âm u"
+      }
+    ],
+    "note": "阝 + 月: phía không có nắng.",
+    "src": "giáo trình",
+    "cpy": [
+      "yīn"
+    ]
+  },
+  {
+    "id": "游泳_yóuyǒng",
+    "w": "游泳",
+    "py": "yóu yǒng",
+    "vi": "bơi",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 6,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "bơi",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "夏天",
+        "我",
+        "喜欢",
+        "去",
+        "游泳",
+        "。"
+      ],
+      "p": [
+        "xiàtiān",
+        "wǒ",
+        "xǐhuan",
+        "qù",
+        "yóu yǒng",
+        "。"
+      ]
+    },
+    "exvi": "Mùa hè tôi thích đi bơi.",
+    "col": [],
+    "note": "(夏天 là từ mở rộng.)",
+    "src": "giáo trình",
+    "cpy": [
+      "yóu",
+      "yǒng"
+    ]
+  },
+  {
+    "id": "右边_yòubian",
+    "w": "右边",
+    "py": "yòubian",
+    "vi": "bên phải",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 11,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "bên phải",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "右边",
+        "是",
+        "医院",
+        "。"
+      ],
+      "p": [
+        "yòubian",
+        "shì",
+        "yīyuàn",
+        "。"
+      ]
+    },
+    "exvi": "Bên phải là bệnh viện.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "yòu",
+      "biān"
+    ]
+  },
+  {
+    "id": "鱼_yú",
+    "w": "鱼",
+    "py": "yú",
+    "vi": "cá",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 5,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "cá, món cá",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "最",
+        "喜欢",
+        "吃",
+        "鱼",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "zuì",
+        "xǐhuan",
+        "chī",
+        "yú",
+        "。"
+      ]
+    },
+    "exvi": "Tôi thích ăn cá nhất.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "yú"
+    ]
+  },
+  {
+    "id": "远_yuǎn",
+    "w": "远",
+    "py": "yuǎn",
+    "vi": "xa",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 7,
+        "type": "core",
+        "pos": "tính từ",
+        "gloss": "xa",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "机场",
+        "离",
+        "这儿",
+        "远",
+        "吗",
+        "？"
+      ],
+      "p": [
+        "jīchǎng",
+        "lí",
+        "zhèr",
+        "yuǎn",
+        "ma",
+        "？"
+      ]
+    },
+    "exvi": "Sân bay cách đây có xa không?",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "yuǎn"
+    ]
+  },
+  {
+    "id": "运动_yùndòng",
+    "w": "运动",
+    "py": "yùndòng",
+    "vi": "vận động, thể thao",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 1,
+        "type": "core",
+        "pos": "danh từ / động từ",
+        "gloss": "môn thể thao; tập thể dục/thể thao",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "喜欢",
+        "什么",
+        "运动",
+        "？"
+      ],
+      "p": [
+        "nǐ",
+        "xǐhuan",
+        "shénme",
+        "yùndòng",
+        "？"
+      ]
+    },
+    "exvi": "Bạn thích môn thể thao nào?",
+    "col": [
+      {
+        "zh": "做运动",
+        "py": "zuò yùn dòng",
+        "vi": "tập thể dục"
+      }
+    ],
+    "note": "运 + 动: đẳng lập.",
+    "src": "giáo trình",
+    "cpy": [
+      "yùn",
+      "dòng"
+    ]
+  },
+  {
+    "id": "再_zài",
+    "w": "再",
+    "py": "zài",
+    "vi": "lại, nữa",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 8,
+        "type": "core",
+        "pos": "phó từ",
+        "gloss": "lại, lần nữa, hãy, sẽ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "请",
+        "再",
+        "说",
+        "一",
+        "遍",
+        "。"
+      ],
+      "p": [
+        "qǐng",
+        "zài",
+        "shuō",
+        "yí",
+        "biàn",
+        "。"
+      ]
+    },
+    "exvi": "Xin nói lại lần nữa.",
+    "col": [],
+    "note": "Dùng cho việc chưa xảy ra (tương lai). (遍 là từ mở rộng.)",
+    "src": "giáo trình",
+    "cpy": [
+      "zài"
+    ]
+  },
+  {
+    "id": "早上_zǎoshang",
+    "w": "早上",
+    "py": "zǎoshang",
+    "vi": "buổi sáng sớm",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 2,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "buổi sáng",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "早上",
+        "我",
+        "去",
+        "跑步",
+        "。"
+      ],
+      "p": [
+        "zǎoshang",
+        "wǒ",
+        "qù",
+        "pǎo bù",
+        "。"
+      ]
+    },
+    "exvi": "Buổi sáng tôi đi chạy bộ.",
+    "col": [],
+    "note": "早 (sớm) + 上.",
+    "src": "giáo trình",
+    "cpy": [
+      "zǎo",
+      "shàng"
+    ]
+  },
+  {
+    "id": "丈夫_zhàngfu",
+    "w": "丈夫",
+    "py": "zhàngfu",
+    "vi": "chồng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "chồng",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "她",
+        "丈夫",
+        "是",
+        "医生",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "zhàngfu",
+        "shì",
+        "yīshēng",
+        "。"
+      ]
+    },
+    "exvi": "Chồng cô ấy là bác sĩ.",
+    "col": [],
+    "note": "夫 đọc nhẹ.",
+    "src": "giáo trình",
+    "cpy": [
+      "zhàng",
+      "fū"
+    ]
+  },
+  {
+    "id": "找_zhǎo",
+    "w": "找",
+    "py": "zhǎo",
+    "vi": "tìm",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 8,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "tìm",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "找",
+        "谁",
+        "？"
+      ],
+      "p": [
+        "nǐ",
+        "zhǎo",
+        "shéi",
+        "？"
+      ]
+    },
+    "exvi": "Bạn tìm ai?",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "zhǎo"
+    ]
+  },
+  {
+    "id": "着_zhe",
+    "w": "着",
+    "py": "zhe",
+    "vi": "đang (trạng thái tiếp diễn)",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 13,
+        "type": "core",
+        "pos": "trợ từ",
+        "gloss": "chỉ trạng thái đang tiếp diễn",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "门",
+        "开",
+        "着",
+        "呢",
+        "。"
+      ],
+      "p": [
+        "mén",
+        "kāi",
+        "zhe",
+        "ne",
+        "。"
+      ]
+    },
+    "exvi": "Cửa đang mở.",
+    "col": [],
+    "note": "Động từ + 着: trạng thái kéo dài.",
+    "src": "giáo trình",
+    "cpy": [
+      "zhe"
+    ]
+  },
+  {
+    "id": "真_zhēn",
+    "w": "真",
+    "py": "zhēn",
+    "vi": "thật",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "core",
+        "pos": "phó từ",
+        "gloss": "thật, quả là",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "件",
+        "衣服",
+        "真",
+        "漂亮",
+        "！"
+      ],
+      "p": [
+        "zhè",
+        "jiàn",
+        "yīfu",
+        "zhēn",
+        "piàoliang",
+        "！"
+      ]
+    },
+    "exvi": "Bộ quần áo này đẹp thật!",
+    "col": [],
+    "note": "Phó từ ngữ khí, nhấn mạnh cảm xúc.",
+    "src": "giáo trình",
+    "cpy": [
+      "zhēn"
+    ]
+  },
+  {
+    "id": "正在_zhèngzài",
+    "w": "正在",
+    "py": "zhèngzài",
+    "vi": "đang",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 10,
+        "type": "core",
+        "pos": "phó từ",
+        "gloss": "đang",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "正在",
+        "看",
+        "书",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "zhèngzài",
+        "kàn",
+        "shū",
+        "。"
+      ]
+    },
+    "exvi": "Anh ấy đang đọc sách.",
+    "col": [],
+    "note": "正在 + động từ (+呢).",
+    "src": "giáo trình",
+    "cpy": [
+      "zhèng",
+      "zài"
+    ]
+  },
+  {
+    "id": "知道_zhīdào",
+    "w": "知道",
+    "py": "zhīdào",
+    "vi": "biết",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 2,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "biết",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "不",
+        "知道",
+        "他",
+        "的",
+        "名字",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "bù",
+        "zhīdào",
+        "tā",
+        "de",
+        "míngzi",
+        "。"
+      ]
+    },
+    "exvi": "Tôi không biết tên anh ấy.",
+    "col": [],
+    "note": "知 + 道 (thanh nhẹ trong văn nói). Biết thông tin (khác 会 biết kỹ năng).",
+    "src": "giáo trình",
+    "cpy": [
+      "zhī",
+      "dào"
+    ]
+  },
+  {
+    "id": "准备_zhǔnbèi",
+    "w": "准备",
+    "py": "zhǔnbèi",
+    "vi": "chuẩn bị, dự định",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 5,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "dự định, chuẩn bị",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "准备",
+        "明天",
+        "去",
+        "北京",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "zhǔnbèi",
+        "míngtiān",
+        "qù",
+        "Běijīng",
+        "。"
+      ]
+    },
+    "exvi": "Tôi dự định ngày mai đi Bắc Kinh.",
+    "col": [],
+    "note": "准 + 备.",
+    "src": "giáo trình",
+    "cpy": [
+      "zhǔn",
+      "bèi"
+    ]
+  },
+  {
+    "id": "走_zǒu",
+    "w": "走",
+    "py": "zǒu",
+    "vi": "đi (bộ); rời đi",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 7,
+        "type": "core",
+        "pos": "động từ",
+        "gloss": "đi, đi bộ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我们",
+        "走",
+        "吧",
+        "。"
+      ],
+      "p": [
+        "wǒmen",
+        "zǒu",
+        "ba",
+        "。"
+      ]
+    },
+    "exvi": "Chúng ta đi thôi.",
+    "col": [
+      {
+        "zh": "走路",
+        "py": "zǒulù",
+        "vi": "đi bộ"
+      }
+    ],
+    "note": "走 = đi bộ/rời đi (khác 去 = đi đến đâu).",
+    "src": "giáo trình",
+    "cpy": [
+      "zǒu"
+    ]
+  },
+  {
+    "id": "最_zuì",
+    "w": "最",
+    "py": "zuì",
+    "vi": "nhất",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 1,
+        "type": "core",
+        "pos": "phó từ",
+        "gloss": "nhất",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "最",
+        "喜欢",
+        "吃",
+        "鱼",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "zuì",
+        "xǐhuan",
+        "chī",
+        "yú",
+        "。"
+      ]
+    },
+    "exvi": "Tôi thích ăn cá nhất.",
+    "col": [
+      {
+        "zh": "最好",
+        "py": "zuìhǎo",
+        "vi": "tốt nhất"
+      },
+      {
+        "zh": "最大",
+        "py": "zuì dà",
+        "vi": "lớn nhất"
+      }
+    ],
+    "note": "Phó từ chỉ mức độ cao nhất, đứng trước tính từ/động từ tâm lý.",
+    "src": "giáo trình",
+    "cpy": [
+      "zuì"
+    ]
+  },
+  {
+    "id": "左边_zuǒbian",
+    "w": "左边",
+    "py": "zuǒbian",
+    "vi": "bên trái",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "core",
+        "pos": "danh từ",
+        "gloss": "bên trái",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "左边",
+        "那",
+        "个",
+        "红色",
+        "的",
+        "是",
+        "我",
+        "的",
+        "。"
+      ],
+      "p": [
+        "zuǒbian",
+        "nà",
+        "ge",
+        "hóngsè",
+        "de",
+        "shì",
+        "wǒ",
+        "de",
+        "。"
+      ]
+    },
+    "exvi": "Cái màu đỏ bên trái là của tôi.",
+    "col": [],
+    "note": "左 (trái) + 边 (bên).",
+    "src": "giáo trình",
+    "cpy": [
+      "zuǒ",
+      "biān"
+    ]
+  },
+  {
+    "id": "花花_huāhua",
+    "w": "花花",
+    "py": "Huāhua",
+    "vi": "Hoa Hoa (tên mèo)",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 1,
+        "type": "proper",
+        "pos": "danh từ riêng",
+        "gloss": "Hoa Hoa (tên con mèo)",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "花花",
+        "是",
+        "一",
+        "只",
+        "小猫",
+        "。"
+      ],
+      "p": [
+        "Huāhua",
+        "shì",
+        "yì",
+        "zhī",
+        "xiǎomāo",
+        "。"
+      ]
+    },
+    "exvi": "Hoa Hoa là một chú mèo con.",
+    "col": [],
+    "note": "Tên riêng trong giáo trình.",
+    "src": "giáo trình",
+    "cpy": [
+      "huā",
+      "huā"
+    ]
+  },
+  {
+    "id": "杨笑笑_yángxiàoxiao",
+    "w": "杨笑笑",
+    "py": "Yáng Xiàoxiao",
+    "vi": "Dương Tiếu Tiếu (tên người)",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 13,
+        "type": "proper",
+        "pos": "danh từ riêng",
+        "gloss": "Dương Tiếu Tiếu (tên người)",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "杨笑笑",
+        "是",
+        "我",
+        "的",
+        "同学",
+        "。"
+      ],
+      "p": [
+        "Yáng Xiàoxiao",
+        "shì",
+        "wǒ",
+        "de",
+        "tóngxué",
+        "。"
+      ]
+    },
+    "exvi": "Dương Tiếu Tiếu là bạn học của tôi.",
+    "col": [],
+    "note": "Nhân vật trong giáo trình.",
+    "src": "giáo trình",
+    "cpy": [
+      "yáng",
+      "xiào",
+      "xiào"
+    ]
+  },
+  {
+    "id": "班_bān",
+    "w": "班",
+    "py": "bān",
+    "vi": "lớp",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 13,
+        "type": "beyond",
+        "pos": "danh từ",
+        "gloss": "lớp",
+        "beyondLevel": "3",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我们",
+        "班",
+        "有",
+        "二十",
+        "个",
+        "学生",
+        "。"
+      ],
+      "p": [
+        "wǒmen",
+        "bān",
+        "yǒu",
+        "èrshí",
+        "ge",
+        "xuésheng",
+        "。"
+      ]
+    },
+    "exvi": "Lớp chúng tôi có 20 học sinh.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "bān"
+    ]
+  },
+  {
+    "id": "度_dù",
+    "w": "度",
+    "py": "dù",
+    "vi": "độ",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 12,
+        "type": "beyond",
+        "pos": "danh từ",
+        "gloss": "độ (đơn vị nhiệt độ)",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "今天",
+        "三十",
+        "度",
+        "。"
+      ],
+      "p": [
+        "jīntiān",
+        "sānshí",
+        "dù",
+        "。"
+      ]
+    },
+    "exvi": "Hôm nay 30 độ.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "dù"
+    ]
+  },
+  {
+    "id": "粉色_fěnsè",
+    "w": "粉色",
+    "py": "fěnsè",
+    "vi": "màu hồng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "beyond",
+        "pos": "danh từ",
+        "gloss": "màu hồng",
+        "beyondLevel": "6",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "喜欢",
+        "粉色",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "xǐhuan",
+        "fěnsè",
+        "。"
+      ]
+    },
+    "exvi": "Tôi thích màu hồng.",
+    "col": [],
+    "note": "粉 (bột/hồng) + 色 (màu).",
+    "src": "giáo trình",
+    "cpy": [
+      "fěn",
+      "sè"
+    ]
+  },
+  {
+    "id": "更_gèng",
+    "w": "更",
+    "py": "gèng",
+    "vi": "càng, hơn nữa",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 15,
+        "type": "beyond",
+        "pos": "phó từ",
+        "gloss": "càng, hơn nữa",
+        "beyondLevel": "3",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "明天",
+        "会",
+        "更",
+        "冷",
+        "。"
+      ],
+      "p": [
+        "míngtiān",
+        "huì",
+        "gèng",
+        "lěng",
+        "。"
+      ]
+    },
+    "exvi": "Ngày mai sẽ càng lạnh hơn.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "gèng"
+    ]
+  },
+  {
+    "id": "公斤_gōngjīn",
+    "w": "公斤",
+    "py": "gōngjīn",
+    "vi": "ki-lô-gam",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 6,
+        "type": "beyond",
+        "pos": "lượng từ",
+        "gloss": "ki-lô-gam",
+        "beyondLevel": "3",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "买",
+        "了",
+        "两",
+        "公斤",
+        "苹果",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "mǎi",
+        "le",
+        "liǎng",
+        "gōngjīn",
+        "píngguǒ",
+        "。"
+      ]
+    },
+    "exvi": "Tôi đã mua hai cân táo.",
+    "col": [],
+    "note": "公 + 斤.",
+    "src": "giáo trình",
+    "cpy": [
+      "gōng",
+      "jīn"
+    ]
+  },
+  {
+    "id": "过_guò",
+    "w": "过",
+    "py": "guò",
+    "vi": "qua; trải qua",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 7,
+        "type": "beyond",
+        "pos": "động từ",
+        "gloss": "trải qua; ăn (mừng)",
+        "beyondLevel": "3",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "过",
+        "了",
+        "十",
+        "分钟",
+        "，",
+        "他",
+        "来",
+        "了",
+        "。"
+      ],
+      "p": [
+        "guò",
+        "le",
+        "shí",
+        "fēnzhōng",
+        "，",
+        "tā",
+        "lái",
+        "le",
+        "。"
+      ]
+    },
+    "exvi": "Qua mười phút thì anh ấy đến.",
+    "col": [],
+    "note": "Bài 14: động từ + 过 = đã từng.",
+    "src": "giáo trình",
+    "cpy": [
+      "guò"
+    ]
+  },
+  {
+    "id": "欢迎_huānyíng",
+    "w": "欢迎",
+    "py": "huānyíng",
+    "vi": "hoan nghênh, chào mừng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 9,
+        "type": "beyond",
+        "pos": "động từ",
+        "gloss": "hoan nghênh, chào mừng",
+        "beyondLevel": "3",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "欢迎",
+        "你",
+        "来",
+        "我",
+        "家",
+        "！"
+      ],
+      "p": [
+        "huānyíng",
+        "nǐ",
+        "lái",
+        "wǒ",
+        "jiā",
+        "！"
+      ]
+    },
+    "exvi": "Chào mừng bạn đến nhà tôi!",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "huān",
+      "yíng"
+    ]
+  },
+  {
+    "id": "接_jiē",
+    "w": "接",
+    "py": "jiē",
+    "vi": "đón; nghe máy",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 4,
+        "type": "beyond",
+        "pos": "động từ",
+        "gloss": "đón; nhận, nghe (điện thoại)",
+        "beyondLevel": "3",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "去",
+        "机场",
+        "接",
+        "你",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "qù",
+        "jīchǎng",
+        "jiē",
+        "nǐ",
+        "。"
+      ]
+    },
+    "exvi": "Tôi ra sân bay đón bạn.",
+    "col": [
+      {
+        "zh": "接电话",
+        "py": "jiē diàn huà",
+        "vi": "nghe điện thoại"
+      }
+    ],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "jiē"
+    ]
+  },
+  {
+    "id": "经常_jīngcháng",
+    "w": "经常",
+    "py": "jīngcháng",
+    "vi": "thường xuyên",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 6,
+        "type": "beyond",
+        "pos": "phó từ",
+        "gloss": "thường xuyên",
+        "beyondLevel": "3",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "经常",
+        "去",
+        "那",
+        "个",
+        "饭店",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "jīngcháng",
+        "qù",
+        "nà",
+        "ge",
+        "fàndiàn",
+        "。"
+      ]
+    },
+    "exvi": "Anh ấy thường đến nhà hàng đó.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "jīng",
+      "cháng"
+    ]
+  },
+  {
+    "id": "米_mǐ",
+    "w": "米",
+    "py": "mǐ",
+    "vi": "mét",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 2,
+        "type": "beyond",
+        "pos": "lượng từ",
+        "gloss": "mét",
+        "beyondLevel": "3",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "一",
+        "米",
+        "八",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "yì",
+        "mǐ",
+        "bā",
+        "。"
+      ]
+    },
+    "exvi": "Anh ấy cao 1 mét 8.",
+    "col": [],
+    "note": "Chữ 米 vốn là “gạo”, dùng phiên âm “mét”.",
+    "src": "giáo trình",
+    "cpy": [
+      "mǐ"
+    ]
+  },
+  {
+    "id": "拿_ná",
+    "w": "拿",
+    "py": "ná",
+    "vi": "cầm",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 13,
+        "type": "beyond",
+        "pos": "động từ",
+        "gloss": "cầm",
+        "beyondLevel": "3",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "手",
+        "里",
+        "拿",
+        "着",
+        "一",
+        "本",
+        "书",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "shǒu",
+        "li",
+        "ná",
+        "zhe",
+        "yì",
+        "běn",
+        "shū",
+        "。"
+      ]
+    },
+    "exvi": "Trong tay anh ấy đang cầm một quyển sách.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "ná"
+    ]
+  },
+  {
+    "id": "以后_yǐhòu",
+    "w": "以后",
+    "py": "yǐhòu",
+    "vi": "sau này",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 5,
+        "type": "beyond",
+        "pos": "danh từ",
+        "gloss": "sau này",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "以后",
+        "我",
+        "想",
+        "去",
+        "中国",
+        "工作",
+        "。"
+      ],
+      "p": [
+        "yǐhòu",
+        "wǒ",
+        "xiǎng",
+        "qù",
+        "Zhōngguó",
+        "gōngzuò",
+        "。"
+      ]
+    },
+    "exvi": "Sau này tôi muốn sang Trung Quốc làm việc.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "yǐ",
+      "hòu"
+    ]
+  },
+  {
+    "id": "一直_yìzhí",
+    "w": "一直",
+    "py": "yìzhí",
+    "vi": "thẳng; luôn luôn",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 13,
+        "type": "beyond",
+        "pos": "phó từ",
+        "gloss": "thẳng; luôn luôn",
+        "beyondLevel": "3",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "一直",
+        "往",
+        "前",
+        "走",
+        "。"
+      ],
+      "p": [
+        "yìzhí",
+        "wǎng",
+        "qián",
+        "zǒu",
+        "。"
+      ]
+    },
+    "exvi": "Cứ đi thẳng về phía trước.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "yì",
+      "zhí"
+    ]
+  },
+  {
+    "id": "长_zhǎng",
+    "w": "长",
+    "py": "zhǎng",
+    "vi": "lớn lên",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 13,
+        "type": "beyond",
+        "pos": "động từ",
+        "gloss": "sinh ra, mọc, lớn lên",
+        "beyondLevel": "3",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "她",
+        "长",
+        "得",
+        "很",
+        "漂亮",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "zhǎng",
+        "de",
+        "hěn",
+        "piàoliang",
+        "。"
+      ]
+    },
+    "exvi": "Cô ấy trông rất xinh.",
+    "col": [
+      {
+        "zh": "长大",
+        "py": "zhǎngdà",
+        "vi": "lớn lên"
+      }
+    ],
+    "note": "Đọc zhǎng.",
+    "src": "giáo trình",
+    "cpy": [
+      "zhǎng"
+    ]
+  },
+  {
+    "id": "自行车_zìxíngchē",
+    "w": "自行车",
+    "py": "zìxíngchē",
+    "vi": "xe đạp",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 6,
+        "type": "beyond",
+        "pos": "danh từ",
+        "gloss": "xe đạp",
+        "beyondLevel": "3",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "我",
+        "骑",
+        "自行车",
+        "去",
+        "学校",
+        "。"
+      ],
+      "p": [
+        "wǒ",
+        "qí",
+        "zìxíngchē",
+        "qù",
+        "xuéxiào",
+        "。"
+      ]
+    },
+    "exvi": "Tôi đạp xe đến trường.",
+    "col": [],
+    "note": "自 (tự) + 行 (đi) + 车 (xe). (骑 là từ mở rộng.)",
+    "src": "giáo trình",
+    "cpy": [
+      "zì",
+      "xíng",
+      "chē"
+    ]
+  },
+  {
+    "id": "帮_bāng",
+    "w": "帮",
+    "py": "bāng",
+    "vi": "giúp",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 4,
+        "type": "oldnew",
+        "pos": "động từ",
+        "gloss": "giúp, giúp đỡ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "你",
+        "能",
+        "帮",
+        "我",
+        "吗",
+        "？"
+      ],
+      "p": [
+        "nǐ",
+        "néng",
+        "bāng",
+        "wǒ",
+        "ma",
+        "？"
+      ]
+    },
+    "exvi": "Bạn có thể giúp tôi không?",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "bāng"
+    ]
+  },
+  {
+    "id": "不错_búcuò",
+    "w": "不错",
+    "py": "búcuò",
+    "vi": "khá tốt",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 5,
+        "type": "oldnew",
+        "pos": "tính từ",
+        "gloss": "tuyệt, khá tốt",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "个",
+        "饭店",
+        "的",
+        "菜",
+        "很",
+        "不错",
+        "。"
+      ],
+      "p": [
+        "zhè",
+        "ge",
+        "fàndiàn",
+        "de",
+        "cài",
+        "hěn",
+        "búcuò",
+        "。"
+      ]
+    },
+    "exvi": "Món ăn nhà hàng này khá ngon.",
+    "col": [],
+    "note": "不 (không) + 错 (sai): “không tồi” → tốt.",
+    "src": "giáo trình",
+    "cpy": [
+      "bù",
+      "cuò"
+    ]
+  },
+  {
+    "id": "出院_chūyuàn",
+    "w": "出院",
+    "py": "chū yuàn",
+    "vi": "ra viện",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 2,
+        "type": "oldnew",
+        "pos": "cụm từ",
+        "gloss": "xuất viện",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "他",
+        "明天",
+        "出院",
+        "。"
+      ],
+      "p": [
+        "tā",
+        "míngtiān",
+        "chū yuàn",
+        "。"
+      ]
+    },
+    "exvi": "Ngày mai anh ấy ra viện.",
+    "col": [],
+    "note": "出 (ra) + 院 (viện) = xuất viện.",
+    "src": "giáo trình",
+    "cpy": [
+      "chū",
+      "yuàn"
+    ]
+  },
+  {
+    "id": "粉_fěn",
+    "w": "粉",
+    "py": "fěn",
+    "vi": "hồng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "oldnew",
+        "pos": "tính từ",
+        "gloss": "có màu hồng",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "件",
+        "衣服",
+        "是",
+        "粉",
+        "的",
+        "。"
+      ],
+      "p": [
+        "zhè",
+        "jiàn",
+        "yīfu",
+        "shì",
+        "fěn",
+        "de",
+        "。"
+      ]
+    },
+    "exvi": "Bộ đồ này màu hồng.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "fěn"
+    ]
+  },
+  {
+    "id": "红色_hóngsè",
+    "w": "红色",
+    "py": "hóngsè",
+    "vi": "màu đỏ",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 3,
+        "type": "oldnew",
+        "pos": "danh từ",
+        "gloss": "màu đỏ",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "中国人",
+        "喜欢",
+        "红色",
+        "。"
+      ],
+      "p": [
+        "Zhōngguórén",
+        "xǐhuan",
+        "hóngsè",
+        "。"
+      ]
+    },
+    "exvi": "Người Trung Quốc thích màu đỏ.",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "hóng",
+      "sè"
+    ]
+  },
+  {
+    "id": "路口_lùkǒu",
+    "w": "路口",
+    "py": "lùkǒu",
+    "vi": "ngã tư, giao lộ",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 13,
+        "type": "oldnew",
+        "pos": "danh từ",
+        "gloss": "giao lộ, ngã tư",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "在",
+        "前面",
+        "的",
+        "路口",
+        "往",
+        "左",
+        "走",
+        "。"
+      ],
+      "p": [
+        "zài",
+        "qiánmiàn",
+        "de",
+        "lùkǒu",
+        "wǎng",
+        "zuǒ",
+        "zǒu",
+        "。"
+      ]
+    },
+    "exvi": "Đến ngã tư phía trước thì rẽ trái.",
+    "col": [],
+    "note": "路 (đường) + 口 (cửa, miệng).",
+    "src": "giáo trình",
+    "cpy": [
+      "lù",
+      "kǒu"
+    ]
+  },
+  {
+    "id": "手_shǒu",
+    "w": "手",
+    "py": "shǒu",
+    "vi": "tay",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 13,
+        "type": "oldnew",
+        "pos": "danh từ",
+        "gloss": "tay",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "洗",
+        "手",
+        "了",
+        "吗",
+        "？"
+      ],
+      "p": [
+        "xǐ",
+        "shǒu",
+        "le",
+        "ma",
+        "？"
+      ]
+    },
+    "exvi": "Rửa tay chưa?",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "shǒu"
+    ]
+  },
+  {
+    "id": "外面_wàimiàn",
+    "w": "外面",
+    "py": "wàimiàn",
+    "vi": "bên ngoài",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 5,
+        "type": "oldnew",
+        "pos": "danh từ",
+        "gloss": "bên ngoài, phía ngoài",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "外面",
+        "下雨",
+        "了",
+        "。"
+      ],
+      "p": [
+        "wàimiàn",
+        "xià yǔ",
+        "le",
+        "。"
+      ]
+    },
+    "exvi": "Bên ngoài mưa rồi.",
+    "col": [],
+    "note": "外 + 面.",
+    "src": "giáo trình",
+    "cpy": [
+      "wài",
+      "miàn"
+    ]
+  },
+  {
+    "id": "新年_xīnnián",
+    "w": "新年",
+    "py": "xīnnián",
+    "vi": "năm mới",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 15,
+        "type": "oldnew",
+        "pos": "danh từ",
+        "gloss": "năm mới, Tết",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "新年",
+        "快乐",
+        "！"
+      ],
+      "p": [
+        "xīnnián",
+        "kuàilè",
+        "！"
+      ]
+    },
+    "exvi": "Chúc mừng năm mới!",
+    "col": [],
+    "note": "",
+    "src": "giáo trình",
+    "cpy": [
+      "xīn",
+      "nián"
+    ]
+  },
+  {
+    "id": "有意思_yǒuyìsi",
+    "w": "有意思",
+    "py": "yǒu yìsi",
+    "vi": "thú vị",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 14,
+        "type": "oldnew",
+        "pos": "cụm từ",
+        "gloss": "thú vị",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": {
+      "t": [
+        "这",
+        "本",
+        "书",
+        "很",
+        "有意思",
+        "。"
+      ],
+      "p": [
+        "zhè",
+        "běn",
+        "shū",
+        "hěn",
+        "yǒu yìsi",
+        "。"
+      ]
+    },
+    "exvi": "Quyển sách này rất thú vị.",
+    "col": [],
+    "note": "有 + 意思: “có ý nghĩa” → thú vị.",
+    "src": "giáo trình",
+    "cpy": [
+      "yǒu",
+      "yì",
+      "si"
+    ]
+  },
+  {
+    "id": "白色_báisè",
+    "w": "白色",
+    "py": "báisè",
+    "vi": "màu trắng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 白 + 色. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "bái",
+      "sè"
+    ]
+  },
+  {
+    "id": "茶馆儿_cháguǎnr",
+    "w": "茶馆儿",
+    "py": "cháguǎnr",
+    "vi": "quán trà",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 茶 + 馆 + 儿. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "chá",
+      "guǎn",
+      "ér"
+    ]
+  },
+  {
+    "id": "电视机_diànshìjī",
+    "w": "电视机",
+    "py": "diànshìjī",
+    "vi": "máy truyền hình",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 电视 + 机 (máy). (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "diàn",
+      "shì",
+      "jī"
+    ]
+  },
+  {
+    "id": "房子_fángzi",
+    "w": "房子",
+    "py": "fángzi",
+    "vi": "ngôi nhà",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 房 + 子. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "fáng",
+      "zi"
+    ]
+  },
+  {
+    "id": "黑色_hēisè",
+    "w": "黑色",
+    "py": "hēisè",
+    "vi": "màu đen",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 黑 + 色. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "hēi",
+      "sè"
+    ]
+  },
+  {
+    "id": "鸡蛋面_jīdànmiàn",
+    "w": "鸡蛋面",
+    "py": "jīdànmiàn",
+    "vi": "mì trứng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 鸡蛋 + 面. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "jī",
+      "dàn",
+      "miàn"
+    ]
+  },
+  {
+    "id": "鸡肉_jīròu",
+    "w": "鸡肉",
+    "py": "jīròu",
+    "vi": "thịt gà",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 鸡 + 肉. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "jī",
+      "ròu"
+    ]
+  },
+  {
+    "id": "进站_jìnzhàn",
+    "w": "进站",
+    "py": "jìnzhàn",
+    "vi": "vào ga",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 进 + 站. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "jìn",
+      "zhàn"
+    ]
+  },
+  {
+    "id": "咖啡馆儿_kāfēiguǎnr",
+    "w": "咖啡馆儿",
+    "py": "kāfēiguǎnr",
+    "vi": "quán cà phê",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 咖啡 + 馆 + 儿. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "kā",
+      "fēi",
+      "guǎn",
+      "ér"
+    ]
+  },
+  {
+    "id": "旅馆_lǚguǎn",
+    "w": "旅馆",
+    "py": "lǚguǎn",
+    "vi": "nhà nghỉ",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 旅 + 馆. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "lǚ",
+      "guǎn"
+    ]
+  },
+  {
+    "id": "面馆儿_miànguǎnr",
+    "w": "面馆儿",
+    "py": "miànguǎnr",
+    "vi": "quán mì",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 面 + 馆 + 儿. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "miàn",
+      "guǎn",
+      "ér"
+    ]
+  },
+  {
+    "id": "哪边_nǎbiān",
+    "w": "哪边",
+    "py": "nǎbiān",
+    "vi": "bên nào",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 哪 + 边. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "nǎ",
+      "biān"
+    ]
+  },
+  {
+    "id": "那边_nàbian",
+    "w": "那边",
+    "py": "nàbian",
+    "vi": "bên kia",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 那 + 边. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "nà",
+      "biān"
+    ]
+  },
+  {
+    "id": "奶茶_nǎichá",
+    "w": "奶茶",
+    "py": "nǎichá",
+    "vi": "trà sữa",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 奶 + 茶. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "nǎi",
+      "chá"
+    ]
+  },
+  {
+    "id": "女孩儿_nǚháir",
+    "w": "女孩儿",
+    "py": "nǚháir",
+    "vi": "cô bé",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 女 + 孩 + 儿. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "nǚ",
+      "hái",
+      "ér"
+    ]
+  },
+  {
+    "id": "听歌_tīnggē",
+    "w": "听歌",
+    "py": "tīnggē",
+    "vi": "nghe nhạc",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 听 + 歌. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "tīng",
+      "gē"
+    ]
+  },
+  {
+    "id": "洗手_xǐshǒu",
+    "w": "洗手",
+    "py": "xǐshǒu",
+    "vi": "rửa tay",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 洗 + 手. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "xǐ",
+      "shǒu"
+    ]
+  },
+  {
+    "id": "下班_xiàbān",
+    "w": "下班",
+    "py": "xiàbān",
+    "vi": "tan làm",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 下 + 班 (ngược với 上班). (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "xià",
+      "bān"
+    ]
+  },
+  {
+    "id": "游泳馆_yóuyǒngguǎn",
+    "w": "游泳馆",
+    "py": "yóuyǒngguǎn",
+    "vi": "bể bơi (trong nhà)",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 游泳 + 馆. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "yóu",
+      "yǒng",
+      "guǎn"
+    ]
+  },
+  {
+    "id": "早饭_zǎofàn",
+    "w": "早饭",
+    "py": "zǎofàn",
+    "vi": "bữa sáng",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 早 + 饭. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "zǎo",
+      "fàn"
+    ]
+  },
+  {
+    "id": "这边_zhèbiān",
+    "w": "这边",
+    "py": "zhèbiān",
+    "vi": "bên này",
+    "occ": [
+      {
+        "lv": 2,
+        "ls": 0,
+        "type": "supp",
+        "pos": "",
+        "gloss": "",
+        "beyondLevel": "",
+        "inNotes": false
+      }
+    ],
+    "ex": null,
+    "exvi": "",
+    "col": [],
+    "note": "Cấu tạo: 这 + 边. (Từ bổ sung 补充 trong phụ lục giáo trình — ghép từ chữ đã học.)",
+    "src": "giáo trình (补充)",
+    "cpy": [
+      "zhè",
+      "biān"
+    ]
+  }
+]
