@@ -23,6 +23,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Set up Node for cloud SDK
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Prepare static site
@@ -34,6 +38,13 @@ jobs:
           node --check assets/app.js
           node --check assets/load-data.js
           node --check assets/vocabulary.js
+          node --check assets/cloud.js
+          node --check assets/cloud-ui.inc.js
+          if node -e 'process.exit(require("./assets/cloud-config.json").enabled ? 0 : 1)'; then
+            npm install --prefix /tmp/hanzi-sdk --ignore-scripts --no-audit --no-fund @supabase/supabase-js@2.120.0 esbuild@0.25.5
+            printf "export { createClient } from '@supabase/supabase-js';\n" > /tmp/hanzi-sdk/entry.mjs
+            /tmp/hanzi-sdk/node_modules/.bin/esbuild /tmp/hanzi-sdk/entry.mjs --bundle --format=esm --platform=browser --minify --outfile=_site/assets/supabase-sdk.js
+          fi
           test -s _site/index.html
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
